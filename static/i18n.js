@@ -213,6 +213,7 @@
         'article.entry181':     { en: 'Diop Daily #181 — November 2026', fr: 'Diop Quotidien n°181 — Novembre 2026' },
         'article.entry183':     { en: 'Diop Daily #183 — November 2026', fr: 'Diop Quotidien n°183 — Novembre 2026' },
         'article.entry184':     { en: 'Diop Daily #184 — November 2026', fr: 'Diop Quotidien n°184 — Novembre 2026' },
+        'article.entry185':     { en: 'Diop Daily #185 — November 2026', fr: 'Diop Quotidien n°185 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
@@ -226,6 +227,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-185': {
+        title: {
+            en: 'The Shield Must Be Earned',
+            fr: 'Le bouclier doit se mériter'
+        },
+        excerpt: {
+            en: 'Autonomous systems need a verified protection layer between vulnerability discovery and permanent repair. The investable object is a live-shield plane that tests, approves, signs, deploys, observes, and retires bounded safeguards without surrendering institutional control.',
+            fr: 'Les systèmes autonomes ont besoin d’une couche de protection vérifiée entre la découverte d’une vulnérabilité et la réparation permanente. L’objet d’investissement est un plan de boucliers actifs qui teste, approuve, signe, déploie, observe et retire des protections limitées sans céder le contrôle institutionnel.'
+        }
+    },
     'diop-daily-184': {
         title: {
             en: 'A Language Needs Its Own Jury',

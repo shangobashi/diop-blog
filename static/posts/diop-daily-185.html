@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Shield Must Be Earned — Diop Research</title>
+    <meta name="description" content="Autonomous systems need a verified protection layer between the discovery of a vulnerability and the arrival of a permanent fix. The investable object is a live-shield plane that tests, approves, signs, deploys, observes, and retires bounded runtime safeguards without surrendering institutional control."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="19.78" y1="4.22" x2="18.36" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry185">Diop Daily #185 — November 2026</div>
+                <div class="article__meta-line">
+                    <time>November 29, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>runtime shields · incident response · African infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Shield Must Be Earned</h1>
+
+                <p><em>Field note, November 29, 2026.</em> There is a dangerous interval in every serious computing system: the vulnerability has been understood, while the permanent repair is still travelling through testing, review, rollout, and restart. An institution must keep operating inside that interval. Autonomous systems widen the interval because the software can inspect, decide, and act faster than the organization can revise every dependency beneath it.</p>
+
+                <p>Recent public work points toward a missing control layer. OpenAI and Cisco describe Shirudo, an open-source runtime that uses eBPF to observe a running Linux service and apply a targeted protection while a patch is being prepared. Google’s November research on Semantic governance policies places a policy engine between an agent’s proposed tool call and execution, testing whether the action follows the user’s intent. NIST’s November report on super-intelligence incident management calls for authorization-scoped containment, reasoning-layer telemetry, non-human identity governance, and shared evidentiary schemas.</p>
+
+                <blockquote>
+                    <p>A live safeguard earns authority through a test, a signature, a bounded scope, and a route back to ordinary operation.</p>
+                </blockquote>
+
+                <h2>The dangerous interval has a market</h2>
+
+                <p>Security teams have long managed temporary controls: a firewall rule, a feature flag, a rate limit, a quarantine, an emergency configuration, or a compensating control. The agentic era changes the precision required. A machine may need to distinguish an exploit from a legitimate request that uses the same operating-system function. A policy engine may need to separate trusted user intent from instructions hidden inside a document. A response system may need to stop one tool, one session, or one workload while leaving the rest of the institution available.</p>
+
+                <p>Shirudo’s public description makes the trade-off concrete. Its shield can be tested against an application before enforcement, loaded into a running process, cryptographically signed, checked by the eBPF verifier, and supported by hardware-backed evidence through a Trusted Platform Module. The announced Java4Shell demonstration is a vendor-described controlled test, so it establishes a product direction rather than a universal security result. The architectural lesson remains strong: a temporary intervention can be treated as a deployable object with evidence, approval, and retirement conditions.</p>
+
+                <p>This changes the unit of security work. The unit is no longer only a vulnerability, a patch, or a model verdict. It is a <strong>protection episode</strong>: the period from a discovered exposure to a verified return to the intended state. That episode has an owner, a threat model, a test fixture, an allowed blast radius, an expiry condition, an observation plan, and a record of what happened.</p>
+
+                <h2>Intervention must sit beside execution</h2>
+
+                <p>Agent systems create a second form of dangerous interval. The model has produced a proposed action, yet the institution has not accepted the action as authorized. Google’s Semantic governance policies article describes this boundary through indirect prompt injection. In the cited AgentDojo evaluation, the system checks proposed tool calls against the user’s request and configured natural-language policies. Google reports that its default intent-matching control reduced attack success in that test from 48.7% to 0.9%, with a 2.6 percentage-point reduction in utility on benign tasks. These are vendor-reported averages from a six-run evaluation, and they should be read as evidence about the control’s measured behavior in that benchmark rather than as a promise for every deployment.</p>
+
+                <p>The useful design principle is the placement of the control. A review that occurs after the money transfer, record change, or message publication has a different value from a check that can deny the action before the side effect. The control therefore needs access to intent, authority, destination, tool semantics, policy version, risk context, and the evidence that caused the agent to propose the action. It must produce a verdict that a person can inspect and a runtime can enforce.</p>
+
+                <p>For an institution, the intervention layer should answer five questions before it changes the world:</p>
+
+                <ul>
+                    <li><strong>What is being attempted?</strong> Name the tool, target, payload, data boundary, and durable effect.</li>
+                    <li><strong>Who authorized it?</strong> Link the action to the user, organization, agent identity, delegated scope, and current policy.</li>
+                    <li><strong>What evidence supports the decision?</strong> Preserve the relevant request, retrieved content, model route, policy version, and test result without copying unrelated secrets.</li>
+                    <li><strong>How much may be affected?</strong> Bound the action by workload, resource, geography, language, transaction value, and time.</li>
+                    <li><strong>How does the shield leave?</strong> Define rollback, expiry, replacement, and the proof that ordinary operation has returned.</li>
+                </ul>
+
+                <h2>Containment is an institutional capability</h2>
+
+                <p>NIST’s workshop report treats incident management for highly capable systems as a problem that includes cyberattacks, misuse, anomalous behavior, and severe operational malfunction. Its recommendations include reasoning-layer telemetry, non-human identity governance, authorization-scoped containment, evidentiary and reporting schemas, and coordinated responsibility across distributed value chains. These requirements point beyond a security dashboard. They describe an institution’s ability to narrow an event without losing the capacity to work.</p>
+
+                <p>Containment is strongest when it preserves options. A university may suspend one research agent while keeping its archive accessible. A clinic may block an unsafe automated recommendation while preserving the patient record and escalation route. A cooperative may freeze one payment destination without freezing every member transaction. A regional public service may isolate a compromised workload while keeping a local-language information channel available through a verified fallback.</p>
+
+                <p>That capacity matters for African institutions operating with uneven connectivity, imported dependencies, and limited security staff. A control that requires every decision to return to a distant vendor can become another dependency during a crisis. A locally governed shield registry, test harness, and evidence store gives the institution a memory of its own interventions. Shared standards remain useful, yet the authority to activate, inspect, revoke, and replace a safeguard should remain close to the institution carrying the consequence.</p>
+
+                <h2>A shield needs a constitution</h2>
+
+                <p>Temporary controls become dangerous when they have no constitutional limits. An emergency rule can outlive the incident, block legitimate users, conceal a policy decision, or become an unreviewed source of power. The protection layer therefore needs explicit constraints before it receives an autonomous operator.</p>
+
+                <p>A responsible shield record should include:</p>
+
+                <ul>
+                    <li>the exposure or behavior that triggered the intervention;</li>
+                    <li>the exact code path, tool, model route, workload, or policy surface covered;</li>
+                    <li>the tests run against legitimate and adversarial cases, including false-positive results;</li>
+                    <li>the approving authority, signer, activation time, expiry time, and revocation method;</li>
+                    <li>the telemetry required to detect bypass, collateral damage, drift, and successful recovery;</li>
+                    <li>the permanent repair or policy change that will make the temporary control unnecessary.</li>
+                </ul>
+
+                <p>The record should travel with the protection. A shield copied from one environment to another must carry its scope, compatibility assumptions, test evidence, and expiration condition. A protection that cannot explain where it came from and why it remains valid is a new unbounded dependency. The portable object is therefore a signed, inspectable intervention package, not a clever snippet of runtime code.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>verified live-shield plane</strong>: infrastructure that discovers or receives a risk signal, generates or selects a bounded safeguard, tests it against representative workloads, obtains human or policy approval, signs and deploys it at the correct runtime boundary, observes its effects, and retires it when the permanent repair is ready. Its unit of value is a protection episode that reduces exposure while preserving legitimate service.</p>
+
+                <ul>
+                    <li><strong>Shield registries:</strong> versioned repositories for signed runtime protections, scope, compatibility, expiry, and rollback evidence;</li>
+                    <li><strong>Adversarial test harnesses:</strong> reproducible environments that measure blocked attacks, preserved utility, collateral effects, and bypass paths before enforcement;</li>
+                    <li><strong>Runtime enforcement gateways:</strong> controls that can deny a tool call, restrict a workload, filter a code path, or isolate a session without handing the entire institution to one provider;</li>
+                    <li><strong>Attestation and evidence services:</strong> records that show which protection was loaded, by whom, on which host, under which policy, and with which observed result;</li>
+                    <li><strong>Recovery operations:</strong> procedures and tooling for expiry, rollback, permanent patch validation, incident reporting, and learning across institutions.</li>
+                </ul>
+
+                <p>Capital should examine the discipline of the episode rather than count the number of controls on a product page. Can a team reproduce the test that justified activation? Can it see the difference between a blocked exploit and a blocked customer? Can it restrict one authority without disabling a whole service? Can a local operator verify a protection when the vendor is unreachable? Can the shield be revoked without asking the same system that loaded it? Can the institution prove that the permanent fix replaced the temporary rule?</p>
+
+                <p>Useful measures include time from disclosure to tested containment, protection false-positive rate, percentage of shields with explicit expiry, rollback success, attestation coverage, mean time to revoke, preserved legitimate-task utility, and the share of incidents whose evidence remains available after a provider change. These metrics describe operational agency. They reveal whether security infrastructure increases the institution’s choices under pressure.</p>
+
+                <h2>Build the smallest shield first</h2>
+
+                <p>An institution can start with one workflow whose failure would cause real harm: a payment tool, a public case system, a research repository, a health service, or a deployment pipeline. Define the legitimate behavior and the dangerous behavior. Create a test fixture with representative data, local language conditions, normal traffic, and adversarial inputs. Establish the approval authority and the maximum blast radius. Deploy in observation mode, compare the evidence, then enforce only the narrow rule that the test supports.</p>
+
+                <p>After activation, make retirement part of the design. A shield should announce its expiry, identify the permanent repair it protects, and leave behind the tests that justified it. The institution should know which decisions were made under the temporary rule and whether those decisions need review. A safeguard becomes infrastructure when it can be trusted during the emergency and remembered after the emergency.</p>
+
+                <p>Autonomy deserves a similar standard. A machine may find the vulnerability, propose the shield, and run the test. The institution must still decide what risk it is willing to carry, which service must remain available, and when the intervention has earned the right to act. The shield is useful because it narrows the space of harm while keeping authority visible.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://openai.com/index/introducing-shirudo/" target="_blank" rel="noopener">OpenAI and Cisco, “OpenAI and Cisco introduce Shirudo” (November 23, 2026). Describes an open-source eBPF runtime for tested, signed, hardware-attested protections that can operate while a permanent patch is being prepared.</a></li>
+                    <li><a href="https://developers.googleblog.com/en/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/" target="_blank" rel="noopener">Google Developers Blog, “Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies” (November 23, 2026). Describes an action-time policy engine and reports AgentDojo results for user-intent matching against indirect prompt injection.</a></li>
+                    <li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8621.pdf" target="_blank" rel="noopener">National Institute of Standards and Technology, “NIST Workshop on SI Incident Management” (November 2026). Identifies authorization-scoped containment, reasoning-layer telemetry, non-human identity governance, evidentiary schemas, and coordinated responsibility as operational needs.</a></li>
+                    <li><a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener">National Institute of Standards and Technology, “Design Tenets for Agent Identity Management Systems” (October 27, 2026). Sets out distinct agent identities, attenuated delegation, zero standing privilege, and short-lived, dynamic, revocable authorization.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le bouclier doit se mériter</h1>
+
+                <p><em>Note de terrain, 29 novembre 2026.</em> Tout système informatique sérieux connaît un intervalle dangereux : la vulnérabilité est comprise, tandis que la réparation permanente traverse encore les tests, la revue, le déploiement et le redémarrage. Une institution doit continuer à fonctionner pendant cet intervalle. Les systèmes autonomes l’élargissent parce que le logiciel peut observer, décider et agir plus vite que l’organisation ne peut réviser chaque dépendance sous-jacente.</p>
+
+                <p>Des travaux publics récents indiquent une couche de contrôle manquante. OpenAI et Cisco décrivent Shirudo, un runtime open source qui utilise eBPF pour observer un service Linux en fonctionnement et appliquer une protection ciblée pendant la préparation d’un correctif. Les travaux publiés par Google en novembre sur les politiques de gouvernance sémantique placent un moteur de politique entre l’appel d’outil proposé par un agent et son exécution, afin de vérifier la conformité de l’action avec l’intention de l’utilisateur. Le rapport de novembre du NIST sur la gestion des incidents liés à la super-intelligence appelle à un confinement délimité par l’autorisation, à une télémétrie de la couche de raisonnement, à une gouvernance des identités non humaines et à des schémas communs de preuve.</p>
+
+                <blockquote>
+                    <p>Une protection active gagne son autorité par un test, une signature, un périmètre limité et une voie de retour au fonctionnement ordinaire.</p>
+                </blockquote>
+
+                <h2>L’intervalle dangereux possède un marché</h2>
+
+                <p>Les équipes de sécurité gèrent depuis longtemps des contrôles temporaires : règle de pare-feu, feature flag, limitation de débit, quarantaine, configuration d’urgence ou mesure compensatoire. L’ère des agents exige une précision supplémentaire. Une machine peut devoir distinguer un exploit d’une demande légitime qui utilise la même fonction du système d’exploitation. Un moteur de politique peut devoir séparer l’intention fiable de l’utilisateur des instructions cachées dans un document. Un système de réponse peut devoir arrêter un outil, une session ou une charge de travail tout en laissant le reste de l’institution disponible.</p>
+
+                <p>La description publique de Shirudo rend cet arbitrage concret. Son bouclier peut être testé contre une application avant son activation, chargé dans un processus en fonctionnement, signé cryptographiquement, vérifié par le vérificateur eBPF et soutenu par une preuve matérielle grâce à un Trusted Platform Module. La démonstration Java4Shell annoncée est un test contrôlé décrit par le fournisseur ; elle établit donc une direction de produit plutôt qu’un résultat de sécurité universel. La leçon architecturale reste forte : une intervention temporaire peut être traitée comme un objet déployable doté de preuves, d’une approbation et de conditions de retrait.</p>
+
+                <p>Cela change l’unité du travail de sécurité. L’unité n’est plus seulement une vulnérabilité, un correctif ou un verdict de modèle. Elle devient un <strong>épisode de protection</strong> : la période qui va de la découverte d’une exposition au retour vérifié vers l’état voulu. Cet épisode possède un responsable, un modèle de menace, un jeu de tests, un rayon d’action autorisé, une condition d’expiration, un plan d’observation et un registre des événements.</p>
+
+                <h2>L’intervention doit être placée près de l’exécution</h2>
+
+                <p>Les systèmes d’agents créent un second intervalle dangereux. Le modèle a produit une action proposée, tandis que l’institution n’a pas encore accepté cette action comme autorisée. L’article de Google sur les politiques de gouvernance sémantique décrit cette frontière à travers l’injection indirecte de prompt. Dans l’évaluation AgentDojo citée, le système compare les appels d’outils proposés à la demande de l’utilisateur et aux politiques en langage naturel configurées. Google rapporte que son contrôle par défaut de correspondance avec l’intention a réduit le taux de réussite des attaques de 48,7 % à 0,9 % dans ce test, avec une baisse de 2,6 points de pourcentage de l’utilité sur les tâches légitimes. Ces moyennes sont rapportées par le fournisseur à partir de six exécutions ; elles décrivent le comportement mesuré de ce contrôle dans ce benchmark et ne constituent pas une promesse pour chaque déploiement.</p>
+
+                <p>Le principe utile tient à l’emplacement du contrôle. Une revue qui intervient après le transfert d’argent, la modification d’un dossier ou la publication d’un message n’a pas la même valeur qu’un contrôle capable de refuser l’action avant l’effet de bord. La couche d’intervention doit donc avoir accès à l’intention, à l’autorité, à la destination, à la sémantique de l’outil, à la version de la politique, au contexte de risque et aux éléments ayant conduit l’agent à proposer l’action. Elle doit produire un verdict qu’une personne peut examiner et qu’un runtime peut appliquer.</p>
+
+                <p>Avant de modifier le monde, la couche d’intervention institutionnelle devrait répondre à cinq questions :</p>
+
+                <ul>
+                    <li><strong>Que tente-t-on ?</strong> Nommer l’outil, la cible, la charge utile, la frontière des données et l’effet durable.</li>
+                    <li><strong>Qui l’a autorisé ?</strong> Relier l’action à l’utilisateur, à l’organisation, à l’identité de l’agent, au périmètre délégué et à la politique actuelle.</li>
+                    <li><strong>Quelles preuves soutiennent la décision ?</strong> Conserver la demande pertinente, le contenu récupéré, la route de modèle, la version de la politique et le résultat du test sans copier les secrets étrangers au cas.</li>
+                    <li><strong>Quelle étendue peut être touchée ?</strong> Délimiter l’action par charge de travail, ressource, géographie, langue, valeur de transaction et durée.</li>
+                    <li><strong>Comment le bouclier disparaît-il ?</strong> Définir le retour arrière, l’expiration, le remplacement et la preuve du retour au fonctionnement normal.</li>
+                </ul>
+
+                <h2>Le confinement est une capacité institutionnelle</h2>
+
+                <p>Le rapport du NIST sur l’atelier consacré à la gestion des incidents liés à la super-intelligence traite un problème qui comprend les cyberattaques, les usages abusifs, les comportements anormaux et les dysfonctionnements opérationnels graves. Ses recommandations comprennent la télémétrie de la couche de raisonnement, la gouvernance des identités non humaines, le confinement délimité par l’autorisation, les schémas de preuve et de signalement ainsi qu’une responsabilité coordonnée entre les chaînes de valeur distribuées. Ces exigences dépassent le tableau de bord de sécurité. Elles décrivent la capacité d’une institution à circonscrire un événement sans perdre sa capacité de travail.</p>
+
+                <p>Le confinement est plus solide lorsqu’il préserve les options. Une université peut suspendre un seul agent de recherche tout en gardant ses archives accessibles. Une clinique peut bloquer une recommandation automatisée dangereuse en conservant le dossier du patient et la voie d’escalade. Une coopérative peut geler une destination de paiement sans bloquer toutes les transactions de ses membres. Un service public régional peut isoler une charge compromise tout en maintenant un canal d’information en langue locale grâce à un repli vérifié.</p>
+
+                <p>Cette capacité compte pour les institutions africaines qui travaillent avec une connectivité inégale, des dépendances importées et des équipes de sécurité limitées. Un contrôle qui exige que chaque décision retourne vers un fournisseur distant peut devenir une dépendance supplémentaire pendant une crise. Un registre local de boucliers, un banc de tests et un dépôt de preuves gouvernés localement donnent à l’institution une mémoire de ses propres interventions. Les standards partagés restent utiles, mais l’autorité d’activer, d’inspecter, de révoquer et de remplacer une protection doit rester proche de l’institution qui porte la conséquence.</p>
+
+                <h2>Un bouclier a besoin d’une constitution</h2>
+
+                <p>Les contrôles temporaires deviennent dangereux lorsqu’ils ne possèdent aucune limite constitutionnelle. Une règle d’urgence peut survivre à l’incident, bloquer des utilisateurs légitimes, dissimuler une décision de politique ou devenir une source de pouvoir jamais réexaminée. La couche de protection doit donc recevoir des contraintes explicites avant d’accueillir un opérateur autonome.</p>
+
+                <p>Un registre responsable du bouclier devrait contenir :</p>
+
+                <ul>
+                    <li>l’exposition ou le comportement qui a déclenché l’intervention ;</li>
+                    <li>le chemin de code, l’outil, la route de modèle, la charge de travail ou la surface de politique couverts ;</li>
+                    <li>les tests exécutés sur des cas légitimes et adversariaux, y compris les faux positifs ;</li>
+                    <li>l’autorité approbatrice, le signataire, l’heure d’activation, l’heure d’expiration et la méthode de révocation ;</li>
+                    <li>la télémétrie nécessaire pour détecter le contournement, les dommages collatéraux, la dérive et la réussite de la reprise ;</li>
+                    <li>la réparation permanente ou le changement de politique qui rendra le contrôle temporaire inutile.</li>
+                </ul>
+
+                <p>Le registre doit voyager avec la protection. Un bouclier copié d’un environnement à un autre doit porter son périmètre, ses hypothèses de compatibilité, ses preuves de test et sa condition d’expiration. Une protection incapable d’expliquer son origine et sa validité devient une dépendance nouvelle et illimitée. L’objet portable est donc un paquet d’intervention signé et inspectable, et non un simple fragment astucieux de code runtime.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>plan de boucliers actifs vérifiés</strong> : une infrastructure qui reçoit ou découvre un signal de risque, génère ou sélectionne une protection limitée, la teste contre des charges représentatives, obtient une approbation humaine ou politique, la signe et la déploie à la bonne frontière du runtime, observe ses effets et la retire lorsque la réparation permanente est prête. Son unité de valeur est un épisode de protection qui réduit l’exposition tout en préservant le service légitime.</p>
+
+                <ul>
+                    <li><strong>Registres de boucliers :</strong> dépôts versionnés de protections runtime signées, avec périmètre, compatibilité, expiration et preuves de retour arrière ;</li>
+                    <li><strong>Bancs de tests adversariaux :</strong> environnements reproductibles qui mesurent les attaques bloquées, l’utilité préservée, les effets collatéraux et les voies de contournement avant l’activation ;</li>
+                    <li><strong>Passerelles d’exécution :</strong> contrôles capables de refuser un appel d’outil, de limiter une charge, de filtrer un chemin de code ou d’isoler une session sans remettre toute l’institution à un seul fournisseur ;</li>
+                    <li><strong>Services d’attestation et de preuve :</strong> registres indiquant quelle protection a été chargée, par qui, sur quel hôte, selon quelle politique et avec quel résultat observé ;</li>
+                    <li><strong>Opérations de reprise :</strong> procédures et outils pour l’expiration, le retour arrière, la validation du correctif permanent, le signalement de l’incident et l’apprentissage entre institutions.</li>
+                </ul>
+
+                <p>Le capital doit examiner la discipline de l’épisode plutôt que compter les contrôles affichés sur une page produit. Une équipe peut-elle reproduire le test qui a justifié l’activation ? Peut-elle distinguer un exploit bloqué d’un client bloqué ? Peut-elle limiter une autorité sans désactiver tout un service ? Un opérateur local peut-il vérifier une protection lorsque le fournisseur est inaccessible ? Le bouclier peut-il être révoqué sans demander au même système qui l’a chargé ? L’institution peut-elle prouver que le correctif permanent a remplacé la règle temporaire ?</p>
+
+                <p>Les mesures utiles comprennent le délai entre la divulgation et le confinement testé, le taux de faux positifs, le pourcentage de boucliers dotés d’une expiration explicite, la réussite du retour arrière, la couverture d’attestation, le délai moyen de révocation, l’utilité préservée des tâches légitimes et la part des incidents dont les preuves restent disponibles après un changement de fournisseur. Ces métriques décrivent l’autonomie opérationnelle. Elles montrent si l’infrastructure de sécurité augmente les choix de l’institution sous pression.</p>
+
+                <h2>Construire d’abord le plus petit bouclier</h2>
+
+                <p>Une institution peut commencer par un workflow dont l’échec causerait un dommage réel : outil de paiement, système de dossiers publics, dépôt de recherche, service de santé ou chaîne de déploiement. Définissez le comportement légitime et le comportement dangereux. Créez un dispositif de test avec des données représentatives, des conditions linguistiques locales, du trafic normal et des entrées adversariales. Établissez l’autorité d’approbation et le rayon d’action maximal. Déployez en mode observation, comparez les preuves, puis imposez seulement la règle étroite que le test soutient.</p>
+
+                <p>Après l’activation, faites du retrait une partie de la conception. Un bouclier doit annoncer son expiration, identifier la réparation permanente qu’il protège et laisser les tests qui l’ont justifié. L’institution doit savoir quelles décisions ont été prises sous la règle temporaire et si ces décisions doivent être réexaminées. Une protection devient une infrastructure lorsqu’elle peut être digne de confiance pendant l’urgence et rester intelligible après l’urgence.</p>
+
+                <p>L’autonomie mérite la même discipline. Une machine peut trouver la vulnérabilité, proposer le bouclier et exécuter le test. L’institution doit encore décider quel risque elle accepte, quel service doit rester disponible et à quel moment l’intervention a mérité le droit d’agir. Le bouclier est utile parce qu’il réduit l’espace du dommage tout en laissant l’autorité visible.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://openai.com/index/introducing-shirudo/" target="_blank" rel="noopener">OpenAI et Cisco, « OpenAI and Cisco introduce Shirudo » (23 novembre 2026). Décrit un runtime eBPF open source pour des protections runtime testées, signées et attestées par le matériel, capables d’opérer pendant la préparation d’un correctif permanent.</a></li>
+                    <li><a href="https://developers.googleblog.com/en/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/" target="_blank" rel="noopener">Google Developers Blog, « Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies » (23 novembre 2026). Décrit un moteur de politique au moment de l’action et rapporte les résultats d’AgentDojo sur la correspondance entre l’intention de l’utilisateur et les actions proposées.</a></li>
+                    <li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8621.pdf" target="_blank" rel="noopener">National Institute of Standards and Technology, « NIST Workshop on SI Incident Management » (novembre 2026). Identifie le confinement délimité par l’autorisation, la télémétrie de la couche de raisonnement, la gouvernance des identités non humaines, les schémas de preuve et la responsabilité coordonnée comme des besoins opérationnels.</a></li>
+                    <li><a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener">National Institute of Standards and Technology, « Design Tenets for Agent Identity Management Systems » (27 octobre 2026). Établit des principes pour les identités distinctes des agents, la délégation atténuée, l’absence de privilège permanent et les autorisations brèves, dynamiques et révocables.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
