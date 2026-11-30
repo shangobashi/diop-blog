@@ -214,6 +214,7 @@
         'article.entry183':     { en: 'Diop Daily #183 — November 2026', fr: 'Diop Quotidien n°183 — Novembre 2026' },
         'article.entry184':     { en: 'Diop Daily #184 — November 2026', fr: 'Diop Quotidien n°184 — Novembre 2026' },
         'article.entry185':     { en: 'Diop Daily #185 — November 2026', fr: 'Diop Quotidien n°185 — Novembre 2026' },
+        'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
@@ -227,6 +228,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-186': {
+        title: {
+            en: 'The Office Is the Product',
+            fr: 'Le bureau est le produit'
+        },
+        excerpt: {
+            en: 'Public AI becomes useful when it can carry a civic case across records, jurisdictions, authorities, and human correction. The investable object is a civic operator that turns administrative knowledge into accountable next actions while keeping public institutions in custody of the record.',
+            fr: 'L’IA publique devient utile lorsqu’elle peut porter un dossier civique entre registres, juridictions, autorités et corrections humaines. L’objet d’investissement est un opérateur civique qui transforme le savoir administratif en prochaines actions responsables tout en laissant aux institutions publiques la garde du registre.'
+        }
+    },
     'diop-daily-185': {
         title: {
             en: 'The Shield Must Be Earned',

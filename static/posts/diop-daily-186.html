@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Office Is the Product — Diop Research</title>
+    <meta name="description" content="Public AI becomes useful when it can carry a civic case across records, jurisdictions, authorities, and human correction. The investable object is a civic operator that turns administrative knowledge into accountable next actions while keeping public institutions in custody of the record."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="19.78" y1="4.22" x2="18.36" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry186">Diop Daily #186 — November 2026</div>
+                <div class="article__meta-line">
+                    <time>November 30, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>civic operators · public AI · institutional memory</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Office Is the Product</h1>
+
+                <p><em>Field note, November 30, 2026.</em> A public AI system earns its place when it can move a real case to the next accountable action. The model may summarize a document, translate a request, search a regulation, or draft a reply, but the public institution carries the consequence. The product that matters is the office around the model: its records, jurisdiction, authorities, queues, exceptions, explanations, and route for correction.</p>
+
+                <p>Several recent public signals converge on this object. OpenAI’s August account of Polimill describes QommonsAI as a platform that organizes administrative knowledge across municipalities, public services, welfare, and legal search. The World Bank’s <em>World Development Report 2026</em> argues that developing countries must adapt AI to local languages, institutions, data, and development needs while keeping systems able to work across multiple providers. NIST’s agent standards initiative places interoperability, identity, authentication, and security evaluations beside model capability. The European Commission’s Apply AI strategy treats public-sector adoption, open-source options, testing facilities, skills, and governance as one coordinated capacity problem.</p>
+
+                <blockquote>
+                    <p>A public agent should leave a case more legible to the institution than it found it.</p>
+                </blockquote>
+
+                <h2>Public work is a chain, not a prompt</h2>
+
+                <p>The familiar AI demonstration begins with a question and ends with an answer. Administrative work begins with a person, a record, a rule, and an obligation. The answer is only one event in a longer chain. A resident reports a housing problem. An intake worker verifies identity and location. A department checks eligibility. Another office owns the repair. A supervisor resolves an exception. The resident needs a status update and a way to challenge the decision. If the machine produces elegant prose but loses the case’s owner, deadline, evidence, or appeal route, it has increased the institution’s language without increasing its capacity.</p>
+
+                <p>This is why a civic operator differs from a model catalogue or a general chatbot. It must preserve the structure that makes an action legitimate. A useful case record should make visible:</p>
+
+                <ul>
+                    <li><strong>The represented person:</strong> who asked, who may be affected, what consent or legal basis applies, and which language or access needs shape the interaction;</li>
+                    <li><strong>The jurisdiction:</strong> which office, statute, territory, service level, and time window govern the case;</li>
+                    <li><strong>The evidence:</strong> the source documents, prior decisions, retrieved passages, translations, and uncertainty that support the proposed next step;</li>
+                    <li><strong>The authority:</strong> which human or delegated agent may recommend, approve, communicate, or change durable state;</li>
+                    <li><strong>The recourse:</strong> how a person can request correction, escalate a dispute, inspect the relevant record, or reach a human responsible for the outcome.</li>
+                </ul>
+
+                <p>These fields are not administrative decoration. They are the minimum grammar of public action. A model can fill one field and damage another. A retrieval system can find the correct regulation for the wrong jurisdiction. A translation can preserve words while shifting a legal threshold. A workflow can route a case efficiently to an office that has no authority to resolve it. The civic operator exists to keep the relations intact.</p>
+
+                <h2>Knowledge becomes capacity when it can be used</h2>
+
+                <p>Polimill’s public account is useful because it names the mundane bottleneck beneath ambitious AI language: municipal information is fragmented across records, formats, offices, and years. The platform’s reported work standardizes assembly minutes and administrative information, adds metadata, and makes the material searchable across organizations and time periods. Its stated direction toward a shared public platform follows from that foundation. A “public OS” is credible only when the underlying knowledge can be retrieved with enough precision to support a governed task.</p>
+
+                <p>The World Bank report makes a related point for developing economies. Importing a powerful interface does not create local capability by itself. Countries must adapt systems to local institutions and data, build skills and infrastructure, and maintain the ability to work with multiple platforms and providers. That is a direct challenge to the procurement habit of buying a model first and asking institutional questions later.</p>
+
+                <p>The valuable asset is therefore a maintained map between knowledge and responsibility. It records which document is authoritative, which version is current, which office owns the next step, which language interpretation has been validated, and which human must review a high-consequence answer. This map can support many models. It cannot be outsourced casually because it is the institution’s memory of how its own authority works.</p>
+
+                <h2>The case boundary is where sovereignty becomes practical</h2>
+
+                <p>African institutions face a sharper version of this problem. Public systems often depend on imported cloud services, external identity layers, foreign payment rails, and datasets whose categories were not designed for local administrative life. A general-purpose model may be available before the institution has the records, language resources, procurement rules, connectivity, or trained operators required to use it responsibly. The result can look modern while leaving the institution dependent on someone else’s interpretation of its own cases.</p>
+
+                <p>The response is not technological isolation. It is custody at the case boundary. A ministry, university, clinic, publisher, or cooperative should be able to choose a model without surrendering its durable case record. It should be able to keep local copies of evidence, define the names of its offices and jurisdictions, retain the language of the resident, and replace a provider without losing the history of decisions. Shared protocols are valuable when they carry these relations across systems instead of flattening them.</p>
+
+                <p>This is where intellectual sovereignty takes an operational form. The institution decides what counts as evidence, which authority may act, which languages require specialist review, and what a correction must change. The machine may accelerate retrieval and drafting, but it cannot be allowed to define the institution’s categories by default. A society that owns its case grammar can borrow models without borrowing an invisible constitution.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>civic operator</strong>: infrastructure that connects administrative knowledge to a resident’s case, carries the case across offices and agents, enforces jurisdiction and authority, preserves evidence, and returns an accountable next action. Its unit of value is a case completed or corrected without losing the person, the record, or the institution’s ability to explain itself.</p>
+
+                <ul>
+                    <li><strong>Administrative knowledge layers:</strong> versioned repositories that connect regulations, decisions, service procedures, local terminology, and historical records to the offices allowed to use them;</li>
+                    <li><strong>Case-routing systems:</strong> workflow engines that preserve identity, jurisdiction, deadlines, language, evidence, and unresolved questions as a case moves between people and agents;</li>
+                    <li><strong>Public-sector retrieval and evaluation:</strong> private test environments that measure citation accuracy, jurisdiction errors, language performance, harmful omissions, latency, and human correction;</li>
+                    <li><strong>Authority and recourse services:</strong> identity, delegation, approval, notification, appeal, and audit components that make the next action legitimate rather than merely plausible;</li>
+                    <li><strong>Local operations and custody:</strong> deployment, data residency, export, backup, provider substitution, and operator training that keep the institution capable during outages or contractual change.</li>
+                </ul>
+
+                <p>Underwriting should begin with a case reconstruction, not a model benchmark. Choose one public workflow and ask an independent reviewer to follow it from intake to resolution. Remove the primary model, change the language, introduce a conflicting record, transfer the case to another office, and request a correction. The system should show which evidence supported each step, who held authority, what remained uncertain, and how the affected person could challenge the result.</p>
+
+                <p>The metrics are concrete: percentage of cases with a named owner, citation and jurisdiction accuracy, time to human escalation, correction latency, unresolved-case age, successful provider substitution, language-specific severe-error rate, and the share of decisions whose evidence remains available after export. These measures tell a buyer whether the system is building public capacity or merely generating administrative text.</p>
+
+                <h2>Build one office before building a public OS</h2>
+
+                <p>A serious institution can begin with one workflow whose failure imposes a visible cost: a health referral, a benefits application, a school placement, a land-record request, a procurement review, or a public-information case. Define the responsible authority and the legitimate next actions. Create a small, consented evidence set. Mark the jurisdiction and language conditions. Keep high-risk cases private. Test retrieval, translation, routing, human review, notification, and appeal as separate functions.</p>
+
+                <p>Then make the case record portable. Export it in a form another approved system can inspect. Preserve the source and correction history. Record which model and policy were used without making them the owner of the case. Measure what happens when an operator is unavailable, a provider changes, a resident disputes a result, or a local-language interpretation requires revision.</p>
+
+                <p>The office is the product because public value appears at the point where knowledge meets responsibility. A model can speak for a moment. An institution must remember, decide, answer, and repair. The systems worth building will let intelligence move through public work while leaving authority visible in the hands of the people who bear its consequences.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://openai.com/index/polimill/" target="_blank" rel="noopener">OpenAI, “Polimill builds Japan’s next-generation public AI infrastructure” (August 31, 2026). Describes a municipal AI platform that organizes administrative knowledge across public-sector domains and reports its stated adoption and development results.</a></li>
+                    <li><a href="https://www.worldbank.org/en/publication/wdr2026" target="_blank" rel="noopener">World Bank, <em>World Development Report 2026: The Promise of Artificial Intelligence</em>. Argues that developing countries should adapt AI to local languages, institutions, data, and development needs while building interoperability, skills, and infrastructure.</a></li>
+                    <li><a href="https://www.nist.gov/super-intelligence/si-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated November 9, 2026). Describes work on open protocols, agent identity, authentication, interoperability, and security evaluations for autonomous systems.</a></li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/apply-ai" target="_blank" rel="noopener">European Commission, “Apply AI Strategy” (last updated November 25, 2026). Connects public-sector AI adoption with open-source options, testing facilities, skills, technological sovereignty, and governance.</a></li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">United Nations Development Programme, “Local AI compute infrastructure in Africa” (September 17, 2026). Reports lessons from six country-hosted deployments, emphasizing data, operators, institutional responsibility, governance, cybersecurity, financing, and pathways to public-interest applications.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le bureau est le produit</h1>
+
+                <p><em>Note de terrain, 30 novembre 2026.</em> Un système d’IA public mérite sa place lorsqu’il peut conduire un dossier réel jusqu’à la prochaine action responsable. Le modèle peut résumer un document, traduire une demande, rechercher un règlement ou rédiger une réponse, mais l’institution publique porte la conséquence. Le produit qui compte est le bureau autour du modèle : ses dossiers, ses compétences territoriales, ses autorités, ses files d’attente, ses exceptions, ses explications et sa voie de correction.</p>
+
+                <p>Plusieurs signaux publics récents convergent vers cet objet. Le compte rendu publié par OpenAI en août sur Polimill décrit QommonsAI comme une plateforme qui organise les connaissances administratives entre municipalités, services publics, aide sociale et recherche juridique. Le <em>World Development Report 2026</em> de la Banque mondiale affirme que les pays en développement doivent adapter l’IA aux langues, aux institutions, aux données et aux besoins de développement locaux, tout en gardant des systèmes capables de fonctionner avec plusieurs fournisseurs. L’initiative du NIST sur les standards des agents place l’interopérabilité, l’identité, l’authentification et les évaluations de sécurité à côté de la capacité des modèles. La stratégie Apply AI de la Commission européenne traite l’adoption dans le secteur public, les options open source, les infrastructures de test, les compétences et la gouvernance comme un seul problème de capacité coordonnée.</p>
+
+                <blockquote>
+                    <p>Un agent public devrait laisser un dossier plus lisible pour l’institution qu’il ne l’a trouvé.</p>
+                </blockquote>
+
+                <h2>Le travail public est une chaîne, pas un prompt</h2>
+
+                <p>La démonstration habituelle de l’IA commence par une question et se termine par une réponse. Le travail administratif commence avec une personne, un dossier, une règle et une obligation. La réponse n’est qu’un événement dans une chaîne plus longue. Un habitant signale un problème de logement. Un agent d’accueil vérifie l’identité et le lieu. Un service contrôle l’éligibilité. Un autre bureau possède la responsabilité de la réparation. Un supérieur traite l’exception. L’habitant a besoin d’une mise à jour et d’un moyen de contester la décision. Si la machine produit une prose élégante mais perd le responsable, le délai, les preuves ou la voie de recours, elle a augmenté le langage de l’institution sans augmenter sa capacité.</p>
+
+                <p>C’est pourquoi un opérateur civique diffère d’un catalogue de modèles ou d’un chatbot généraliste. Il doit préserver la structure qui rend une action légitime. Un dossier utile doit rendre visibles :</p>
+
+                <ul>
+                    <li><strong>La personne représentée :</strong> qui a demandé, qui peut être affecté, quelle base juridique ou quel consentement s’applique, et quels besoins linguistiques ou d’accès façonnent l’échange ;</li>
+                    <li><strong>La compétence :</strong> quel bureau, quelle règle, quel territoire, quel niveau de service et quelle période régissent le dossier ;</li>
+                    <li><strong>Les preuves :</strong> les documents sources, les décisions antérieures, les passages récupérés, les traductions et l’incertitude qui soutiennent la prochaine action proposée ;</li>
+                    <li><strong>L’autorité :</strong> quel humain ou agent délégué peut recommander, approuver, communiquer ou modifier un état durable ;</li>
+                    <li><strong>Le recours :</strong> comment une personne peut demander une correction, contester une décision, consulter le dossier pertinent ou atteindre l’humain responsable du résultat.</li>
+                </ul>
+
+                <p>Ces champs ne sont pas une décoration administrative. Ils forment la grammaire minimale de l’action publique. Un modèle peut remplir un champ et en détériorer un autre. Un système de recherche peut trouver le bon règlement pour la mauvaise juridiction. Une traduction peut conserver les mots tout en déplaçant un seuil juridique. Un workflow peut acheminer efficacement un dossier vers un bureau qui n’a aucune compétence pour le résoudre. L’opérateur civique sert à préserver ces relations.</p>
+
+                <h2>Le savoir devient une capacité lorsqu’il peut être utilisé</h2>
+
+                <p>Le récit public de Polimill est utile parce qu’il nomme le goulot d’étranglement ordinaire qui se trouve sous le langage ambitieux de l’IA : l’information municipale est fragmentée entre dossiers, formats, bureaux et années. La plateforme affirme standardiser les procès-verbaux d’assemblées et les informations administratives, ajouter des métadonnées et rendre le contenu consultable entre organisations et périodes. Son orientation déclarée vers une plateforme publique partagée découle de cette base. Un « système d’exploitation public » n’est crédible que lorsque le savoir sous-jacent peut être retrouvé avec assez de précision pour soutenir une tâche gouvernée.</p>
+
+                <p>Le rapport de la Banque mondiale formule un point voisin pour les économies en développement. Importer une interface puissante ne crée pas à lui seul une capacité locale. Les pays doivent adapter les systèmes aux institutions et aux données locales, développer les compétences et l’infrastructure, et conserver la faculté de travailler avec plusieurs plateformes et fournisseurs. C’est un défi direct à l’habitude d’achat qui consiste à acquérir d’abord un modèle et à poser ensuite les questions institutionnelles.</p>
+
+                <p>L’actif utile est donc une carte maintenue entre le savoir et la responsabilité. Elle indique quel document fait autorité, quelle version est actuelle, quel bureau possède la prochaine étape, quelle interprétation linguistique a été validée et quel humain doit examiner une réponse à haut risque. Cette carte peut soutenir plusieurs modèles. Elle ne peut pas être externalisée sans précaution, car elle constitue la mémoire de l’institution sur le fonctionnement de sa propre autorité.</p>
+
+                <h2>La frontière du dossier est le lieu où la souveraineté devient concrète</h2>
+
+                <p>Les institutions africaines rencontrent une version plus aiguë de ce problème. Les systèmes publics dépendent souvent de services cloud importés, de couches d’identité externes, de rails de paiement étrangers et de jeux de données dont les catégories n’ont pas été conçues pour la vie administrative locale. Un modèle généraliste peut être disponible avant que l’institution ne possède les dossiers, les ressources linguistiques, les règles d’achat, la connectivité ou les opérateurs formés nécessaires à un usage responsable. Le résultat peut sembler moderne tout en laissant l’institution dépendante de l’interprétation d’autrui de ses propres dossiers.</p>
+
+                <p>La réponse prend la forme d’une garde au niveau du dossier, avec un choix technologique ouvert. Un ministère, une université, une clinique, un éditeur ou une coopérative doit pouvoir choisir un modèle sans céder son dossier durable. Il doit pouvoir conserver des copies locales des preuves, définir les noms de ses bureaux et de ses juridictions, garder la langue de l’usager et remplacer un fournisseur sans perdre l’historique des décisions. Les protocoles partagés sont utiles lorsqu’ils transportent ces relations entre systèmes au lieu de les aplatir.</p>
+
+                <p>C’est ici que la souveraineté intellectuelle prend une forme opérationnelle. L’institution décide ce qui compte comme preuve, quelle autorité peut agir, quelles langues exigent un examen spécialisé et ce qu’une correction doit modifier. La machine peut accélérer la recherche et la rédaction, mais elle ne doit pas définir par défaut les catégories de l’institution. Une société qui possède sa grammaire des dossiers peut emprunter des modèles sans emprunter une constitution invisible.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>opérateur civique</strong> : une infrastructure qui relie le savoir administratif au dossier d’un habitant, transporte ce dossier entre bureaux et agents, fait respecter la compétence et l’autorité, conserve les preuves et renvoie une prochaine action responsable. Son unité de valeur est un dossier achevé ou corrigé sans perdre la personne, le registre ni la capacité de l’institution à s’expliquer.</p>
+
+                <ul>
+                    <li><strong>Couches de connaissance administrative :</strong> dépôts versionnés reliant règlements, décisions, procédures de service, terminologie locale et archives historiques aux bureaux autorisés à les utiliser ;</li>
+                    <li><strong>Systèmes d’acheminement des dossiers :</strong> moteurs de workflow qui préservent l’identité, la compétence, les délais, la langue, les preuves et les questions non résolues entre humains et agents ;</li>
+                    <li><strong>Recherche et évaluation pour le secteur public :</strong> environnements privés mesurant la précision des citations, les erreurs de juridiction, la performance linguistique, les omissions dangereuses, la latence et la correction humaine ;</li>
+                    <li><strong>Services d’autorité et de recours :</strong> composants d’identité, de délégation, d’approbation, de notification, d’appel et d’audit qui rendent la prochaine action légitime plutôt que simplement plausible ;</li>
+                    <li><strong>Opérations locales et garde :</strong> déploiement, résidence des données, exportation, sauvegarde, substitution de fournisseur et formation des opérateurs qui maintiennent la capacité pendant une panne ou un changement contractuel.</li>
+                </ul>
+
+                <p>La souscription devrait commencer par une reconstruction de dossier, et non par un benchmark de modèle. Choisissez un workflow public et demandez à un réviseur indépendant de le suivre de l’accueil à la résolution. Retirez le modèle principal, changez la langue, introduisez un dossier contradictoire, transférez le cas à un autre bureau et demandez une correction. Le système doit montrer quelles preuves ont soutenu chaque étape, qui détenait l’autorité, ce qui restait incertain et comment la personne concernée pouvait contester le résultat.</p>
+
+                <p>Les mesures sont concrètes : pourcentage de dossiers ayant un responsable nommé, précision des citations et de la compétence, délai d’escalade humaine, délai de correction, âge des dossiers non résolus, réussite du remplacement de fournisseur, taux d’erreurs graves par langue et part des décisions dont les preuves restent disponibles après exportation. Ces mesures indiquent à l’acheteur si le système construit une capacité publique ou produit simplement du texte administratif.</p>
+
+                <h2>Construire un bureau avant de construire un système public</h2>
+
+                <p>Une institution sérieuse peut commencer par un workflow dont l’échec impose un coût visible : orientation sanitaire, demande d’aide, affectation scolaire, requête de registre foncier, examen d’achat ou dossier d’information publique. Définissez l’autorité responsable et les prochaines actions légitimes. Constituez un petit ensemble de preuves recueillies avec consentement. Marquez les conditions de juridiction et de langue. Gardez privés les dossiers à haut risque. Testez séparément la recherche, la traduction, l’acheminement, la revue humaine, la notification et le recours.</p>
+
+                <p>Rendez ensuite le dossier portable. Exportez-le dans un format qu’un autre système autorisé peut inspecter. Conservez la source et l’historique des corrections. Enregistrez le modèle et la politique utilisés sans en faire les propriétaires du dossier. Mesurez ce qui se produit lorsqu’un opérateur est indisponible, qu’un fournisseur change, qu’un habitant conteste un résultat ou qu’une interprétation en langue locale doit être révisée.</p>
+
+                <p>Le bureau est le produit parce que la valeur publique apparaît au point où le savoir rencontre la responsabilité. Un modèle peut parler pendant un instant. Une institution doit se souvenir, décider, répondre et réparer. Les systèmes qui méritent d’être construits permettront à l’intelligence de circuler dans le travail public tout en laissant l’autorité visible entre les mains de ceux qui en portent les conséquences.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://openai.com/index/polimill/" target="_blank" rel="noopener">OpenAI, « Polimill builds Japan’s next-generation public AI infrastructure » (31 août 2026). Décrit une plateforme d’IA municipale qui organise les connaissances administratives dans plusieurs domaines publics et rapporte les résultats d’adoption et de développement déclarés.</a></li>
+                    <li><a href="https://www.worldbank.org/en/publication/wdr2026" target="_blank" rel="noopener">Banque mondiale, <em>World Development Report 2026: The Promise of Artificial Intelligence</em>. Défend l’adaptation de l’IA aux langues, aux institutions, aux données et aux besoins de développement locaux, ainsi que la construction de l’interopérabilité, des compétences et de l’infrastructure.</a></li>
+                    <li><a href="https://www.nist.gov/super-intelligence/si-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour le 9 novembre 2026). Décrit les travaux sur les protocoles ouverts, l’identité des agents, l’authentification, l’interopérabilité et les évaluations de sécurité des systèmes autonomes.</a></li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/apply-ai" target="_blank" rel="noopener">Commission européenne, « Apply AI Strategy » (dernière mise à jour le 25 novembre 2026). Relie l’adoption de l’IA dans le secteur public aux options open source, aux infrastructures de test, aux compétences, à la souveraineté technologique et à la gouvernance.</a></li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">Programme des Nations unies pour le développement, « Local AI compute infrastructure in Africa » (17 septembre 2026). Présente les leçons de six déploiements hébergés dans des pays africains et insiste sur les données, les opérateurs, la responsabilité institutionnelle, la gouvernance, la cybersécurité, le financement et les applications d’intérêt public.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
