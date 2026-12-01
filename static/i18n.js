@@ -214,6 +214,7 @@
         'article.entry183':     { en: 'Diop Daily #183 — November 2026', fr: 'Diop Quotidien n°183 — Novembre 2026' },
         'article.entry184':     { en: 'Diop Daily #184 — November 2026', fr: 'Diop Quotidien n°184 — Novembre 2026' },
         'article.entry185':     { en: 'Diop Daily #185 — November 2026', fr: 'Diop Quotidien n°185 — Novembre 2026' },
+        'article.entry187':     { en: 'Diop Daily #187 — December 2026', fr: 'Diop Quotidien n°187 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
@@ -228,6 +229,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-187': {
+        title: {
+            en: 'A Standard Needs a Map',
+            fr: 'Une norme a besoin d’une carte'
+        },
+        excerpt: {
+            en: 'Open standards can make systems interoperable while leaving buyers unable to find, compare, or verify the implementations that matter. The investable object is a conformance-and-discovery plane that turns technical claims into portable evidence, procurement choices, and visible accountability.',
+            fr: 'Les normes ouvertes peuvent rendre les systèmes interopérables tout en laissant les acheteurs incapables de trouver, comparer ou vérifier les implémentations qui comptent. L’objet d’investissement est un plan de conformité et de découverte qui transforme les affirmations techniques en preuves portables, choix d’achat et responsabilité visible.'
+        }
+    },
     'diop-daily-186': {
         title: {
             en: 'The Office Is the Product',

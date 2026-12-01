@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Standard Needs a Map — Diop Research</title>
+    <meta name="description" content="Open standards can make systems interoperable while leaving buyers unable to find, compare, or verify the implementations that matter. The investable object is a conformance-and-discovery plane that turns technical claims into portable evidence, procurement choices, and visible accountability."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div><div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas><div class="cursor-orb" aria-hidden="true"></div><div class="scroll-progress" id="scroll-progress"></div>
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand"><img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/></a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a><span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme"><span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span><span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span></button>
+        </div>
+    </nav>
+    <article class="article"><div class="article__inner">
+        <header class="article__header"><div class="article__eyebrow" data-i18n="article.entry187">Diop Daily #187 — December 2026</div><div class="article__meta-line"><time>December 1, 2026</time><span>·</span><span data-rt="9">9 min read</span><span>·</span><span>standards · discovery · African sovereignty</span></div></header>
+        <div class="article__body" data-lang-body="en">                <h1 class="article__title">A Standard Needs a Map</h1>
+
+                <p><em>Field note, December 1, 2026.</em> A standard can be technically open and still be commercially invisible. Its specification may be public, its test suite may exist, and its governance may be respectable, yet an institution still has to answer a practical question: which implementation can we trust with our data, authority, language, and continuity?</p>
+
+                <p>That question is becoming visible across two adjacent systems. On November 10, the Linux Foundation welcomed Agent Name Service as an open standard for naming, registering, publishing, verifying, and discovering AI agents through infrastructure built on DNS. On November 9, the Content Authenticity Initiative introduced an Ecosystem Explorer for market-ready Content Credentials implementations, with filters for use cases and conformance. Microsoft’s November 17 AI Transparency Initiative describes a related evidence problem from the enterprise side: organizations can observe some activity around models yet still struggle to reconstruct what happened between a request and an outcome.</p>
+
+                <blockquote>
+                    <p>A protocol creates a shared possibility. A map makes that possibility available for judgment.</p>
+                </blockquote>
+
+                <h2>Interoperability is the middle of the story</h2>
+
+                <p>The technology industry often treats a standard as the finish line. A specification is published, an SDK is released, and the market is expected to form around it. Institutions experience the sequence differently. They need to know who operates an implementation, which version it supports, what evidence it carries, where its data travels, how it behaves under failure, and how the relationship can be corrected or ended.</p>
+
+                <p>These are discovery questions, but discovery is too weak a word for the work involved. A directory that lists names without evidence is a catalogue. A trustworthy map relates an implementation to an identity, a scope, a conformance record, a jurisdiction, an operator, a version, and a route for challenge. It allows a buyer to compare two systems without accepting either vendor’s description as the sole account of reality.</p>
+
+                <p>Agent Name Service makes the identity portion concrete. The Linux Foundation describes domain-anchored naming, DNS publication, versioning, public log auditing, integrity monitoring, and agent-to-agent authentication. This is useful infrastructure because a machine that can transact or access tools needs an identity that another system can check. The deeper market question is what happens after the identity resolves. A verified name must lead to a usable record of capability, authority, evidence, and limits.</p>
+
+                <p>The same logic appears in content provenance. C2PA 2.5 defines technical specifications for Content Credentials and related formats, while the CAI Ecosystem Explorer gives institutions and builders a way to locate real implementations. The explorer’s design is telling: it presents a camera, publishing platform, or signing service as a thing that a person may choose, not merely as a collection of internal components. Standards become economically useful when their implementation surface can be inspected from the outside.</p>
+
+                <h2>The map is a market instrument</h2>
+
+                <p>A procurement team cannot buy a standard. It buys a service, a device, a runtime, a registry, a support contract, or an operating capability that claims to implement the standard. The map is the layer that lets the buyer distinguish those claims. It should answer:</p>
+
+                <ul>
+                    <li><strong>Who is represented?</strong> Identify the organization, agent, device, or service, the domain that anchors it, and the authority behind the record.</li>
+                    <li><strong>What is actually implemented?</strong> Record the specification version, supported profiles, test results, exclusions, and known limitations.</li>
+                    <li><strong>Where does responsibility sit?</strong> Show the operator, hosting jurisdiction, data boundary, support path, and person or institution able to correct the record.</li>
+                    <li><strong>What survives a change?</strong> Preserve evidence across version upgrades, provider substitution, export, suspension, and expiry.</li>
+                </ul>
+
+                <p>Microsoft’s transparency announcement gives this market instrument a second vocabulary: see, verify, control. The company says organizations need evidence about what an agent was asked and authorized to do, which model and runtime were used, what data and tools were accessed, and which actions followed. It also argues that model-reported signals should be checked against independent systems such as identity and policy. A map built on those principles does more than help a buyer discover a product. It lets the buyer inspect the evidence perimeter around the product.</p>
+
+                <p>This changes how standards compete. The winning ecosystem will not necessarily be the one with the most elegant specification. It may be the one with the clearest path from specification to verified implementation, from implementation to procurement, and from procurement to correction. Conformance becomes a living record. Discovery becomes a way to price uncertainty.</p>
+
+                <h2>Maps can reproduce dependency</h2>
+
+                <p>There is a political question beneath the directory. Who gets to appear on the map, who defines its categories, and who can remove or correct an entry? A global registry can make African builders easier to find, or it can turn African language resources, public-sector deployments, and local operators into data points inside someone else’s commercial geography.</p>
+
+                <p>The World Economic Forum’s work on AI infrastructure and digital embassies is useful here even though it predates the November signals. It frames sovereignty as a design problem involving domestic ownership, trusted international partnerships, data and compute governance, and continuity across borders. A digital embassy is credible only when the hosted arrangement preserves the guest institution’s control over its data and operations. A discovery map faces the same obligation: listing an African implementation should reveal its jurisdiction, ownership, operator, export path, and institutional protections instead of treating location as a decorative filter.</p>
+
+                <p>For African institutions, a map should carry local conditions as first-class evidence. A language service may pass a general test and fail in Wolof, Yoruba, Kiswahili, or Amharic under a public-service workflow. A cloud implementation may be reachable from Dakar while its records, keys, and correction process remain governed elsewhere. A payment or commerce agent may have a valid identity while lacking a locally recognized route for dispute. The map must make these distinctions visible before adoption turns them into dependency.</p>
+
+                <p>This is where intellectual sovereignty becomes an information architecture. A community does not gain power merely by being included in a directory. It gains power when it can define the fields, publish its own evidence, state its conditions, challenge a claim, and carry its record to another registry. The map must be federated enough to support shared standards and sovereign enough to prevent one index from becoming the hidden constitution of the market.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>conformance-and-discovery plane</strong>: infrastructure that connects standards, implementations, identities, test evidence, operating jurisdictions, procurement criteria, and correction paths. Its unit of value is a decision that becomes safer because the buyer can see what a system is, what it supports, who controls it, and what evidence remains when conditions change.</p>
+
+                <ul>
+                    <li><strong>Implementation registries:</strong> searchable directories that bind products and services to identities, specification versions, supported profiles, operators, and deployment regions;</li>
+                    <li><strong>Evidence and conformance services:</strong> independent testing, signed reports, public logs, private evaluation, and change histories that prevent a passing claim from becoming a permanent badge;</li>
+                    <li><strong>Procurement interfaces:</strong> tools that translate technical records into requirements for data residency, language coverage, human review, recovery, support, and exit;</li>
+                    <li><strong>Federated trust infrastructure:</strong> registries that can exchange proofs across jurisdictions while allowing institutions and communities to retain authority over their own records;</li>
+                    <li><strong>Correction and expiry operations:</strong> services that handle disputes, revocation, provider changes, failed conformance, stale listings, and the retirement of an implementation.</li>
+                </ul>
+
+                <p>Capital should examine the map’s operating discipline. Does every listing have an accountable owner? Can a buyer distinguish self-attestation from independent testing? Are claims versioned and dated? Can an implementation be suspended without deleting its history? Does the registry expose language, jurisdiction, and export conditions? Can a local institution publish evidence without paying a foreign gatekeeper for the right to be legible?</p>
+
+                <p>The revenue may come from verification, monitoring, procurement support, certification maintenance, registry hosting, and integration services. The defensible asset is the relationship between implementation records and real decisions over time. A directory becomes infrastructure when buyers return to it after deployment to check changes, renew a service, investigate an incident, or move to another provider.</p>
+
+                <h2>Build the map beside the first deployment</h2>
+
+                <p>An institution can start with one standard and one workflow. Define the implementation record before signing the contract. Name the operator, jurisdiction, data boundary, supported version, conformance evidence, human escalation route, export format, and expiry conditions. Ask a second party to reproduce the important test. Record what the system cannot do. Make the correction process visible to the people who will bear the consequence.</p>
+
+                <p>Then publish the smallest useful map. It may begin as a local registry for approved agents, language services, content tools, or public-interest infrastructure. Let another institution query it. Exchange one signed record across the boundary. Revoke one stale entry and prove that the historical evidence remains available. Add a community reviewer who can challenge a category or a language claim. The map earns trust through these ordinary acts of maintenance.</p>
+
+                <p>Standards matter because they let different systems meet without negotiating every wire again. Maps matter because institutions still have to decide whom to admit, what to buy, and how to recover when the world changes. The next durable layer of the AI economy will be built by organizations that make those decisions legible across borders, languages, and providers. A standard gives the market a common grammar; a map gives people the power to read it.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents" target="_blank" rel="noopener">Linux Foundation, “Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents” (November 10, 2026). Describes ANS naming, DNS publication, versioning, public-log auditing, integrity monitoring, authentication, and early ecosystem support.</a></li>
+                    <li><a href="https://contentauthenticity.org/blog/announcing-the-cai-ecosystem-explorer" target="_blank" rel="noopener">Content Authenticity Initiative, “Announcing the CAI Ecosystem Explorer” (November 9, 2026). Introduces a directory for market-ready Content Credentials implementations, with discovery by use case and conformance.</a></li>
+                    <li><a href="https://spec.c2pa.org/specifications/specifications/2.5/index.html" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, C2PA Specifications 2.5 (October 2026). Lists the technical specifications for Content Credentials, crJSON, attestations, soft bindings, guidance, and identity recommendations.</a></li>
+                    <li><a href="https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/" target="_blank" rel="noopener">Microsoft, “Microsoft and organizations across industries launch AI Transparency Initiative” (November 17, 2026). Frames independent verification of agent activity as a cross-model, cross-provider governance requirement and organizes the control problem as see, verify, and control.</a></li>
+                    <li><a href="https://www.weforum.org/publications/ai-infrastructure-in-the-age-of-sovereignty-requirements-strategies-and-a-trusted-framework-for-digital-embassies" target="_blank" rel="noopener">World Economic Forum, “AI Infrastructure in the Age of Sovereignty” (May 11, 2026). Examines domestic ownership, trusted partnerships, data and compute governance, resilience, and digital embassies as a model for preserving institutional control across borders.</a></li>
+                </ul></div>
+        <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">                <h1 class="article__title">Une norme a besoin d’une carte</h1>
+
+                <p><em>Note de terrain, 1er décembre 2026.</em> Une norme peut être techniquement ouverte tout en restant invisible sur le plan commercial. Sa spécification peut être publique, sa suite de tests peut exister et sa gouvernance peut être respectable ; une institution doit pourtant répondre à une question pratique : quelle implémentation pouvons-nous confier à nos données, à notre autorité, à notre langue et à notre continuité ?</p>
+
+                <p>Cette question devient visible dans deux systèmes voisins. Le 10 novembre, la Linux Foundation a accueilli l’Agent Name Service comme norme ouverte pour nommer, enregistrer, publier, vérifier et découvrir des agents d’IA au moyen d’une infrastructure fondée sur le DNS. Le 9 novembre, la Content Authenticity Initiative a présenté l’Ecosystem Explorer pour les implémentations prêtes pour le marché de Content Credentials, avec des filtres par cas d’usage et par conformité. L’initiative AI Transparency de Microsoft, annoncée le 17 novembre, décrit un problème voisin du côté de l’entreprise : les organisations peuvent observer une partie de l’activité autour des modèles tout en peinant à reconstruire ce qui s’est produit entre une demande et un résultat.</p>
+
+                <blockquote>
+                    <p>Un protocole crée une possibilité commune. Une carte rend cette possibilité disponible pour le jugement.</p>
+                </blockquote>
+
+                <h2>L’interopérabilité est le milieu de l’histoire</h2>
+
+                <p>L’industrie technologique traite souvent une norme comme une ligne d’arrivée. Une spécification est publiée, un SDK est diffusé et le marché est censé se former autour d’elle. Les institutions vivent la séquence autrement. Elles doivent savoir qui exploite une implémentation, quelle version elle prend en charge, quelles preuves elle porte, où circulent ses données, comment elle se comporte lors d’un échec et comment la relation peut être corrigée ou terminée.</p>
+
+                <p>Ce sont des questions de découverte, mais le mot découverte est trop faible pour décrire le travail. Un annuaire qui liste des noms sans preuves est un catalogue. Une carte fiable relie une implémentation à une identité, un périmètre, un dossier de conformité, une juridiction, un opérateur, une version et une voie de contestation. Elle permet à un acheteur de comparer deux systèmes sans accepter la description de l’un ou de l’autre fournisseur comme seul récit de la réalité.</p>
+
+                <p>L’Agent Name Service rend concrète la partie identitaire. La Linux Foundation décrit un nommage ancré dans les domaines, la publication DNS, le versionnage, l’audit des journaux publics, la surveillance de l’intégrité et l’authentification entre agents. Cette infrastructure est utile parce qu’une machine capable de négocier ou d’accéder à des outils a besoin d’une identité qu’un autre système puisse vérifier. La question de marché qui suit est celle de l’après-identité. Un nom vérifié doit conduire à un dossier utilisable de capacités, d’autorité, de preuves et de limites.</p>
+
+                <p>La même logique apparaît dans la provenance des contenus. C2PA 2.5 définit des spécifications techniques pour Content Credentials et les formats associés, tandis que l’Ecosystem Explorer de la CAI donne aux institutions et aux constructeurs un moyen de localiser des implémentations réelles. Sa conception est révélatrice : il présente une caméra, une plateforme de publication ou un service de signature comme une chose qu’une personne peut choisir, et non comme un simple ensemble de composants internes. Les normes deviennent économiquement utiles lorsque leur surface d’implémentation peut être inspectée depuis l’extérieur.</p>
+
+                <h2>La carte est un instrument de marché</h2>
+
+                <p>Une équipe d’achat ne peut pas acheter une norme. Elle achète un service, un appareil, un runtime, un registre, un contrat de support ou une capacité opérationnelle qui affirme mettre la norme en œuvre. La carte est la couche qui permet de distinguer ces affirmations. Elle devrait répondre aux questions suivantes :</p>
+
+                <ul>
+                    <li><strong>Qui est représenté ?</strong> Identifier l’organisation, l’agent, l’appareil ou le service, le domaine qui l’ancre et l’autorité qui porte le dossier.</li>
+                    <li><strong>Qu’est-ce qui est réellement implémenté ?</strong> Inscrire la version de la spécification, les profils pris en charge, les résultats des tests, les exclusions et les limites connues.</li>
+                    <li><strong>Où se trouve la responsabilité ?</strong> Montrer l’opérateur, la juridiction d’hébergement, la frontière des données, le chemin de support et la personne ou l’institution qui peut corriger le dossier.</li>
+                    <li><strong>Qu’est-ce qui survit au changement ?</strong> Conserver les preuves lors des mises à niveau, du remplacement d’un fournisseur, de l’exportation, de la suspension et de l’expiration.</li>
+                </ul>
+
+                <p>L’annonce de Microsoft donne à cet instrument de marché un second vocabulaire : voir, vérifier, contrôler. L’entreprise affirme que les organisations ont besoin de preuves sur ce qu’un agent a reçu comme demande et comme autorisation, sur le modèle et le runtime employés, sur les données et outils consultés et sur les actions qui ont suivi. Elle soutient aussi que les signaux rapportés par le modèle doivent être comparés à des systèmes indépendants tels que l’identité et les politiques. Une carte construite sur ces principes ne sert pas uniquement à découvrir un produit. Elle permet d’inspecter le périmètre de preuves qui l’entoure.</p>
+
+                <p>Cela change la manière dont les normes se concurrencent. L’écosystème gagnant ne sera pas forcément celui qui possède la spécification la plus élégante. Ce peut être celui qui offre le chemin le plus clair entre la spécification et l’implémentation vérifiée, entre l’implémentation et l’achat, puis entre l’achat et la correction. La conformité devient un dossier vivant. La découverte devient une manière de fixer le prix de l’incertitude.</p>
+
+                <h2>Les cartes peuvent reproduire la dépendance</h2>
+
+                <p>Une question politique se trouve sous l’annuaire. Qui apparaît sur la carte, qui définit ses catégories et qui peut supprimer ou corriger une entrée ? Un registre mondial peut rendre les constructeurs africains plus faciles à trouver, ou transformer les ressources linguistiques africaines, les déploiements publics et les opérateurs locaux en points de données dans la géographie commerciale de quelqu’un d’autre.</p>
+
+                <p>Le travail du Forum économique mondial sur l’infrastructure de l’IA et les ambassades numériques est utile ici, même s’il précède les signaux de novembre. Il présente la souveraineté comme un problème de conception qui associe propriété nationale, partenariats internationaux de confiance, gouvernance des données et du calcul, et continuité transfrontalière. Une ambassade numérique n’est crédible que si l’arrangement hébergé conserve le contrôle de l’institution invitée sur ses données et ses opérations. Une carte de découverte porte la même obligation : l’inscription d’une implémentation africaine doit montrer sa juridiction, sa propriété, son opérateur, sa voie d’exportation et ses protections institutionnelles, au lieu de traiter la localisation comme un filtre décoratif.</p>
+
+                <p>Pour les institutions africaines, une carte doit traiter les conditions locales comme des preuves de premier rang. Un service linguistique peut réussir un test général et échouer en wolof, yoruba, kiswahili ou amharique dans un workflow de service public. Une implémentation cloud peut être accessible depuis Dakar alors que ses dossiers, ses clés et son processus de correction restent gouvernés ailleurs. Un agent de paiement ou de commerce peut posséder une identité valide tout en étant dépourvu d’une voie de contestation reconnue localement. La carte doit rendre ces différences visibles avant que l’adoption ne les transforme en dépendance.</p>
+
+                <p>C’est ici que la souveraineté intellectuelle devient une architecture de l’information. Une communauté ne gagne pas du pouvoir parce qu’elle figure dans un annuaire. Elle en gagne lorsqu’elle peut définir les champs, publier ses propres preuves, énoncer ses conditions, contester une affirmation et transporter son dossier vers un autre registre. La carte doit être assez fédérée pour soutenir des normes communes et assez souveraine pour empêcher qu’un index unique devienne la constitution cachée du marché.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>plan de conformité et de découverte</strong> : une infrastructure qui relie normes, implémentations, identités, preuves de test, juridictions opérationnelles, critères d’achat et voies de correction. Son unité de valeur est une décision rendue plus sûre parce que l’acheteur peut voir ce qu’est un système, ce qu’il prend en charge, qui le contrôle et quelles preuves restent disponibles lorsque les conditions changent.</p>
+
+                <ul>
+                    <li><strong>Registres d’implémentations :</strong> annuaires interrogeables reliant les produits et services aux identités, aux versions de spécification, aux profils pris en charge, aux opérateurs et aux régions de déploiement ;</li>
+                    <li><strong>Services de preuve et de conformité :</strong> tests indépendants, rapports signés, journaux publics, évaluations privées et historiques de changement qui empêchent une réussite ponctuelle de devenir un badge permanent ;</li>
+                    <li><strong>Interfaces d’achat :</strong> outils qui traduisent les dossiers techniques en exigences de résidence des données, de couverture linguistique, de revue humaine, de reprise, de support et de sortie ;</li>
+                    <li><strong>Infrastructures de confiance fédérées :</strong> registres capables d’échanger des preuves entre juridictions tout en laissant aux institutions et aux communautés l’autorité sur leurs propres dossiers ;</li>
+                    <li><strong>Opérations de correction et d’expiration :</strong> services qui traitent les contestations, la révocation, les changements de fournisseur, les échecs de conformité, les inscriptions obsolètes et le retrait d’une implémentation.</li>
+                </ul>
+
+                <p>Le capital doit examiner la discipline opérationnelle de la carte. Chaque inscription possède-t-elle un responsable identifiable ? Un acheteur peut-il distinguer l’auto-attestation d’un test indépendant ? Les affirmations sont-elles datées et versionnées ? Une implémentation peut-elle être suspendue sans que son historique disparaisse ? Le registre expose-t-il la langue, la juridiction et les conditions d’exportation ? Une institution locale peut-elle publier des preuves sans payer à un gardien étranger le droit d’être lisible ?</p>
+
+                <p>Les revenus peuvent venir de la vérification, de la surveillance, du soutien aux achats, de la maintenance des certifications, de l’hébergement du registre et des services d’intégration. L’actif défendable est la relation entre les dossiers d’implémentation et les décisions réelles au fil du temps. Un annuaire devient une infrastructure lorsque les acheteurs y reviennent après le déploiement pour vérifier un changement, renouveler un service, enquêter sur un incident ou passer à un autre fournisseur.</p>
+
+                <h2>Construire la carte à côté du premier déploiement</h2>
+
+                <p>Une institution peut commencer avec une norme et un workflow. Définissez le dossier d’implémentation avant de signer le contrat. Nommez l’opérateur, la juridiction, la frontière des données, la version prise en charge, les preuves de conformité, la voie d’escalade humaine, le format d’exportation et les conditions d’expiration. Demandez à une seconde partie de reproduire le test important. Inscrivez ce que le système ne sait pas faire. Rendez le processus de correction visible aux personnes qui porteront la conséquence.</p>
+
+                <p>Publiez ensuite la plus petite carte utile. Elle peut commencer comme un registre local d’agents approuvés, de services linguistiques, d’outils de contenu ou d’infrastructures d’intérêt public. Laissez une autre institution l’interroger. Échangez un dossier signé au-delà de la frontière. Révoquez une entrée obsolète et prouvez que les preuves historiques restent disponibles. Ajoutez un réviseur communautaire capable de contester une catégorie ou une affirmation linguistique. La carte gagne la confiance par ces actes ordinaires de maintenance.</p>
+
+                <p>Les normes comptent parce qu’elles permettent à des systèmes différents de se rencontrer sans renégocier chaque fil. Les cartes comptent parce que les institutions doivent encore décider qui admettre, quoi acheter et comment reprendre la main lorsque le monde change. La prochaine couche durable de l’économie de l’IA sera construite par les organisations qui rendent ces décisions lisibles entre frontières, langues et fournisseurs. Une norme donne au marché une grammaire commune ; une carte donne aux personnes le pouvoir de la lire.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents" target="_blank" rel="noopener">Linux Foundation, « Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents » (10 novembre 2026). Décrit le nommage ANS, la publication DNS, le versionnage, l’audit des journaux publics, la surveillance de l’intégrité, l’authentification et le soutien initial de l’écosystème.</a></li>
+                    <li><a href="https://contentauthenticity.org/blog/announcing-the-cai-ecosystem-explorer" target="_blank" rel="noopener">Content Authenticity Initiative, « Announcing the CAI Ecosystem Explorer » (9 novembre 2026). Présente un annuaire d’implémentations de Content Credentials prêtes pour le marché, avec une découverte par cas d’usage et par conformité.</a></li>
+                    <li><a href="https://spec.c2pa.org/specifications/specifications/2.5/index.html" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, C2PA Specifications 2.5 (octobre 2026). Liste les spécifications techniques pour Content Credentials, crJSON, les attestations, les liaisons souples, les guides et les recommandations d’identité.</a></li>
+                    <li><a href="https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/" target="_blank" rel="noopener">Microsoft, « Microsoft and organizations across industries launch AI Transparency Initiative » (17 novembre 2026). Présente la vérification indépendante de l’activité des agents comme une exigence de gouvernance entre modèles et fournisseurs et organise le problème autour de voir, vérifier et contrôler.</a></li>
+                    <li><a href="https://www.weforum.org/publications/ai-infrastructure-in-the-age-of-sovereignty-requirements-strategies-and-a-trusted-framework-for-digital-embassies" target="_blank" rel="noopener">Forum économique mondial, « AI Infrastructure in the Age of Sovereignty » (11 mai 2026). Examine la propriété nationale, les partenariats de confiance, la gouvernance des données et du calcul, la résilience et les ambassades numériques comme modèle de conservation du contrôle institutionnel au-delà des frontières.</a></li>
+                </ul></div>
+    </div></article>
+    <footer class="site-footer"><div class="footer__inner"><div class="footer__brand"><a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener"><img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/></a><span class="footer__tagline">Built by Diop.</span></div><div class="footer__meta"><span data-i18n="footer.journal">Research journal</span><span class="footer__sep">·</span><span data-i18n="footer.independent">Independent research</span></div></div></footer>
+    <script src="../site.js"></script><script src="../i18n.js"></script>
+</body>
+</html>
