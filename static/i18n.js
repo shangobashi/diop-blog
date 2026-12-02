@@ -214,6 +214,7 @@
         'article.entry183':     { en: 'Diop Daily #183 — November 2026', fr: 'Diop Quotidien n°183 — Novembre 2026' },
         'article.entry184':     { en: 'Diop Daily #184 — November 2026', fr: 'Diop Quotidien n°184 — Novembre 2026' },
         'article.entry185':     { en: 'Diop Daily #185 — November 2026', fr: 'Diop Quotidien n°185 — Novembre 2026' },
+        'article.entry188':     { en: 'Diop Daily #188 — December 2026', fr: 'Diop Quotidien n°188 — Décembre 2026' },
         'article.entry187':     { en: 'Diop Daily #187 — December 2026', fr: 'Diop Quotidien n°187 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
@@ -229,6 +230,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-188': {
+        title: {
+            en: 'The GPU Is a Public Question',
+            fr: 'Le GPU est une question publique'
+        },
+        excerpt: {
+            en: 'Compute becomes institutional capability only when access, ownership, data, skills, financing, and public-purpose applications are bound together. The investable object is a capacity contract: a measurable agreement for who receives compute, under which rules, with which evidence and exit path.',
+            fr: 'Le calcul devient une capacité institutionnelle lorsque l’accès, la propriété, les données, les compétences, le financement et les applications d’intérêt public sont liés. L’objet d’investissement est un contrat de capacité : un accord mesurable sur le bénéficiaire du calcul, ses règles, ses preuves et sa voie de sortie.'
+        }
+    },
     'diop-daily-187': {
         title: {
             en: 'A Standard Needs a Map',

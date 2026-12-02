@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The GPU Is a Public Question — Diop Research</title>
+    <meta name="description" content="Compute becomes institutional capability only when access, ownership, data, skills, financing, and public-purpose applications are bound together. The investable object is a capacity contract: a measurable agreement for who receives compute, under which rules, with which evidence and exit path."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="19.78" y1="4.22" x2="18.36" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry188">Diop Daily #188 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 2, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>compute capacity · African sovereignty · infrastructure finance</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The GPU Is a Public Question</h1>
+
+                <p><em>Field note, December 2, 2026.</em> A GPU looks like a machine component until an institution must decide who may use it, for which work, under what conditions, and with what consequence for the people who paid for it. At that moment compute becomes a public question. The hardware remains physical, yet its value depends on an agreement among operators, researchers, governments, companies, and communities.</p>
+
+                <p>Three recent signals make this agreement easier to see. The United Nations Development Programme’s September study of six country-hosted deployments in Africa links useful compute to accessible data, skilled operators, institutional responsibility, governance, cybersecurity, sustainable financing, and identifiable public-interest applications. The European Commission’s July call for up to seven AI Gigafactories treats training, inference, fine-tuning, energy-efficient data centres, funding, and strategic autonomy as one infrastructure programme. Google’s November guidance on TPU model design shows the engineering side of the same problem: model shape, routing, parallelism, and hardware topology determine utilization, cost, and serving latency.</p>
+
+                <blockquote>
+                    <p>Compute becomes capability when an institution can promise its use, measure its cost, govern its access, and carry its results forward.</p>
+                </blockquote>
+
+                <h2>Capacity is an allocation, not a pile of chips</h2>
+
+                <p>Infrastructure announcements often count processors, sites, or investment. Those figures describe potential. A public laboratory experiences capacity through a queue, a service level, a budget, a power constraint, a data boundary, and a person who can solve the problem when the system stops behaving as promised. A university with a large cluster and no trained operators owns equipment; it does not yet possess dependable research capacity. A ministry with an inference endpoint but no local data policy may have access to a model while lacking control over the work the model performs.</p>
+
+                <p>The UNDP study is valuable because it follows compute beyond procurement. Its evidence comes from deployments in Kenya, Malawi, Rwanda, South Africa, Togo, and Zambia, and it identifies the surrounding conditions that turn machines into sustained national capability. The lesson is concrete: a cluster must be attached to a responsible institution, usable data, skilled operators, a governance arrangement, a financing plan, and a route from priority applications to operating services. These are contractual relationships even when nobody writes them into one document.</p>
+
+                <p>This changes the question an investor or public buyer should ask. “How many accelerators are installed?” is a starting metric. The harder questions concern the right to use them and the durability of that right:</p>
+
+                <ul>
+                    <li>Which institutions receive capacity, and can their allocation be audited?</li>
+                    <li>What workloads qualify for priority access, and who decides when a public-interest task displaces a commercial one?</li>
+                    <li>Which data, weights, logs, and outputs remain under local custody?</li>
+                    <li>What happens when electricity, connectivity, a vendor, or a skilled operator becomes unavailable?</li>
+                    <li>How is the value of the workload measured after the GPU hour has been consumed?</li>
+                </ul>
+
+                <p>A capacity contract answers these questions in operational language. It binds a unit of compute to an owner, a workload class, a price or subsidy, an energy and carbon boundary, a service level, an evidence requirement, and an exit route. The contract can be commercial, public, cooperative, or mixed. Its function is the same: convert an abstract hardware promise into a capability that someone can depend on.</p>
+
+                <h2>The machine has an economic grammar</h2>
+
+                <p>Google’s TPU guidance makes an important point for buyers who usually encounter performance through a benchmark table. Hardware efficiency is shaped before a workload reaches production. Dimension choices, static and dynamic shapes, expert routing, parallelism, memory traffic, and compiler behaviour can change the utilization and serving latency of a model. Google’s measured results are specific to its configurations, so they should not be generalized into a universal ranking. They do establish a broader engineering truth: compute economics are designed at the boundary between the model and the machine.</p>
+
+                <p>That boundary deserves its own ledger. A serious capacity contract should record the workload assumptions that make its price credible: model family, context length, batch profile, latency target, accelerator type, memory requirement, data movement, retry policy, and human review. Otherwise a buyer purchases an hourly rate while carrying an unknown cost of padding, idle memory, queue delay, failed runs, and rework.</p>
+
+                <p>The ledger also has a political dimension. If an institution imports a model whose tokenization, language coverage, or serving profile was optimized elsewhere, it may pay for waste that it cannot see. A local-language service may consume more tokens for the same public interaction. A rural deployment may value offline or edge inference more than a peak cloud benchmark. A research lab may need reproducibility and export more than it needs the fastest possible first response. The capacity contract should let the institution state these priorities instead of accepting the supplier’s default metric as neutral.</p>
+
+                <h2>Sovereignty lives in the terms of access</h2>
+
+                <p>The European Gigafactories programme frames compute as a strategic asset for start-ups, small and medium-sized businesses, academia, industry, and public authorities. Its stated design combines processors, software, cloud stacks, high-speed connectivity, energy-efficient data centres, public funding, and private investment. The important feature is the access model. Strategic autonomy requires an institution to have a credible way to use infrastructure within a legal and operational environment it can influence.</p>
+
+                <p>African sovereignty requires the same clarity without copying Europe’s scale or institutional form. Country-hosted compute can be useful when the host can define priority workloads, retain evidence, train operators, finance maintenance, and move between suppliers. It becomes a symbol rather than a capability when the machines sit inside a project whose data, expertise, replacement parts, and decision rights remain external.</p>
+
+                <p>This is why a Pan-African compute strategy should treat federation as a contractual problem. A Senegalese university, a Kenyan health institute, a Nigerian publisher, and a regional public service may share capacity while retaining different data rules, languages, research priorities, and accountability structures. They need a common way to describe a workload, request a slice of capacity, prove how it was used, export its outputs, and challenge an allocation. Federation can lower the cost of specialized infrastructure while preserving institutional difference.</p>
+
+                <p>Cheikh Anta Diop’s method offers a useful discipline here. Sovereignty is demonstrated by the ability to produce, test, and organize knowledge under conditions one can explain. In compute, that means the institution must know what its machines are doing, why a workload was admitted, which results are reproducible, and how the capability can survive a change of vendor or grant. A rack becomes an intellectual instrument only when the institution can govern the chain from power to result.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>capacity contract layer</strong>: infrastructure that packages compute access with workload admission, metering, scheduling, energy and data governance, operator support, evidence, and exit. Its unit of value is a successful workload delivered under terms that a buyer can inspect and renew. This is different from selling accelerators, renting generic cloud time, or publishing another model catalogue.</p>
+
+                <ul>
+                    <li><strong>Capacity brokers for institutions:</strong> systems that match research, public-service, and commercial workloads to federated accelerators while preserving each institution’s allocation rules and data boundaries;</li>
+                    <li><strong>Workload metering and cost evidence:</strong> ledgers that attribute accelerator time, memory, energy, retries, queue delay, human review, and successful outputs to the responsible project;</li>
+                    <li><strong>Local operator networks:</strong> training, maintenance, security, and deployment services that turn country-hosted machines into dependable institutions rather than isolated installations;</li>
+                    <li><strong>Portable performance contracts:</strong> agreements that specify latency, throughput, reproducibility, export, backup, and provider-substitution obligations instead of promising an undifferentiated number of GPU hours;</li>
+                    <li><strong>Public-purpose application funds:</strong> financing mechanisms that connect capacity to defined language, health, education, climate, research, and administrative workloads with measurable outcomes.</li>
+                </ul>
+
+                <p>Capital should underwrite the contract’s renewal conditions. Can the operator prove utilization without exposing protected data? Can a buyer move a workload to another approved site? Does the scheduler reserve capacity for public-interest work without turning the system into an opaque political queue? Are energy and maintenance costs visible? Can local operators repair or replace critical components? Does the evidence show a useful result, or only that a machine was busy?</p>
+
+                <p>The strongest businesses in this layer may combine software revenue with long-duration service agreements, training, financing, and operations. Their defensible asset is the institutional map between workloads and capacity: which tasks are safe to run, which resources they require, how they perform in local conditions, and which outputs justify continued access. That map compounds through use. It also gives smaller institutions a bargaining position against infrastructure providers that would otherwise price every request as an isolated transaction.</p>
+
+                <h2>Write the first contract around one workload</h2>
+
+                <p>An institution can begin without waiting for a national cluster. Select one workload whose purpose, data boundary, success condition, and responsible owner are clear. Measure the baseline cost and latency. Run the workload on an approved local or external resource. Record the model, hardware, software environment, energy assumptions, retries, human review, and output quality. Export the evidence and reproduce the result on a second approved path.</p>
+
+                <p>Then write the terms that usually remain implicit: who may submit jobs, what receives priority, what data may leave the site, how long results are retained, what happens during an outage, how a supplier change is handled, and which local person can make an emergency decision. Add a review date. Capacity that cannot be revised becomes dependency; capacity that can be inspected and renegotiated becomes institutional power.</p>
+
+                <p>The GPU is a public question because compute distributes the ability to think, test, publish, and decide. Africa does not need to imitate every foreign infrastructure programme to claim that ability. It needs contracts, operators, archives, financing, and federated institutions that make capacity answerable to the work it is meant to serve. The decisive asset will be the agreement that lets a community turn a machine into a durable instrument of its own intelligence.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">United Nations Development Programme, “Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use” (September 17, 2026). Reports lessons from deployments in Kenya, Malawi, Rwanda, South Africa, Togo, and Zambia, emphasizing data, operators, institutional responsibility, governance, cybersecurity, financing, and pathways to public-interest applications.</a></li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion" target="_blank" rel="noopener">European Commission, “EU launches AI Gigafactories call to boost Europe's computing capacity and unlock more than €30 billion in investment” (July 30, 2026; last update July 31, 2026). Describes a programme combining processors, software, cloud stacks, connectivity, energy-efficient data centres, public funding, and access for companies, academia, and public authorities.</a></li>
+                    <li><a href="https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/" target="_blank" rel="noopener">Google Developers Blog, “TPU Model Design Considerations and Optimization Guide” (November 16, 2026). Explains how model shapes, routing, parallelism, memory, and hardware topology affect performance per total cost of ownership and serving latency; measured figures are configuration-specific.</a></li>
+                    <li><a href="https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/" target="_blank" rel="noopener">Google Developers Blog, “Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips” (November 30, 2026). Provides a public account of large-scale mixture-of-experts training, including communication, memory, throughput, and scaling-efficiency constraints.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le GPU est une question publique</h1>
+
+                <p><em>Note de terrain, 2 décembre 2026.</em> Un GPU ressemble à un composant jusqu’au moment où une institution doit décider qui peut l’utiliser, pour quel travail, dans quelles conditions et avec quelles conséquences pour les personnes qui l’ont financé. À cet instant, le calcul devient une question publique. Le matériel reste physique, mais sa valeur dépend d’un accord entre opérateurs, chercheurs, gouvernements, entreprises et communautés.</p>
+
+                <p>Trois signaux récents rendent cet accord plus visible. L’étude publiée en septembre par le Programme des Nations unies pour le développement sur six déploiements hébergés dans des pays africains relie le calcul utile aux données accessibles, aux opérateurs qualifiés, à la responsabilité institutionnelle, à la gouvernance, à la cybersécurité, au financement durable et à des applications d’intérêt public identifiables. L’appel lancé en juillet par la Commission européenne pour créer jusqu’à sept gigafactories de l’IA traite le calcul pour l’entraînement, l’inférence et le réglage fin, les centres de données efficaces sur le plan énergétique, le financement et l’autonomie stratégique comme un seul programme d’infrastructure. Les recommandations publiées par Google en novembre sur la conception des modèles pour TPU montrent le même problème du côté de l’ingénierie : la forme des modèles, le routage, le parallélisme et la topologie matérielle déterminent l’utilisation, le coût et la latence de service.</p>
+
+                <blockquote>
+                    <p>Le calcul devient une capacité lorsqu’une institution peut promettre son usage, mesurer son coût, gouverner son accès et prolonger ses résultats.</p>
+                </blockquote>
+
+                <h2>La capacité est une allocation, pas un tas de puces</h2>
+
+                <p>Les annonces d’infrastructure comptent souvent les processeurs, les sites ou les investissements. Ces chiffres décrivent un potentiel. Un laboratoire public vit la capacité à travers une file d’attente, un niveau de service, un budget, une contrainte énergétique, une frontière de données et une personne capable de résoudre le problème lorsque le système cesse de tenir sa promesse. Une université qui possède un grand cluster sans opérateurs formés possède un équipement ; elle ne possède pas encore une capacité de recherche fiable. Un ministère qui dispose d’un point d’inférence sans politique locale des données peut accéder à un modèle tout en manquant de contrôle sur le travail que ce modèle accomplit.</p>
+
+                <p>L’étude du PNUD est utile parce qu’elle suit le calcul au-delà de l’achat. Ses éléments proviennent de déploiements au Kenya, au Malawi, au Rwanda, en Afrique du Sud, au Togo et en Zambie, et elle identifie les conditions qui transforment les machines en capacité nationale durable. La leçon est concrète : un cluster doit être rattaché à une institution responsable, à des données utilisables, à des opérateurs qualifiés, à un dispositif de gouvernance, à un plan de financement et à un chemin qui mène des applications prioritaires aux services opérationnels. Ce sont des relations contractuelles, même si personne ne les rassemble dans un seul document.</p>
+
+                <p>Cela change la question qu’un investisseur ou un acheteur public devrait poser. « Combien d’accélérateurs sont installés ? » fournit un premier indicateur. Les questions plus difficiles portent sur le droit d’usage et la durabilité de ce droit :</p>
+
+                <ul>
+                    <li>Quelles institutions reçoivent de la capacité, et leur allocation peut-elle être auditée ?</li>
+                    <li>Quels workloads reçoivent un accès prioritaire, et qui décide lorsqu’une tâche d’intérêt public doit passer avant une tâche commerciale ?</li>
+                    <li>Quelles données, quels poids, quels journaux et quels résultats restent sous garde locale ?</li>
+                    <li>Que se passe-t-il lorsque l’électricité, la connectivité, un fournisseur ou un opérateur qualifié devient indisponible ?</li>
+                    <li>Comment mesure-t-on la valeur du workload après la consommation de l’heure de GPU ?</li>
+                </ul>
+
+                <p>Un contrat de capacité répond à ces questions dans le langage de l’exploitation. Il relie une unité de calcul à un propriétaire, une catégorie de workload, un prix ou une subvention, une frontière énergétique et carbone, un niveau de service, une exigence de preuve et une voie de sortie. Le contrat peut être commercial, public, coopératif ou mixte. Sa fonction reste la même : transformer une promesse matérielle abstraite en capacité dont quelqu’un peut dépendre.</p>
+
+                <h2>La machine possède une grammaire économique</h2>
+
+                <p>Le guide de Google consacré aux TPU formule un point important pour les acheteurs qui découvrent habituellement la performance dans un tableau de benchmarks. L’efficacité matérielle est façonnée avant l’arrivée d’un workload en production. Les choix de dimensions, les formes statiques et dynamiques, le routage des experts, le parallélisme, le trafic mémoire et le comportement du compilateur peuvent modifier l’utilisation et la latence de service d’un modèle. Les résultats mesurés par Google sont propres à ses configurations et ne doivent pas être transformés en classement universel. Ils établissent toutefois une vérité d’ingénierie plus large : l’économie du calcul se conçoit à la frontière entre le modèle et la machine.</p>
+
+                <p>Cette frontière mérite son propre registre. Un contrat de capacité sérieux devrait inscrire les hypothèses de workload qui rendent son prix crédible : famille de modèles, longueur de contexte, profil de batch, objectif de latence, type d’accélérateur, besoin mémoire, déplacement des données, politique de nouvelle tentative et revue humaine. Sans ces données, l’acheteur paie un tarif horaire tout en portant un coût inconnu lié au padding, à la mémoire inactive, à l’attente dans la file, aux exécutions échouées et au retravail.</p>
+
+                <p>Le registre possède aussi une dimension politique. Si une institution importe un modèle dont la tokenisation, la couverture linguistique ou le profil de service a été optimisé ailleurs, elle peut payer un gaspillage qu’elle ne voit pas. Un service en langue locale peut consommer davantage de tokens pour la même interaction publique. Un déploiement rural peut donner plus de valeur à l’inférence hors ligne ou en périphérie qu’à un benchmark cloud maximal. Un laboratoire peut avoir besoin de reproductibilité et d’exportation davantage que de la première réponse la plus rapide. Le contrat de capacité doit permettre à l’institution d’énoncer ces priorités au lieu d’accepter la métrique par défaut du fournisseur comme une donnée neutre.</p>
+
+                <h2>La souveraineté vit dans les conditions d’accès</h2>
+
+                <p>Le programme européen des Gigafactories présente le calcul comme un actif stratégique pour les start-up, les petites et moyennes entreprises, le monde académique, l’industrie et les autorités publiques. Sa conception déclarée combine processeurs, logiciels, piles cloud, connectivité à haut débit, centres de données efficaces sur le plan énergétique, financement public et investissement privé. L’élément important est le modèle d’accès. L’autonomie stratégique exige qu’une institution possède un moyen crédible d’utiliser une infrastructure dans un environnement juridique et opérationnel qu’elle peut influencer.</p>
+
+                <p>La souveraineté africaine exige la même précision sans copier l’échelle ni la forme institutionnelle de l’Europe. Un calcul hébergé dans un pays peut être utile lorsque l’hôte peut définir les workloads prioritaires, conserver les preuves, former les opérateurs, financer la maintenance et changer de fournisseur. Il devient un symbole plutôt qu’une capacité lorsque les machines appartiennent à un projet dont les données, l’expertise, les pièces de remplacement et les droits de décision restent extérieurs.</p>
+
+                <p>C’est pourquoi une stratégie panafricaine du calcul doit traiter la fédération comme un problème contractuel. Une université sénégalaise, un institut de santé kényan, un éditeur nigérian et un service public régional peuvent partager une capacité tout en conservant des règles de données, des langues, des priorités de recherche et des structures de responsabilité différentes. Ils ont besoin d’une manière commune de décrire un workload, de demander une part de capacité, de prouver son utilisation, d’exporter ses résultats et de contester une allocation. La fédération peut réduire le coût d’une infrastructure spécialisée tout en préservant la différence institutionnelle.</p>
+
+                <p>La méthode de Cheikh Anta Diop offre ici une discipline utile. La souveraineté se démontre par la capacité à produire, tester et organiser le savoir dans des conditions que l’on peut expliquer. Dans le calcul, cela signifie que l’institution doit savoir ce que font ses machines, pourquoi un workload a été admis, quels résultats sont reproductibles et comment la capacité peut survivre à un changement de fournisseur ou de subvention. Un rack ne devient un instrument intellectuel que lorsque l’institution peut gouverner la chaîne qui va de l’énergie au résultat.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de contrats de capacité</strong> : une infrastructure qui associe l’accès au calcul à l’admission des workloads, au comptage, à la planification, à la gouvernance de l’énergie et des données, au soutien des opérateurs, aux preuves et à la sortie. Son unité de valeur est un workload réussi, livré selon des conditions qu’un acheteur peut inspecter et renouveler. Cette couche se distingue de la vente d’accélérateurs, de la location générique de cloud ou de la publication d’un catalogue supplémentaire de modèles.</p>
+
+                <ul>
+                    <li><strong>Courtiers de capacité pour les institutions :</strong> systèmes qui associent des workloads de recherche, de service public et d’entreprise à des accélérateurs fédérés tout en préservant les règles d’allocation et les frontières de données de chaque institution ;</li>
+                    <li><strong>Comptage des workloads et preuves de coût :</strong> registres qui attribuent le temps d’accélérateur, la mémoire, l’énergie, les nouvelles tentatives, l’attente et la revue humaine au projet responsable, ainsi qu’aux résultats réussis ;</li>
+                    <li><strong>Réseaux d’opérateurs locaux :</strong> services de formation, de maintenance, de sécurité et de déploiement qui transforment les machines hébergées dans un pays en institutions fiables plutôt qu’en installations isolées ;</li>
+                    <li><strong>Contrats de performance portables :</strong> accords qui précisent la latence, le débit, la reproductibilité, l’exportation, la sauvegarde et le remplacement du fournisseur au lieu de promettre un nombre indifférencié d’heures GPU ;</li>
+                    <li><strong>Fonds pour les applications d’intérêt public :</strong> mécanismes de financement qui relient la capacité à des workloads définis dans les langues, la santé, l’éducation, le climat, la recherche et l’administration, avec des résultats mesurables.</li>
+                </ul>
+
+                <p>Le capital doit évaluer les conditions de renouvellement du contrat. L’opérateur peut-il prouver l’utilisation sans exposer de données protégées ? L’acheteur peut-il déplacer un workload vers un autre site approuvé ? Le planificateur réserve-t-il de la capacité au travail d’intérêt public sans transformer le système en file politique opaque ? Les coûts d’énergie et de maintenance sont-ils visibles ? Des opérateurs locaux peuvent-ils réparer ou remplacer les composants critiques ? Les preuves montrent-elles un résultat utile, ou seulement qu’une machine était occupée ?</p>
+
+                <p>Les entreprises les plus solides de cette couche peuvent associer revenus logiciels, contrats de service de longue durée, formation, financement et opérations. Leur actif défendable est la carte institutionnelle entre workloads et capacité : quelles tâches peuvent être exécutées sans danger, quelles ressources elles exigent, comment elles se comportent dans les conditions locales et quels résultats justifient le maintien de l’accès. Cette carte se renforce par l’usage. Elle donne aussi aux petites institutions une position de négociation face aux fournisseurs d’infrastructure qui, autrement, pourraient facturer chaque demande comme une transaction isolée.</p>
+
+                <h2>Écrire le premier contrat autour d’un workload</h2>
+
+                <p>Une institution peut commencer sans attendre un cluster national. Choisissez un workload dont le but, la frontière de données, la condition de réussite et le responsable sont clairs. Mesurez le coût et la latence de référence. Exécutez le workload sur une ressource locale ou externe approuvée. Inscrivez le modèle, le matériel, l’environnement logiciel, les hypothèses énergétiques, les nouvelles tentatives et la qualité du résultat. Exportez les preuves et reproduisez le résultat sur une seconde voie approuvée.</p>
+
+                <p>Rédigez ensuite les conditions qui restent souvent implicites : qui peut soumettre des tâches, ce qui reçoit la priorité, quelles données peuvent sortir du site, combien de temps les résultats sont conservés, ce qui se produit pendant une panne, comment un changement de fournisseur est géré et quelle personne locale peut prendre une décision d’urgence. Ajoutez une date de revue. Une capacité qui ne peut pas être révisée devient une dépendance ; une capacité qui peut être inspectée et renégociée devient un pouvoir institutionnel.</p>
+
+                <p>Le GPU est une question publique parce que le calcul distribue la capacité de penser, tester, publier et décider. L’Afrique n’a pas besoin d’imiter chaque programme d’infrastructure étranger pour revendiquer cette capacité. Elle a besoin de contrats, d’opérateurs, d’archives, de financements et d’institutions fédérées qui rendent la capacité responsable du travail qu’elle doit servir. L’actif décisif sera l’accord qui permet à une communauté de transformer une machine en instrument durable de sa propre intelligence.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">Programme des Nations unies pour le développement, « Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use » (17 septembre 2026). Présente les leçons de déploiements au Kenya, au Malawi, au Rwanda, en Afrique du Sud, au Togo et en Zambie, en insistant sur les données, les opérateurs, la responsabilité institutionnelle, la gouvernance, la cybersécurité, le financement et les applications d’intérêt public.</a></li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion" target="_blank" rel="noopener">Commission européenne, « EU launches AI Gigafactories call to boost Europe's computing capacity and unlock more than €30 billion in investment » (30 juillet 2026 ; dernière mise à jour le 31 juillet 2026). Décrit un programme combinant processeurs, logiciels, piles cloud, connectivité, centres de données efficaces, financement public et accès pour les entreprises, le monde académique et les autorités publiques.</a></li>
+                    <li><a href="https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/" target="_blank" rel="noopener">Google Developers Blog, « TPU Model Design Considerations and Optimization Guide » (16 novembre 2026). Explique comment les formes de modèle, le routage, le parallélisme, la mémoire et la topologie matérielle influencent la performance par coût total de possession et la latence de service ; les chiffres mesurés dépendent de la configuration.</a></li>
+                    <li><a href="https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/" target="_blank" rel="noopener">Google Developers Blog, « Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips » (30 novembre 2026). Donne un compte rendu public de l’entraînement à grande échelle de modèles Mixture-of-Experts, notamment des contraintes de communication, de mémoire, de débit et d’efficacité de mise à l’échelle.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
