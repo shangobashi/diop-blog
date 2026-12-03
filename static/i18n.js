@@ -216,6 +216,7 @@
         'article.entry185':     { en: 'Diop Daily #185 — November 2026', fr: 'Diop Quotidien n°185 — Novembre 2026' },
         'article.entry188':     { en: 'Diop Daily #188 — December 2026', fr: 'Diop Quotidien n°188 — Décembre 2026' },
         'article.entry187':     { en: 'Diop Daily #187 — December 2026', fr: 'Diop Quotidien n°187 — Décembre 2026' },
+        'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
@@ -230,6 +231,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-189': {
+        title: {
+            en: 'A Purchase Needs a Mandate',
+            fr: 'Un achat a besoin d’un mandat'
+        },
+        excerpt: {
+            en: 'Agentic commerce needs an authorization layer that carries user intent, limits, evidence, and recourse across agents, merchants, wallets, and payment rails. The investable object is a mandate layer that makes delegated action portable, selective, and answerable when a transaction is disputed.',
+            fr: 'Le commerce agentique a besoin d’une couche d’autorisation qui transporte l’intention, les limites, les preuves et le recours entre agents, marchands, portefeuilles et rails de paiement. L’objet d’investissement est une couche de mandats qui rend l’action déléguée portable, sélective et responsable lorsqu’une transaction est contestée.'
+        }
+    },
     'diop-daily-188': {
         title: {
             en: 'The GPU Is a Public Question',

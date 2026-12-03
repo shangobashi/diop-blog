@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Purchase Needs a Mandate — Diop Research</title>
+    <meta name="description" content="Agentic commerce will require more than identity and payment credentials. The investable object is a mandate layer that carries user intent, limits, evidence, and recourse across agents, merchants, wallets, and payment rails."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry189">Diop Daily #189 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 3, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>agentic commerce · authorization · institutional trust</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Purchase Needs a Mandate</h1>
+
+                <p><em>Field note, December 3, 2026.</em> A purchase made by an agent is a small constitutional event. Someone has expressed a purpose, a machine has interpreted it, a merchant has offered terms, a wallet has presented credentials, and a payment rail has accepted a consequence. The system needs to preserve the relationship between those acts. Identity can name the participants and payment can settle the transaction, yet neither alone explains whether the purchase remained within the authority the person intended to grant.</p>
+
+                <p>Recent work around agentic commerce has begun to expose this missing object. A September W3C workshop brought together discussions of the Universal Commerce Protocol, delegation, attestation, product identity, agent reputation, and cryptographically verifiable authorization. In its October payment-security minutes, the W3C records the distinction between a user who completes a purchase while present and a user who delegates the purchase while absent; the discussion turns toward authenticating an intent because disputes depend on what the user actually approved. Google’s November research on semantic governance policies places a check between an agent’s proposed tool call and its execution, asking whether the action follows the user’s request rather than merely whether the agent can reach the tool. NIST’s public summary of more than 600 comments on agent identity and authorization describes task-scoped, contextual authorization, attenuation, auditing, and independently verifiable credentials as practical requirements at agentic scale.</p>
+
+                <blockquote>
+                    <p>An identity tells the system who is present. A mandate tells it what that presence is allowed to mean.</p>
+                </blockquote>
+
+                <h2>Authorization must survive interpretation</h2>
+
+                <p>Traditional payment systems are good at answering a narrow question: can this credential authorize this transaction for this account? Agentic commerce adds a prior question: how did this transaction become the thing the credential is authorizing?</p>
+
+                <p>Suppose a person asks an agent to find a replacement part below a stated price, compatible with a particular device, deliverable before a date, and refundable if the specification is wrong. The agent searches catalogues, follows a merchant surface, compares offers, selects a product variant, presents a payment method, and submits an order. Each handoff can alter the meaning of the original request. A product page may contain instructions aimed at the agent. A catalogue may collapse two physical variants into one identifier. A merchant may change shipping terms. A wallet may show a total that excludes a later fee. The final transaction can be authenticated while the path that produced it has drifted away from the mandate.</p>
+
+                <p>A mandate is the portable record of the intended action and its boundaries. It should carry the purpose, the represented person, the permitted category, price and quantity limits, geographic and temporal conditions, acceptable substitutions, required disclosures, approval thresholds, and the route for cancellation or dispute. It should also preserve which agent interpreted the request, which merchant supplied the offer, which product identity was resolved, and which evidence supported the choice.</p>
+
+                <p>This record does not need to expose every private detail to every participant. It needs selective disclosure and an authority chain. A merchant may need to know that an agent is allowed to buy one replacement part below a ceiling, while a payment provider may need to know the credential and the transaction amount, and the user may need a human-readable summary. The mandate binds those views without forcing the entire personal context into each system.</p>
+
+                <h2>The handoff is the risk surface</h2>
+
+                <p>Agentic systems distribute interpretation. A planner may ask a shopping agent to search. A product agent may call a catalogue. A browser agent may open a merchant page. A payment agent may invoke a wallet. A fulfilment service may issue the final confirmation. The chain can contain agents that were built by different organizations and run under different policies. Trust therefore has to travel with the task rather than remain attached to the first login.</p>
+
+                <p>The W3C payment-security discussion gives this problem a precise shape: identity of the agent, user intent, capability of the agent, and limits of authority are separate questions. It also notes that the user may want to authenticate an intent because the intent is what matters when a dispute is raised. That is a more useful unit of analysis than treating “the agent” as a single stable actor. The orchestrator, browser surface, wallet, and merchant-facing client may differ, while the mandate should show how their authority was linked and attenuated.</p>
+
+                <p>NIST’s consultation points in the same direction. At scale, agents may be ephemeral, delegated into subagents, and instantiated for distinct tasks. A workable system must keep authorization from becoming a bottleneck while retaining auditability. Independently verifiable credentials, task-level controls, and traceability are ways to reduce repeated central checks without turning delegation into invisible credential sharing.</p>
+
+                <ul>
+                    <li><strong>Bind:</strong> connect the mandate to the person, institution, or account that issued it without copying a broad credential into every agent;</li>
+                    <li><strong>Attenuate:</strong> let each handoff narrow purpose, scope, amount, time, data access, and permitted side effects;</li>
+                    <li><strong>Reconcile:</strong> compare the proposed action with the mandate and the current merchant terms before execution;</li>
+                    <li><strong>Record:</strong> preserve the interpretation, evidence, approvals, denials, and final result in a form that can be inspected later;</li>
+                    <li><strong>Repair:</strong> support cancellation, correction, refund, revocation, and dispute without requiring the person to reconstruct the entire machine chain.</li>
+                </ul>
+
+                <p>These functions belong outside the model’s private reasoning. Google’s semantic governance work is instructive because the policy check sits at an enforcement point before the tool call. Its AgentDojo results are a vendor-reported benchmark experiment, so the exact percentages should be treated as evidence about that configuration rather than a universal guarantee. The architectural lesson is broader: the system needs an independent place to evaluate whether an action follows the request and the rules, especially when untrusted content attempts to redirect the agent.</p>
+
+                <h2>Commerce needs a local grammar of product truth</h2>
+
+                <p>Authorization cannot be separated from what is being bought. The W3C workshop connects agent identity with structured, provenance-tracked product knowledge and with the problem of identifying the exact physical item at the last meter of commerce. A mandate that says “buy the blue replacement filter” is incomplete if the agent cannot distinguish the current recipe, model revision, regional packaging, or compatible variant. The user’s intent needs a product identity that can be resolved and challenged.</p>
+
+                <p>This matters for African commerce in a practical way. Products move through multilingual, informal, regional, and often fragmented markets. A catalogue can be technically connected while its descriptions omit local names, packaging variants, warranty conditions, or accepted payment and delivery practices. The agent may reach the merchant, yet the buyer still lacks a reliable account of which object, term, and obligation crossed the boundary.</p>
+
+                <p>Product data should therefore be part of the mandate evidence. The system should preserve the identifier resolved, the authoritative source, the time of retrieval, the language presented to the user, the substitutions considered, and the terms accepted. A local merchant, cooperative, publisher, or payment provider should be able to publish these facts in a portable form rather than wait for a foreign platform to decide whether its inventory is machine-legible.</p>
+
+                <p>That is an institutional sovereignty question. A community that controls the vocabulary of its products and services can participate in agentic distribution without surrendering the meaning of its goods. Shared protocols should carry local terms across systems; they should not erase them in the name of interoperability.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>mandate layer</strong>: infrastructure that turns a human or institutional purpose into a bounded, portable, selectively disclosed authorization that can survive agent handoffs, product resolution, payment, fulfilment, and dispute. Its unit of value is a transaction whose authority can be reconstructed without exposing more personal context than the participants require.</p>
+
+                <ul>
+                    <li><strong>Intent and mandate wallets:</strong> user-controlled systems that issue, display, attenuate, pause, and revoke structured permissions for purchases, bookings, subscriptions, and service requests;</li>
+                    <li><strong>Agent authorization gateways:</strong> enforcement points that compare proposed actions with user intent, merchant terms, policy, and risk thresholds before a tool or payment call runs;</li>
+                    <li><strong>Product-truth services:</strong> authoritative, versioned data layers that bind physical or digital goods to identifiers, provenance, regional terms, accessibility information, and compatible substitutions;</li>
+                    <li><strong>Delegation and dispute infrastructure:</strong> signed records that connect orchestrators, subagents, wallets, merchants, and payment providers while preserving attenuation, revocation, receipts, and appeal;</li>
+                    <li><strong>Local trust registries:</strong> federated services that let African merchants, institutions, languages, and payment actors publish evidence and remain visible without surrendering custody to one platform.</li>
+                </ul>
+
+                <p>Capital should underwrite the mandate’s failure modes. Can a buyer see the purpose and limits before approving? Can a merchant verify authority without receiving the buyer’s entire conversation? Can an agent prove which product and terms it used? Can a subagent spend less authority than its principal? Can a payment provider distinguish a direct instruction from an instruction smuggled through a document? Can the user revoke a long-running mandate? Can an independent reviewer reconstruct a dispute from the record?</p>
+
+                <p>Revenue may come from authorization infrastructure, compliance services, transaction assurance, registry operations, merchant integrations, and dispute handling. The durable asset is the evidence model that makes delegation legible across participants. A payment rail settles value; the mandate layer explains why the value was allowed to move.</p>
+
+                <h2>Write the mandate before automating the purchase</h2>
+
+                <p>An institution can test this architecture with one bounded workflow: a procurement request, a recurring household purchase, a travel booking, or a service renewal. Write the human-readable mandate first. Define the allowed object, budget, timing, substitutions, approval threshold, data boundary, merchant conditions, and cancellation path. Represent it in a structured form. Ask a second system to verify the record independently.</p>
+
+                <p>Then attack the handoff. Put an instruction in a product description. Change the product variant. Raise the shipping cost. Let the mandate expire during the search. Delegate one step to another agent. Revoke the permission before payment. Ask for a refund after fulfilment. The system should either stop, request the right approval, or produce a record that lets the responsible institution repair the consequence.</p>
+
+                <p>A purchase needs a mandate because machine action creates relationships faster than institutions can explain them. The future of commerce will belong to systems that make delegated intent visible, limited, portable, and answerable across borders and providers. The important question is whether the person who authorized the purchase can still recognize themselves in what the machine did; an agent’s ability to buy is only the starting condition.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/agenda.html" target="_blank" rel="noopener">W3C, “Workshop: E-Commerce for humans and AI Agents” agenda (September 8–9, 2026). Covers UCP, delegation, attestation, agent identity, structured product data, provenance, and cryptographically verifiable authorization.</a></li>
+                    <li><a href="https://www.w3.org/2026/10/26-wpsig-minutes.html" target="_blank" rel="noopener">W3C Web Payment Security Interest Group, meeting minutes (October 26, 2026). Discusses delegated agentic purchases, user intent, agent capability, authority limits, authentication of intent, and dispute handling.</a></li>
+                    <li><a href="https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/" target="_blank" rel="noopener">Google Developers Blog, “Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies” (November 23, 2026). Describes an external enforcement point that evaluates proposed tool calls against user intent and reports AgentDojo benchmark results for that configuration.</a></li>
+                    <li><a href="https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html" target="_blank" rel="noopener">NIST NCCoE, “Summary of Comments on the Concept Paper” (2026). Summarizes more than 600 public responses on agent identity, task-scoped authorization, delegation, independently verifiable credentials, auditing, and accountability.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Un achat a besoin d’un mandat</h1>
+
+                <p><em>Note de terrain, 3 décembre 2026.</em> Un achat effectué par un agent constitue un petit événement constitutionnel. Quelqu’un a exprimé un but, une machine l’a interprété, un marchand a proposé des conditions, un portefeuille a présenté des justificatifs et un rail de paiement a accepté une conséquence. Le système doit préserver la relation entre ces actes. L’identité peut nommer les participants et le paiement peut régler la transaction, mais aucun des deux ne suffit à expliquer si l’achat est resté dans l’autorité que la personne entendait accorder.</p>
+
+                <p>Les travaux récents sur le commerce agentique commencent à faire apparaître cet objet manquant. Un atelier du W3C organisé en septembre a réuni des discussions sur l’Universal Commerce Protocol, la délégation, l’attestation, l’identité des produits, la réputation des agents et l’autorisation vérifiable cryptographiquement. Dans son compte rendu d’octobre sur la sécurité des paiements, le W3C distingue l’utilisateur qui finalise un achat en étant présent de celui qui délègue l’achat en son absence ; la discussion se tourne vers l’authentification d’une intention, puisque les litiges dépendent de ce que l’utilisateur a réellement approuvé. Les travaux publiés par Google en novembre sur les politiques de gouvernance sémantique placent un contrôle entre l’appel d’outil proposé par un agent et son exécution, en demandant si l’action suit la requête de l’utilisateur, au-delà de la simple possibilité technique d’atteindre l’outil. Le résumé public du NIST consacré à plus de 600 commentaires sur l’identité et l’autorisation des agents décrit l’autorisation contextuelle et liée à la tâche, l’atténuation des droits, l’audit et les justificatifs vérifiables indépendamment comme des exigences pratiques à l’échelle agentique.</p>
+
+                <blockquote>
+                    <p>Une identité indique qui est présent. Un mandat indique ce que cette présence est autorisée à signifier.</p>
+                </blockquote>
+
+                <h2>L’autorisation doit survivre à l’interprétation</h2>
+
+                <p>Les systèmes de paiement traditionnels savent répondre à une question étroite : ce justificatif peut-il autoriser cette transaction pour ce compte ? Le commerce agentique ajoute une question préalable : comment cette transaction est-elle devenue l’action que le justificatif autorise ?</p>
+
+                <p>Supposons qu’une personne demande à un agent de trouver une pièce de rechange sous un certain prix, compatible avec un appareil donné, livrable avant une date et remboursable si la spécification est incorrecte. L’agent consulte des catalogues, suit une interface marchande, compare des offres, choisit une variante, présente un moyen de paiement et envoie la commande. Chaque passage peut modifier le sens de la demande initiale. Une page produit peut contenir des instructions destinées à l’agent. Un catalogue peut réunir deux variantes physiques sous un seul identifiant. Un marchand peut changer ses conditions d’expédition. Un portefeuille peut afficher un total auquel s’ajoute ensuite un frais. La transaction finale peut être authentifiée alors que le chemin qui l’a produite s’est éloigné du mandat.</p>
+
+                <p>Un mandat est le dossier portable de l’action voulue et de ses limites. Il devrait porter le but, la personne représentée, la catégorie autorisée, les limites de prix et de quantité, les conditions géographiques et temporelles, les substitutions acceptables, les informations obligatoires, les seuils d’approbation et la voie d’annulation ou de contestation. Il devrait aussi conserver l’agent qui a interprété la demande, le marchand qui a fourni l’offre, l’identité du produit résolue et les preuves qui ont soutenu le choix.</p>
+
+                <p>Ce dossier n’a pas à exposer chaque détail privé à chaque participant. Il a besoin d’une divulgation sélective et d’une chaîne d’autorité. Un marchand peut devoir savoir qu’un agent est autorisé à acheter une pièce de rechange sous un plafond, tandis qu’un prestataire de paiement doit connaître le justificatif et le montant, et que l’utilisateur doit recevoir un résumé lisible. Le mandat relie ces vues sans imposer que tout le contexte personnel soit copié dans chaque système.</p>
+
+                <h2>Le transfert est la surface de risque</h2>
+
+                <p>Les systèmes agentiques distribuent l’interprétation. Un planificateur peut demander à un agent d’achat de chercher. Un agent produit peut appeler un catalogue. Un agent navigateur peut ouvrir une page marchande. Un agent de paiement peut appeler un portefeuille. Un service de traitement peut émettre la confirmation finale. La chaîne peut réunir des agents construits par des organisations différentes et soumis à des politiques différentes. La confiance doit donc voyager avec la tâche, au lieu de rester attachée à la première connexion.</p>
+
+                <p>La discussion du W3C sur la sécurité des paiements donne à ce problème une forme précise : l’identité de l’agent, l’intention de l’utilisateur, la capacité de l’agent et les limites de son autorité sont des questions séparées. Elle note aussi que l’utilisateur peut vouloir authentifier une intention, puisque cette intention compte lorsqu’un litige est soulevé. C’est une unité d’analyse plus utile que l’idée d’un « agent » unique et stable. L’orchestrateur, l’interface du navigateur, le portefeuille et le client visible par le marchand peuvent différer, tandis que le mandat doit montrer comment leurs autorités ont été reliées et réduites.</p>
+
+                <p>La consultation du NIST va dans la même direction. À grande échelle, les agents peuvent être éphémères, délégués à des sous-agents et créés pour des tâches distinctes. Un système utilisable doit empêcher l’autorisation de devenir un goulot d’étranglement tout en conservant l’auditabilité. Des justificatifs vérifiables indépendamment, des contrôles au niveau de la tâche et la traçabilité permettent de réduire les vérifications centrales répétées sans transformer la délégation en partage invisible de justificatifs.</p>
+
+                <ul>
+                    <li><strong>Lier :</strong> relier le mandat à la personne, à l’institution ou au compte qui l’a émis sans copier un justificatif large dans chaque agent ;</li>
+                    <li><strong>Atténuer :</strong> permettre à chaque transfert de réduire le but, le périmètre, le montant, la durée, l’accès aux données et les effets autorisés ;</li>
+                    <li><strong>Réconcilier :</strong> comparer l’action proposée au mandat, aux conditions du marchand et au risque actuel avant l’exécution ;</li>
+                    <li><strong>Inscrire :</strong> conserver l’interprétation, les preuves, les approbations, les refus et le résultat final sous une forme consultable ;</li>
+                    <li><strong>Réparer :</strong> permettre l’annulation, la correction, le remboursement, la révocation et la contestation sans obliger la personne à reconstruire toute la chaîne machine.</li>
+                </ul>
+
+                <p>Ces fonctions doivent se trouver hors du raisonnement privé du modèle. Les travaux de Google sur la gouvernance sémantique sont instructifs parce que le contrôle se situe à un point d’application avant l’appel d’outil. Ses résultats AgentDojo sont une expérience de référence rapportée par le fournisseur ; les pourcentages exacts doivent donc être compris comme des éléments propres à cette configuration et non comme une garantie universelle. La leçon architecturale est plus large : le système a besoin d’un lieu indépendant où vérifier si une action suit la demande et les règles, surtout lorsqu’un contenu non fiable tente de réorienter l’agent.</p>
+
+                <h2>Le commerce a besoin d’une grammaire locale de la vérité des produits</h2>
+
+                <p>L’autorisation ne peut pas être séparée de l’objet acheté. L’atelier du W3C relie l’identité des agents aux connaissances structurées sur les produits, suivies par la provenance, ainsi qu’au problème de l’identification exacte de l’objet physique au dernier mètre du commerce. Un mandat qui dit « achète le filtre de rechange bleu » reste incomplet si l’agent ne distingue pas la recette actuelle, la révision du modèle, l’emballage régional ou la variante compatible. L’intention de l’utilisateur a besoin d’une identité de produit qui puisse être résolue et contestée.</p>
+
+                <p>Cela compte de façon concrète pour le commerce africain. Les produits circulent dans des marchés multilingues, informels, régionaux et souvent fragmentés. Un catalogue peut être techniquement connecté alors que ses descriptions omettent les noms locaux, les variantes d’emballage, les conditions de garantie ou les pratiques acceptées de paiement et de livraison. L’agent peut atteindre le marchand, mais l’acheteur ne dispose toujours pas d’un récit fiable de l’objet, des conditions et de l’obligation qui ont franchi la frontière.</p>
+
+                <p>Les données du produit doivent donc faire partie des preuves du mandat. Le système devrait conserver l’identifiant résolu, la source faisant autorité, l’heure de récupération, la langue présentée à l’utilisateur, les substitutions examinées et les conditions acceptées. Un marchand local, une coopérative, un éditeur ou un prestataire de paiement devrait pouvoir publier ces faits sous une forme portable au lieu d’attendre qu’une plateforme étrangère décide si son inventaire est lisible par une machine.</p>
+
+                <p>C’est une question de souveraineté institutionnelle. Une communauté qui contrôle le vocabulaire de ses produits et services peut participer à la distribution agentique sans céder le sens de ses biens. Les protocoles partagés doivent transporter les conditions locales entre les systèmes ; ils ne doivent pas les effacer au nom de l’interopérabilité.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de mandats</strong> : une infrastructure qui transforme un but humain ou institutionnel en autorisation limitée, portable et divulguée sélectivement, capable de survivre aux transferts entre agents, à la résolution du produit, au paiement, à l’exécution et au litige. Son unité de valeur est une transaction dont l’autorité peut être reconstruite sans exposer plus de contexte personnel que nécessaire.</p>
+
+                <ul>
+                    <li><strong>Portefeuilles d’intentions et de mandats :</strong> systèmes contrôlés par l’utilisateur qui émettent, affichent, réduisent, suspendent et révoquent des permissions structurées pour les achats, réservations, abonnements et demandes de service ;</li>
+                    <li><strong>Passerelles d’autorisation des agents :</strong> points d’application qui comparent les actions proposées à l’intention, aux conditions du marchand, aux politiques et aux seuils de risque avant l’appel d’outil ou de paiement ;</li>
+                    <li><strong>Services de vérité produit :</strong> couches de données faisant autorité, versionnées, qui relient les biens physiques ou numériques à des identifiants, à une provenance, à des conditions régionales, à l’accessibilité et à des substitutions compatibles ;</li>
+                    <li><strong>Infrastructures de délégation et de litige :</strong> dossiers signés reliant orchestrateurs, sous-agents, portefeuilles, marchands et prestataires de paiement tout en conservant l’atténuation, la révocation, les reçus et le recours ;</li>
+                    <li><strong>Registres de confiance locaux :</strong> services fédérés qui permettent aux marchands, institutions, langues et acteurs de paiement africains de publier des preuves et de rester visibles sans céder leur garde à une seule plateforme.</li>
+                </ul>
+
+                <p>Le capital doit évaluer les modes d’échec du mandat. L’acheteur peut-il voir le but et les limites avant d’approuver ? Un marchand peut-il vérifier l’autorité sans recevoir toute la conversation ? Un agent peut-il prouver quel produit et quelles conditions il a utilisés ? Un sous-agent peut-il dépenser moins d’autorité que son mandant ? Un prestataire de paiement peut-il distinguer une instruction directe d’une instruction introduite dans un document ? L’utilisateur peut-il révoquer un mandat de longue durée ? Un réviseur indépendant peut-il reconstruire un litige à partir du dossier ?</p>
+
+                <p>Les revenus peuvent venir de l’infrastructure d’autorisation, des services de conformité, de l’assurance transactionnelle, des opérations de registre, des intégrations marchandes et du traitement des litiges. L’actif durable est le modèle de preuve qui rend la délégation lisible entre les participants. Un rail de paiement règle une valeur ; la couche de mandats explique pourquoi cette valeur pouvait circuler.</p>
+
+                <h2>Écrire le mandat avant d’automatiser l’achat</h2>
+
+                <p>Une institution peut tester cette architecture avec un workflow délimité : une demande d’achat, un achat domestique récurrent, une réservation de voyage ou un renouvellement de service. Rédigez d’abord le mandat en langage humain. Définissez l’objet autorisé, le budget, le calendrier, les substitutions, le seuil d’approbation, la frontière des données, les conditions marchandes et la voie d’annulation. Représentez-le sous une forme structurée. Demandez à un second système de vérifier le dossier indépendamment.</p>
+
+                <p>Attaquez ensuite le transfert. Placez une instruction dans une description de produit. Changez la variante. Augmentez le coût d’expédition. Faites expirer le mandat pendant la recherche. Déléguez une étape à un autre agent. Révoquez la permission avant le paiement. Demandez un remboursement après l’exécution. Le système doit s’arrêter, demander la bonne approbation ou produire un dossier qui permette à l’institution responsable de réparer la conséquence.</p>
+
+                <p>Un achat a besoin d’un mandat parce que l’action machine crée des relations plus vite que les institutions ne peuvent les expliquer. L’avenir du commerce appartiendra aux systèmes qui rendent l’intention déléguée visible, limitée, portable et responsable entre frontières et fournisseurs. La question importante est de savoir si la personne qui a autorisé l’achat peut encore se reconnaître dans ce que la machine a fait ; la capacité d’un agent à acheter n’est que la condition de départ.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/agenda.html" target="_blank" rel="noopener">W3C, « Workshop: E-Commerce for humans and AI Agents », programme des 8 et 9 septembre 2026. Présente l’UCP, la délégation, l’attestation, l’identité des agents, les données produit structurées, la provenance et l’autorisation vérifiable cryptographiquement.</a></li>
+                    <li><a href="https://www.w3.org/2026/10/26-wpsig-minutes.html" target="_blank" rel="noopener">W3C Web Payment Security Interest Group, compte rendu du 26 octobre 2026. Discute les achats agentiques délégués, l’intention de l’utilisateur, la capacité de l’agent, les limites d’autorité, l’authentification de l’intention et la gestion des litiges.</a></li>
+                    <li><a href="https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/" target="_blank" rel="noopener">Google Developers Blog, « Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies » (23 novembre 2026). Décrit un point d’application externe qui évalue les appels d’outil proposés au regard de l’intention de l’utilisateur et présente les résultats AgentDojo de cette configuration.</a></li>
+                    <li><a href="https://pages.nist.gov/nccoe-ai-identity/summary-of-comments.html" target="_blank" rel="noopener">NIST NCCoE, « Summary of Comments on the Concept Paper » (2026). Synthétise plus de 600 réponses publiques sur l’identité des agents, l’autorisation liée à la tâche, la délégation, les justificatifs vérifiables indépendamment, l’audit et la responsabilité.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
