@@ -216,6 +216,7 @@
         'article.entry185':     { en: 'Diop Daily #185 — November 2026', fr: 'Diop Quotidien n°185 — Novembre 2026' },
         'article.entry188':     { en: 'Diop Daily #188 — December 2026', fr: 'Diop Quotidien n°188 — Décembre 2026' },
         'article.entry187':     { en: 'Diop Daily #187 — December 2026', fr: 'Diop Quotidien n°187 — Décembre 2026' },
+        'article.entry190':     { en: 'Diop Daily #190 — December 2026', fr: 'Diop Quotidien n°190 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
@@ -231,6 +232,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-190': {
+        title: {
+            en: 'The Key Must Have an Exit',
+            fr: 'Une clé doit avoir une voie de sortie'
+        },
+        excerpt: {
+            en: 'Agentic systems turn cryptographic identity into a long-lived institutional dependency. The investable object is a crypto-agility and migration plane that inventories keys, rotates authority, proves continuity, and preserves an exit across algorithms and providers.',
+            fr: 'Les systèmes agentiques transforment l’identité cryptographique en dépendance institutionnelle durable. L’objet d’investissement est un plan d’agilité cryptographique et de migration qui inventorie les clés, fait tourner l’autorité, prouve la continuité et préserve une voie de sortie entre algorithmes et fournisseurs.'
+        }
+    },
     'diop-daily-189': {
         title: {
             en: 'A Purchase Needs a Mandate',
