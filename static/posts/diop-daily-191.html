@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Agent Package Needs a Birth Certificate — Diop Research</title>
+    <meta name="description" content="An agent is becoming a portable artifact: prompts, workflow graphs, tool schemas, dependencies, and execution requirements moving between runtimes. The investable object is a provenance plane that makes that package identifiable, reviewable, transferable, and withdrawable."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry191">Diop Daily #191 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 5, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>agent packages · provenance · institutional inheritance</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Agent Package Needs a Birth Certificate</h1>
+
+                <p><em>Field note, December 5, 2026.</em> An agent is often described as a model with tools, but the description becomes incomplete the moment the system can be moved. A portable agent may contain prompts, role instructions, workflow graphs, tool schemas, policy references, dependencies, and declarations about the environment it expects. It can be copied, transformed, approved, published, withdrawn, and executed by a runtime that did not create it.</p>
+
+                <p>That movement changes the object under discussion. A model call is an event. A package is an inheritable artifact. Institutions will need to know where that artifact came from, what changed, who approved it, which environment can run it, and whether a previous version should still be trusted. The question is close to a birth record: which identity belongs to this object, and which chain of responsibility follows it through its life?</p>
+
+                <p>Several public signals now point toward this layer. An IETF Internet-Draft published in November maps portable AI agent packages to the SCITT architecture for signed statements, transparency services, and independently verifiable receipts. The Agentic AI Foundation’s October announcement added open projects for agent skills, multi-provider model responses, training environments, and sandboxes under neutral governance. Google’s December writing on agent anomaly detection shows the operational counterpart: a running agent must be judged by the behavior and value of its session, not only by its token count. The package before execution and the session after execution are becoming two sides of the same institutional record.</p>
+
+                <blockquote>
+                    <p>An agent becomes an institutional asset when another responsible party can inherit it without inheriting an unanswered question about its origin.</p>
+                </blockquote>
+
+                <h2>Bytes are not lineage</h2>
+
+                <p>Signing a file is useful, but a signature answers only one part of the provenance problem. A relying institution may also need to ask who authored the package, which build or transformation produced the digest, whether the package was scanned, whether a reviewer approved its execution profile, whether a supplier has superseded it, and whether a withdrawal statement exists.</p>
+
+                <p>The distinction matters because an agent package is not a single executable in the old sense. It can combine instructions written by one party, tools maintained by another, a workflow assembled by a third, and model-interface assumptions supplied by a fourth. A distributor can repackage it. An institution can add local policy. An operator can bind it to a new runtime. Each transformation can preserve the artifact’s purpose, change its risk, or quietly alter what the system is able to do.</p>
+
+                <p>The November IETF draft is careful about this boundary. It is a work in progress, not an endorsed IETF standard, and it does not define a universal package format or runtime authorization model. Its contribution is narrower and more useful: it proposes an application profile for recording package lifecycle statements against an immutable digest. Authorship, build, transformation, conformance, security assessment, publication, approval, supersession, and withdrawal can become distinct claims made by accountable issuers.</p>
+
+                <p>This gives an institution a better vocabulary for procurement. Instead of asking whether an agent is “trusted,” the buyer can ask which claims are present, who made them, how they are bound to a specific version, and which claims must be refreshed before the package is admitted. Trust becomes a set of inspectable relationships rather than a mood attached to a vendor name.</p>
+
+                <h2>The package crosses more than one border</h2>
+
+                <p>Agent packages cross technical borders when they move between clouds, model providers, sandboxes, orchestration frameworks, and local machines. They also cross organizational borders when a consultant hands a workflow to a client, when a research group publishes a skill, or when an institution adopts a package created elsewhere. The same artifact can therefore be software, policy, training material, and delegated institutional knowledge at once.</p>
+
+                <p>The Agentic AI Foundation’s October announcement is a useful market signal because its four new projects occupy different layers: reusable skills, a multi-provider response interface, interoperable training environments, and secure sandboxes. The foundation describes them as open projects under vendor-neutral governance. That does not prove that interoperability or safety has been solved. It does show that the stack is being divided into portable components whose boundaries require maintenance.</p>
+
+                <p>A package needs a record that can travel with it while respecting local rules. At minimum, the record should preserve:</p>
+
+                <ul>
+                    <li><strong>Identity:</strong> an immutable digest and a human-readable name that does not change the object’s binding;</li>
+                    <li><strong>Origin:</strong> the author, organization, source inputs, and declared purpose;</li>
+                    <li><strong>Transformation:</strong> the builds, adaptations, translations, policy overlays, and repackaging events that produced the current version;</li>
+                    <li><strong>Fitness:</strong> the execution profile, tools, data boundaries, permissions, tests, and known limitations required for responsible use;</li>
+                    <li><strong>Disposition:</strong> approval, supersession, withdrawal, revocation, retention, and the authority responsible for each decision.</li>
+                </ul>
+
+                <p>These are not decorative metadata fields. They determine whether a downstream institution can explain a decision after the package has changed hands. They also create a correction path. If a security assessment finds a defect, a relying party should be able to identify the affected digest, locate the derived packages, suspend new deployments, and decide what historical actions remain valid.</p>
+
+                <h2>Operational value begins after admission</h2>
+
+                <p>Package provenance is necessary, but it does not guarantee useful behavior. Google’s December 3 account of Token Misuse detection makes this distinction concrete. The company reports a two-stage detector that screens traces statistically and then examines suspicious sessions more deeply. Its purpose is to distinguish heavy, legitimate work from token-wasting patterns such as runaway output, recursive reworking, and infinite loops. The reported recall and precision belong to Google’s simulated document-review test, so they should be treated as evidence about that configuration rather than a universal benchmark.</p>
+
+                <p>The larger lesson is that the package record and the execution record must meet. A package can be approved in one environment and behave differently when its model, tools, data, or user population changes. A runtime therefore needs to connect the admitted digest to the session trace, resource use, policy verdicts, human interventions, outputs, and any later correction. That connection lets an institution determine whether the artifact it approved is the artifact that acted, and whether the action matched the conditions under which it was accepted.</p>
+
+                <p>This is where African institutions can refuse a familiar dependency pattern. A university, ministry, publisher, or cooperative should be able to retain the package record and the execution evidence within a jurisdiction it can govern. Local language adaptations, domain skills, public-service workflows, and community knowledge should remain attributable to their producers. External models and runtimes may be useful inputs, but they should not become the only place where the institution can reconstruct what its own agent was made to do.</p>
+
+                <p>The ITU’s November resolution placed standards, interoperability, infrastructure, skills, and capacity for developing countries in one policy frame, while its Trust and Identity focus group describes agent identity as a question of whether an entity should be trusted to act under particular conditions. The implication is practical: portability requires people and institutions who can inspect the records, operate the registries, challenge a claim, and replace a supplier. A package without local custodianship is only a transferable dependency.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>portable-agent provenance plane</strong>: infrastructure that binds a package to an immutable identity, records its transformations, exposes accountable claims, connects admission to execution, and supports supersession or withdrawal across runtimes. Its unit of value is an agent artifact that can be reviewed, reused, corrected, and transferred without losing the history that makes those actions defensible.</p>
+
+                <ul>
+                    <li><strong>Package registries with transparency receipts:</strong> services that record authorship, builds, assessments, approvals, and withdrawals against versioned artifacts;</li>
+                    <li><strong>Admission and conformance services:</strong> tools that compare a package’s declared requirements with an institution’s runtime, data boundary, permissions, and testing policy before execution;</li>
+                    <li><strong>Lineage and transformation ledgers:</strong> systems that preserve the relationship between an original skill, a translated or locally adapted version, and the downstream packages that inherit it;</li>
+                    <li><strong>Runtime-to-artifact evidence:</strong> observability that connects the admitted package digest to sessions, costs, outputs, interventions, anomalies, and correction decisions;</li>
+                    <li><strong>Regional custodianship:</strong> hosted or federated services that let African institutions preserve local package records, language variants, governance decisions, and recovery paths while still exchanging artifacts across borders.</li>
+                </ul>
+
+                <p>Capital should inspect the inheritance test before the feature list. Can a second operator reproduce the package’s declared environment? Can a buyer see which source material and policy overlay shaped the current version? Can the institution identify every derivative after a withdrawal? Can a local reviewer understand the record without surrendering the underlying knowledge to a foreign registry? Can the artifact move to a new runtime while preserving its identity and correction history?</p>
+
+                <p>Revenue can arise from registry operations, package assessment, managed provenance, conformance testing, runtime evidence, compliance support, and regional custody. The defensible asset is the graph that connects an artifact to the people, transformations, permissions, environments, and decisions that give it institutional meaning, not a pile of prompts.</p>
+
+                <h2>Issue the record before issuing authority</h2>
+
+                <p>An institution can test this architecture with one bounded agent skill or workflow. Give the package a stable digest. Describe its purpose, inputs, tools, data boundary, execution profile, owner, and permitted outputs. Record the build and every local adaptation, then have an independent reviewer assess it. Admit it to one sandbox, connect the package identity to the session trace, and rehearse a withdrawal.</p>
+
+                <p>Then change one condition: replace the model, translate the instructions, remove a tool, move the package to another runtime, or discover a security defect. Ask whether the institution can identify the affected artifact, stop future use, preserve the historical evidence, and decide which derived outputs remain usable. The drill reveals whether the package is a governed object or a transient bundle of assumptions.</p>
+
+                <p>The agent package needs a birth certificate because institutions do not inherit intelligence by inheriting bytes. They inherit responsibility, history, and the right to correct what has been passed forward. Whoever builds the record of that inheritance will help determine whether autonomous systems become reusable public capability or merely another form of dependency.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.ietf.org/archive/id/draft-raskar-scitt-agent-provenance-00.html" target="_blank" rel="noopener">IETF Internet-Draft, “SCITT Profile for Portable AI Agent Package Provenance” (November 2, 2026). A work-in-progress profile for binding package lifecycle statements to immutable digests and independently verifiable transparency receipts; it is not an endorsed IETF standard.</a></li>
+                    <li><a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox" target="_blank" rel="noopener">Linux Foundation, “Agentic AI Foundation Announces Four New Projects” (October 22, 2026). Describes open projects for reusable agent skills, multi-provider model interfaces, interoperable training environments, and sandboxed execution under vendor-neutral governance.</a></li>
+                    <li><a href="https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/" target="_blank" rel="noopener">Google Developers Blog, “Catch token misuse with Agent Anomaly Detection” (December 3, 2026). Presents a vendor-reported, simulated-workflow detector for distinguishing token-wasting sessions from heavy legitimate use; performance figures are specific to the described test.</a></li>
+                    <li><a href="https://pp.itu.int/2026/en/newsroom/highlights/new-ai-resolution-focuses-on-infrastructure-standards-and-skills/" target="_blank" rel="noopener">International Telecommunication Union, “New AI resolution focuses on infrastructure, standards and skills” (November 26, 2026), together with the FG-TIDA Trust and Identity focus group. Frames AI standards, interoperability, infrastructure, skills, developing-country capacity, and trust conditions for humans and agentic AI.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le paquet d’agent a besoin d’un acte de naissance</h1>
+
+                <p><em>Note de terrain, 5 décembre 2026.</em> On décrit souvent un agent comme un modèle doté d’outils, mais cette description devient incomplète dès que le système peut être déplacé. Un agent portable peut contenir des instructions, des rôles, des graphes de workflow, des schémas d’outils, des références de politique, des dépendances et des déclarations sur l’environnement attendu. Il peut être copié, transformé, approuvé, publié, retiré, puis exécuté par un runtime qui ne l’a pas créé.</p>
+
+                <p>Ce déplacement change l’objet dont nous parlons. Un appel de modèle est un événement. Un paquet est un artefact transmissible. Les institutions devront savoir d’où vient cet artefact, ce qui a changé, qui l’a approuvé, quel environnement peut l’exécuter et si une version précédente doit encore être considérée comme fiable. La question ressemble à celle d’un acte de naissance : quelle identité appartient à cet objet et quelle chaîne de responsabilité l’accompagne pendant sa vie ?</p>
+
+                <p>Plusieurs signaux publics font maintenant apparaître cette couche. Un Internet-Draft de l’IETF publié en novembre relie les paquets d’agents portables à l’architecture SCITT, aux déclarations signées, aux services de transparence et aux reçus vérifiables indépendamment. L’Agentic AI Foundation a annoncé en octobre de nouveaux projets ouverts pour les compétences d’agents, les réponses de modèles entre fournisseurs, les environnements d’entraînement et les sandboxes, sous une gouvernance neutre. Le texte publié par Google en décembre sur la détection des anomalies d’agents montre le versant opérationnel : un agent en fonctionnement doit être évalué à partir du comportement et de la valeur de sa session, et non seulement du nombre de tokens. Le paquet avant l’exécution et la session après l’exécution deviennent deux faces du même dossier institutionnel.</p>
+
+                <blockquote>
+                    <p>Un agent devient un actif institutionnel lorsqu’une autre partie responsable peut en hériter sans hériter d’une question sans réponse sur son origine.</p>
+                </blockquote>
+
+                <h2>Les octets ne constituent pas une filiation</h2>
+
+                <p>Signer un fichier est utile, mais une signature ne répond qu’à une partie du problème de provenance. Une institution destinataire peut aussi devoir demander qui a créé le paquet, quelle construction ou transformation a produit son empreinte, si le paquet a été analysé, si un réviseur a approuvé son profil d’exécution, si un fournisseur l’a remplacé et s’il existe une déclaration de retrait.</p>
+
+                <p>Cette distinction compte parce qu’un paquet d’agent n’est pas un exécutable unique au sens ancien. Il peut combiner des instructions écrites par une partie, des outils maintenus par une autre, un workflow assemblé par une troisième et des hypothèses d’interface de modèle fournies par une quatrième. Un distributeur peut le reconditionner. Une institution peut lui ajouter une politique locale. Un opérateur peut le relier à un nouveau runtime. Chaque transformation peut préserver le but de l’artefact, modifier son risque ou changer discrètement ce que le système peut faire.</p>
+
+                <p>L’Internet-Draft de l’IETF publié en novembre délimite soigneusement cette question. C’est un document de travail, et non un standard IETF approuvé ; il ne définit ni un format universel de paquet ni un modèle d’autorisation du runtime. Sa contribution est plus étroite et plus utile : il propose un profil d’application pour enregistrer les étapes du cycle de vie d’un paquet à partir d’une empreinte immuable. L’auteur, la construction, la transformation, la conformité, l’évaluation de sécurité, la publication, l’approbation, le remplacement et le retrait peuvent devenir des affirmations distinctes portées par des émetteurs responsables.</p>
+
+                <p>Cette approche donne aux institutions un meilleur vocabulaire pour les achats. Au lieu de demander si un agent est « fiable », l’acheteur peut demander quelles affirmations sont présentes, qui les a produites, comment elles sont liées à une version précise et lesquelles doivent être actualisées avant l’admission du paquet. La confiance devient un ensemble de relations consultables plutôt qu’un sentiment attaché au nom d’un fournisseur.</p>
+
+                <h2>Le paquet traverse plus d’une frontière</h2>
+
+                <p>Les paquets d’agents franchissent des frontières techniques lorsqu’ils circulent entre clouds, fournisseurs de modèles, sandboxes, frameworks d’orchestration et machines locales. Ils franchissent aussi des frontières organisationnelles lorsqu’un consultant remet un workflow à un client, lorsqu’un groupe de recherche publie une compétence ou lorsqu’une institution adopte un paquet créé ailleurs. Le même artefact peut donc être à la fois un logiciel, une politique, un support de formation et un savoir institutionnel délégué.</p>
+
+                <p>L’annonce d’octobre de l’Agentic AI Foundation constitue un signal de marché utile parce que ses quatre nouveaux projets occupent des couches différentes : les compétences réutilisables, une interface de réponses entre fournisseurs, des environnements d’entraînement interopérables et des sandboxes sécurisées. La fondation les présente comme des projets ouverts placés sous une gouvernance neutre. Cela ne prouve pas que l’interopérabilité ou la sécurité soient résolues. Cela montre que la pile se divise en composants portables dont les frontières doivent être entretenues.</p>
+
+                <p>Un paquet a besoin d’un dossier qui voyage avec lui tout en respectant les règles locales. Ce dossier devrait au minimum conserver :</p>
+
+                <ul>
+                    <li><strong>Identité :</strong> une empreinte immuable et un nom lisible qui ne modifie pas le lien avec l’objet ;</li>
+                    <li><strong>Origine :</strong> l’auteur, l’organisation, les sources et le but déclaré ;</li>
+                    <li><strong>Transformation :</strong> les constructions, adaptations, traductions, couches de politique et reconditionnements qui ont produit la version actuelle ;</li>
+                    <li><strong>Aptitude :</strong> le profil d’exécution, les outils, les frontières de données, les permissions, les tests et les limites connues nécessaires à un usage responsable ;</li>
+                    <li><strong>Disposition :</strong> l’approbation, le remplacement, le retrait, la révocation, la conservation et l’autorité responsable de chaque décision.</li>
+                </ul>
+
+                <p>Ce ne sont pas des champs décoratifs. Ils déterminent si une institution peut expliquer une décision après le changement de main du paquet. Ils créent aussi une voie de correction. Si une évaluation de sécurité révèle un défaut, la partie destinataire doit pouvoir identifier l’empreinte concernée, localiser les paquets dérivés, suspendre les nouveaux déploiements et décider quelles actions historiques restent valides.</p>
+
+                <h2>La valeur opérationnelle commence après l’admission</h2>
+
+                <p>La provenance du paquet est nécessaire, mais elle ne garantit pas un comportement utile. Le texte publié par Google le 3 décembre sur la détection de l’usage abusif des tokens rend cette distinction concrète. Google décrit un détecteur en deux étapes qui examine statistiquement les traces avant d’étudier plus profondément certaines sessions. Son but est de distinguer le travail intensif mais légitime des comportements qui gaspillent les tokens, comme la production sans fin, la réécriture récursive et les boucles infinies. Les taux rapportés appartiennent à une simulation de revue documentaire menée par Google ; ils doivent donc être compris comme des résultats propres à cette configuration et non comme un benchmark universel.</p>
+
+                <p>La leçon plus large est que le dossier du paquet et le dossier d’exécution doivent se rejoindre. Un paquet peut être approuvé dans un environnement et se comporter autrement lorsque son modèle, ses outils, ses données ou son public changent. Un runtime doit donc relier l’empreinte admise à la trace de session, à la consommation de ressources, aux verdicts de politique, aux interventions humaines, aux sorties et aux corrections ultérieures. Cette relation permet à une institution de déterminer si l’artefact qu’elle a approuvé est celui qui a agi, et si l’action correspondait aux conditions de son admission.</p>
+
+                <p>C’est ici que les institutions africaines peuvent refuser un schéma de dépendance familier. Une université, un ministère, un éditeur ou une coopérative devrait pouvoir conserver le dossier du paquet et les preuves d’exécution dans une juridiction qu’elle peut gouverner. Les adaptations en langue locale, les compétences de domaine, les workflows de service public et les savoirs communautaires devraient rester attribuables à leurs producteurs. Les modèles et runtimes externes peuvent être des ressources utiles, mais ils ne devraient pas devenir le seul endroit où l’institution peut reconstituer ce qu’on a demandé à son agent de faire.</p>
+
+                <p>La résolution de novembre de l’UIT a placé les standards, l’interopérabilité, l’infrastructure, les compétences et la capacité des pays en développement dans un même cadre. Son groupe de travail Trust and Identity décrit l’identité des agents comme une question qui porte aussi sur les conditions dans lesquelles une entité peut être digne de confiance pour agir. L’implication est pratique : la portabilité exige des personnes et des institutions capables d’inspecter les dossiers, d’opérer les registres, de contester une affirmation et de remplacer un fournisseur. Un paquet sans gardiens locaux n’est qu’une dépendance transférable.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>plan de provenance des agents portables</strong> : une infrastructure qui relie un paquet à une identité immuable, enregistre ses transformations, expose des affirmations responsables, relie l’admission à l’exécution et prend en charge le remplacement ou le retrait entre runtimes. Son unité de valeur est un artefact d’agent qui peut être examiné, réutilisé, corrigé et transféré sans perdre l’histoire qui rend ces actions défendables.</p>
+
+                <ul>
+                    <li><strong>Registres de paquets avec reçus de transparence :</strong> services qui consignent les auteurs, les constructions, les évaluations, les approbations et les retraits sur des artefacts versionnés ;</li>
+                    <li><strong>Services d’admission et de conformité :</strong> outils qui comparent les exigences déclarées d’un paquet au runtime, aux frontières de données, aux permissions et à la politique de test d’une institution avant l’exécution ;</li>
+                    <li><strong>Registres de filiation et de transformation :</strong> systèmes qui préservent la relation entre une compétence initiale, une version traduite ou adaptée localement et les paquets dérivés qui en héritent ;</li>
+                    <li><strong>Preuves du runtime vers l’artefact :</strong> observabilité qui relie l’empreinte admise aux sessions, aux coûts, aux sorties, aux interventions, aux anomalies et aux décisions de correction ;</li>
+                    <li><strong>Garde régionale :</strong> services hébergés ou fédérés qui permettent aux institutions africaines de conserver les dossiers locaux, les variantes linguistiques, les décisions de gouvernance et les voies de reprise tout en échangeant des artefacts au-delà des frontières.</li>
+                </ul>
+
+                <p>Le capital doit examiner le test d’héritage avant la liste des fonctionnalités. Un second opérateur peut-il reproduire l’environnement déclaré par le paquet ? Un acheteur peut-il voir quelles sources et quelles couches de politique ont façonné la version actuelle ? L’institution peut-elle identifier tous les dérivés après un retrait ? Un réviseur local peut-il comprendre le dossier sans céder le savoir sous-jacent à un registre étranger ? L’artefact peut-il passer à un nouveau runtime en conservant son identité et son historique de correction ?</p>
+
+                <p>Les revenus peuvent venir de l’exploitation de registres, de l’évaluation des paquets, de la provenance gérée, des tests de conformité, des preuves de runtime, du soutien à la conformité et de la garde régionale. L’actif défendable est le graphe qui relie un artefact aux personnes, aux transformations, aux permissions, aux environnements et aux décisions qui lui donnent sa signification institutionnelle, et non un simple tas d’instructions.</p>
+
+                <h2>Émettre le dossier avant d’émettre l’autorité</h2>
+
+                <p>Une institution peut tester cette architecture avec une compétence ou un workflow délimité. Donnez au paquet une empreinte stable. Décrivez son but, ses entrées, ses outils, sa frontière de données, son profil d’exécution, son responsable et ses sorties autorisées. Enregistrez la construction et chaque adaptation locale, puis faites-le évaluer par un réviseur indépendant. Admettez-le dans une sandbox, reliez son identité à la trace de session et répétez un retrait.</p>
+
+                <p>Changez ensuite une condition : remplacez le modèle, traduisez les instructions, retirez un outil, déplacez le paquet vers un autre runtime ou découvrez un défaut de sécurité. Demandez si l’institution peut identifier l’artefact concerné, interrompre les usages futurs, préserver les preuves historiques et décider quels résultats dérivés restent utilisables. L’exercice révèle si le paquet est un objet gouverné ou un assemblage provisoire d’hypothèses.</p>
+
+                <p>Le paquet d’agent a besoin d’un acte de naissance parce que les institutions n’héritent pas d’une intelligence en héritant d’octets. Elles héritent d’une responsabilité, d’une histoire et du droit de corriger ce qui a été transmis. Celui qui construira le dossier de cette transmission contribuera à décider si les systèmes autonomes deviennent une capacité publique réutilisable ou une nouvelle forme de dépendance.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.ietf.org/archive/id/draft-raskar-scitt-agent-provenance-00.html" target="_blank" rel="noopener">Internet-Draft de l’IETF, « SCITT Profile for Portable AI Agent Package Provenance » (2 novembre 2026). Profil en cours de travail qui relie les déclarations du cycle de vie d’un paquet à des empreintes immuables et à des reçus de transparence vérifiables indépendamment ; ce document n’est pas un standard IETF approuvé.</a></li>
+                    <li><a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox" target="_blank" rel="noopener">Linux Foundation, « Agentic AI Foundation Announces Four New Projects » (22 octobre 2026). Décrit des projets ouverts pour les compétences réutilisables, les interfaces de modèles entre fournisseurs, les environnements d’entraînement interopérables et l’exécution en sandbox sous une gouvernance neutre.</a></li>
+                    <li><a href="https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/" target="_blank" rel="noopener">Google Developers Blog, « Catch token misuse with Agent Anomaly Detection » (3 décembre 2026). Présente un détecteur rapporté par le fournisseur et testé sur un workflow simulé pour distinguer les sessions qui gaspillent des tokens d’un usage intensif mais légitime ; les chiffres sont propres au test décrit.</a></li>
+                    <li><a href="https://pp.itu.int/2026/en/newsroom/highlights/new-ai-resolution-focuses-on-infrastructure-standards-and-skills/" target="_blank" rel="noopener">Union internationale des télécommunications, « New AI resolution focuses on infrastructure, standards and skills » (26 novembre 2026), avec le groupe FG-TIDA sur la confiance et l’identité. Présente les standards d’IA, l’interopérabilité, l’infrastructure, les compétences, la capacité des pays en développement et les conditions de confiance pour les humains et les IA agentiques.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

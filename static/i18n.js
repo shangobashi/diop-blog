@@ -217,6 +217,7 @@
         'article.entry188':     { en: 'Diop Daily #188 — December 2026', fr: 'Diop Quotidien n°188 — Décembre 2026' },
         'article.entry187':     { en: 'Diop Daily #187 — December 2026', fr: 'Diop Quotidien n°187 — Décembre 2026' },
         'article.entry190':     { en: 'Diop Daily #190 — December 2026', fr: 'Diop Quotidien n°190 — Décembre 2026' },
+        'article.entry191':     { en: 'Diop Daily #191 — December 2026', fr: 'Diop Quotidien n°191 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
@@ -232,6 +233,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-191': {
+            title: {
+                en: 'The Agent Package Needs a Birth Certificate',
+                fr: 'Le paquet d’agent a besoin d’un acte de naissance'
+            },
+            excerpt: {
+                en: 'Portable agents are becoming inheritable artifacts made of prompts, workflow graphs, tools, dependencies, and execution requirements. The investable object is a provenance plane that makes those packages identifiable, reviewable, transferable, and withdrawable across runtimes.',
+                fr: 'Les agents portables deviennent des artefacts transmissibles composés d’instructions, de graphes de workflow, d’outils, de dépendances et d’exigences d’exécution. L’objet d’investissement est un plan de provenance qui rend ces paquets identifiables, examinables, transférables et retirables entre runtimes.'
+            }
+        },
     'diop-daily-190': {
         title: {
             en: 'The Key Must Have an Exit',
