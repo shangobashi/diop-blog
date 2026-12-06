@@ -218,6 +218,7 @@
         'article.entry187':     { en: 'Diop Daily #187 — December 2026', fr: 'Diop Quotidien n°187 — Décembre 2026' },
         'article.entry190':     { en: 'Diop Daily #190 — December 2026', fr: 'Diop Quotidien n°190 — Décembre 2026' },
         'article.entry191':     { en: 'Diop Daily #191 — December 2026', fr: 'Diop Quotidien n°191 — Décembre 2026' },
+        'article.entry192':     { en: 'Diop Daily #192 — December 2026', fr: 'Diop Quotidien n°192 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
@@ -233,6 +234,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-192': {
+        title: {
+            en: 'The Timestamp Is a Policy',
+            fr: 'L’horodatage est une politique'
+        },
+        excerpt: {
+            en: 'An agent can have the right identity, model, and mandate while acting at the wrong moment. The investable object is a temporal control layer that tests freshness, validity windows, deadlines, and recovery states before machine action becomes institutional fact.',
+            fr: 'Un agent peut posséder la bonne identité, le bon modèle et un mandat valide tout en agissant au mauvais moment. L’objet d’investissement est une couche de contrôle temporel qui teste la fraîcheur, les fenêtres de validité, les échéances et les états de reprise avant que l’action machine ne devienne un fait institutionnel.'
+        }
+    },
     'diop-daily-191': {
             title: {
                 en: 'The Agent Package Needs a Birth Certificate',
