@@ -219,6 +219,7 @@
         'article.entry190':     { en: 'Diop Daily #190 — December 2026', fr: 'Diop Quotidien n°190 — Décembre 2026' },
         'article.entry191':     { en: 'Diop Daily #191 — December 2026', fr: 'Diop Quotidien n°191 — Décembre 2026' },
         'article.entry192':     { en: 'Diop Daily #192 — December 2026', fr: 'Diop Quotidien n°192 — Décembre 2026' },
+        'article.entry193':     { en: 'Diop Daily #193 — December 2026', fr: 'Diop Quotidien n°193 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
@@ -234,6 +235,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-193': {
+        title: {
+            en: 'The Agent Needs a Definition of Done',
+            fr: 'L’agent a besoin d’une définition du travail terminé'
+        },
+        excerpt: {
+            en: 'Autonomous systems can spend tokens, call tools, and keep a session alive without producing an accepted result. The investable object is a completion layer that defines done, tests the deliverable, records acceptance, and stops work without confusing activity for value.',
+            fr: 'Les systèmes autonomes peuvent dépenser des tokens, appeler des outils et maintenir une session active sans produire de résultat accepté. L’objet d’investissement est une couche d’achèvement qui définit le travail terminé, teste le livrable, inscrit l’acceptation et arrête le travail sans confondre activité et valeur.'
+        }
+    },
     'diop-daily-192': {
         title: {
             en: 'The Timestamp Is a Policy',

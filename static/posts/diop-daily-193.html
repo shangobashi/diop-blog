@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Agent Needs a Definition of Done — Diop Research</title>
+    <meta name="description" content="Autonomous systems can spend tokens, call tools, and keep a session alive without producing an accepted result. The investable object is a completion layer that defines done, tests the deliverable, records acceptance, and stops work without confusing activity for value."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry193">Diop Daily #193 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 7, 2026</time>
+                    <span>·</span>
+                    <span data-rt="10">10 min read</span>
+                    <span>·</span>
+                    <span>completion contracts · agent economics · institutional work</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Agent Needs a Definition of Done</h1>
+
+                <p><em>Field note, December 7, 2026.</em> An autonomous system can remain busy for an impressive length of time and still fail to finish the work. It can call tools, produce thousands of tokens, revise its own draft, and open another branch of inquiry while the person who asked the question still has no accepted deliverable. The missing infrastructure is a definition of done: a boundary that states what must exist, which evidence makes it acceptable, who can accept it, and what the system should do when the boundary cannot be reached.</p>
+
+                <p>Two recent public signals sharpen this problem. Google’s December 3 account of Token Misuse detection distinguishes an honest power user from a session that spends tokens through runaway output, recursive reworking, or an infinite loop. OpenAI’s December 3 description of alignment measurement combines static evaluations, deployment observation, and adversarial auditing because no single test establishes how a model will behave in unfamiliar conditions. Both signals point beyond the token ledger and the benchmark score. A system has to connect effort to a result, and it has to know when more activity is no longer evidence of progress.</p>
+
+                <blockquote>
+                    <p>Autonomy becomes useful when a system can recognize an acceptable ending and explain why it stopped there.</p>
+                </blockquote>
+
+                <h2>Activity is not completion</h2>
+
+                <p>Software metrics make activity easy to count. We can count model calls, tokens, tool invocations, retries, elapsed time, files changed, or branches opened. These measurements matter because they reveal cost and behavior. They do not establish that the work has reached its purpose.</p>
+
+                <p>A research agent may read fifty papers and still omit the decisive comparison. A coding agent may produce a large patch while leaving the acceptance condition untested. A procurement agent may search hundreds of offers without proving that the selected item meets the original constraints. A public-service agent may draft a persuasive response while failing to establish which record gives the institution authority to send it. In each case, the system is active. The institution still carries the unresolved work.</p>
+
+                <p>Google’s Token Misuse post is precise about the economic mistake. A flat token cap treats an attorney preparing a serious memo and an abusive session generating unreadable output as equivalent because both may consume a similar number of tokens. The detector instead examines session behaviour, including whether the work returns to source material, follows a real plan, and ends with a deliverable. Its reported figures come from simulated document-review traffic and should remain bounded to that test. The durable lesson is architectural: resource consumption needs to be interpreted against the work’s declared purpose.</p>
+
+                <p>This changes the meaning of cost control. The question is not simply how many tokens a system used. It is whether the next token has a plausible path to a result that can be inspected, accepted, corrected, or rejected. A completion contract gives the runtime a way to ask that question before it turns additional activity into additional cost.</p>
+
+                <h2>A definition of done is a small constitution</h2>
+
+                <p>Human teams use definitions of done because tasks otherwise expand by implication. A feature is done when its tests pass, its documentation is updated, its owner accepts the behaviour, and the change is ready for the next stage. A research brief is done when its question is answered, its sources are traceable, its uncertainty is marked, and a reader can act on the result. These are institutional agreements about the point at which work may change state.</p>
+
+                <p>An agent needs the same agreement in a form its runtime can evaluate. The definition should bind five elements:</p>
+
+                <ul>
+                    <li><strong>Purpose:</strong> the question, decision, or side effect the work is meant to serve;</li>
+                    <li><strong>Deliverable:</strong> the artifact that must be produced, including its format, audience, and required fields;</li>
+                    <li><strong>Acceptance:</strong> the tests, evidence, comparisons, or human decision that make the artifact usable;</li>
+                    <li><strong>Stop condition:</strong> the point at which the system should finish, pause, escalate, or return an explicit partial result;</li>
+                    <li><strong>Aftercare:</strong> the correction, review, expiry, or handoff path that remains after the initial delivery.</li>
+                </ul>
+
+                <p>This is more than a prompt template. It is a state transition. The system moves from requested to executing, from executing to candidate, and from candidate to accepted, rejected, paused, or incomplete. Each transition needs a reason. A final paragraph is not a finished research product until the source record and the uncertainty statement have survived review. A pull request is not a completed change until the relevant test matrix has been run and the responsible person has a usable report.</p>
+
+                <p>The distinction protects both the institution and the agent. It prevents the system from claiming completion because it has exhausted a context window. It also prevents the institution from treating every refusal or pause as failure. Sometimes the correct result is an explicit statement that the evidence is insufficient, the authority has expired, or the acceptance test cannot yet be satisfied.</p>
+
+                <h2>Evaluation must touch the ending</h2>
+
+                <p>OpenAI’s account of alignment measurement describes three kinds of evidence: static evaluations for known risks, observations during training and deployment, and adversarial auditing to elicit failures that routine usage may miss. The company emphasizes that each approach has limitations and that evidence from one model generation may become insufficient for the next. The framework is relevant to completion because evaluation should test the end of the workflow, not only the model’s intermediate behaviour.</p>
+
+                <p>Can the agent distinguish a complete deliverable from an attractive draft? Can it report a missing source instead of quietly filling the gap? Can it stop when the user’s constraints conflict? Can it preserve a rejected result and the reason for rejection? Can it avoid rewriting its own answer indefinitely when no new evidence has entered the system? These are completion behaviours. They determine whether a session creates a usable institutional state.</p>
+
+                <p>OpenAI’s public customer account of Sierra provides a concrete example of this pattern, although its claims remain the company’s account of Sierra’s work. Sierra describes connecting an agent harness to internal tools, using agents across several departments, and having an orchestrator verify pull requests with browser-based tests and a testing matrix. The significant detail is the handoff from generation to verification. The system was valuable because an accountable engineer could see what had been checked before accepting the change.</p>
+
+                <p>NIST’s October design tenets for agent identity add a second requirement: authorization should be short-lived, dynamic, and continuously verified against current state, context, and risk. Completion contracts need the same discipline. Acceptance should remain bound to the artifact, the environment, the permissions, and the evidence under which the work was assessed. A deliverable accepted in one context may need re-evaluation after a model change, a policy change, or a new data boundary.</p>
+
+                <p>The acceptance record should therefore answer:</p>
+
+                <ul>
+                    <li>Which definition of done governed the session?</li>
+                    <li>Which artifact and version were evaluated?</li>
+                    <li>Which evidence, tests, and human decisions supported acceptance?</li>
+                    <li>Which conditions remained unresolved or conditional?</li>
+                    <li>What later event would reopen the work?</li>
+                </ul>
+
+                <p>This is the difference between an output and a completed institutional action. The output is what the system produced. Completion is the relationship between that output and the conditions that allow another person or system to rely on it.</p>
+
+                <h2>African institutions should own the ending</h2>
+
+                <p>The right to define completion is a sovereignty question. A foreign platform may decide that a response is successful because it met a latency target, used a preferred model, or reached a provider-specific status. A local institution may care about a different threshold: the answer must be available in a local language, cite a locally governed record, survive an offline interval, include a human appeal route, or remain exportable when the supplier changes.</p>
+
+                <p>A university, ministry, publisher, cooperative, or health organization should be able to write its own acceptance conditions and preserve them with the evidence. That does not require rejecting external models or platforms. It requires refusing to outsource the meaning of finished work. A system that gives an institution a fast answer but removes its ability to define, inspect, and contest completion has improved throughput while weakening institutional judgment.</p>
+
+                <p>This principle also applies to local knowledge. A language workflow may be fluent yet fail a community’s standard for a respectful or accurate answer. A public archive may be complete in a foreign index yet omit the relationships that make its records meaningful to the people who created them. A completion layer should allow local reviewers to define the test, record the reason, and carry the acceptance policy into another runtime. The right to say “this is finished” belongs with the institution that bears the consequence.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>completion layer</strong>: infrastructure that turns a request into an explicit acceptance contract, monitors whether the work is converging, tests the final artifact, records who accepted it, and stops or escalates when the conditions for completion are absent. Its unit of value is an accepted deliverable rather than a busy session.</p>
+
+                <ul>
+                    <li><strong>Completion-contract engines:</strong> systems that translate a task into purpose, deliverable, acceptance tests, stop rules, and aftercare obligations;</li>
+                    <li><strong>Artifact acceptance services:</strong> independent evaluators that test outputs against schemas, source requirements, policy constraints, browser paths, language standards, or domain-specific criteria;</li>
+                    <li><strong>Convergence and waste monitors:</strong> runtime services that distinguish productive iteration from recursive reworking, runaway output, and sessions with no credible route to closure;</li>
+                    <li><strong>Acceptance ledgers:</strong> records connecting the requested work, the versioned artifact, the evidence inspected, the human decision, and the later event that may reopen it;</li>
+                    <li><strong>Local completion authorities:</strong> regional or institutional operators that let African organizations define their own language, jurisdiction, review, retention, and export conditions.</li>
+                </ul>
+
+                <p>Capital should inspect the stopping test before the feature list. Can a buyer state what counts as finished for a class of work? Can the system show why it continued rather than stopped? Can it distinguish a partial result from an accepted one? Can a reviewer reproduce the acceptance decision? Can a later correction identify every deliverable that inherited the disputed premise? Can the institution export its definitions and acceptance records to another provider?</p>
+
+                <p>Revenue may come from workflow assurance, evaluation services, managed review, compliance evidence, quality operations, cost controls, and domain-specific acceptance libraries. The durable asset is the accumulated map between institutional purposes and reliable stopping conditions. A provider becomes difficult to replace when it understands what a customer means by finished, yet the architecture remains trustworthy only when the customer can export that understanding.</p>
+
+                <h2>Run the closure test before expanding autonomy</h2>
+
+                <p>Choose one bounded task: a research synthesis, a code change, a procurement comparison, a public response, or a recurring internal brief. Write the definition of done before the agent begins. Name the artifact, the required evidence, the acceptance authority, the maximum uncertainty, and the event that should reopen the work. Give the agent a way to return incomplete work without disguising it as success.</p>
+
+                <p>Then attack the ending. Remove one source. Change a permission. Introduce a conflicting requirement. Add an untrusted instruction to a tool result. Let the session loop without adding evidence. Replace the model halfway through. Ask a second reviewer to reproduce the acceptance decision. The system should stop, narrow, escalate, or explain the gap. It should not manufacture closure from motion.</p>
+
+                <p>The agent needs a definition of done because institutions cannot build dependable capability from activity alone. They need artifacts that have crossed a visible threshold, with a record of why the threshold was valid and who may reopen the decision. The future of autonomous work will be measured by the quality of its endings: what the system completed, what it refused to claim, and whether another institution can inherit the result without inheriting the uncertainty.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/" target="_blank" rel="noopener">Google Developers Blog, “Catch token misuse with Agent Anomaly Detection” (December 3, 2026). Describes token-spike, recursive meta-summary, and infinite-loop patterns; explains why token caps confuse heavy legitimate work with waste; and reports results from simulated document-review traffic. The reported performance is specific to that test.</a></li>
+                    <li><a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">OpenAI, “How we measure alignment” (December 3, 2026). Describes static evaluations, training and deployment monitoring, and adversarial auditing as complementary evidence with distinct limitations.</a></li>
+                    <li><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener">OpenAI, “Sierra completes 3 months of work in 2 days with Codex” (December 4, 2026). Presents Sierra’s account of an internal agent platform, role-based access-control work, browser-based verification, and a testing matrix. The operational claims are reported by OpenAI and Sierra.</a></li>
+                    <li><a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener">National Institute of Standards and Technology, “Design Tenets for Agent Identity Management Systems” (October 27, 2026). Proposes distinct agent identification, delegation and attenuation, least privilege, and short-lived dynamic authorization with continuous runtime verification.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’agent a besoin d’une définition du travail terminé</h1>
+
+                <p><em>Note de terrain, 7 décembre 2026.</em> Un système autonome peut rester occupé pendant une durée impressionnante sans parvenir à terminer le travail. Il peut appeler des outils, produire des milliers de tokens, réviser son propre brouillon et ouvrir une nouvelle piste d’analyse alors que la personne qui a posé la question ne dispose toujours d’aucun livrable accepté. L’infrastructure manquante est une définition du travail terminé : une frontière qui précise ce qui doit exister, les preuves qui le rendent acceptable, l’autorité qui peut l’accepter et la conduite à tenir lorsque cette frontière ne peut être atteinte.</p>
+
+                <p>Deux signaux publics récents rendent ce problème plus net. Le texte publié par Google le 3 décembre sur la détection de l’usage abusif des tokens distingue l’utilisateur intensif honnête d’une session qui dépense des tokens à travers une production démesurée, une réécriture récursive ou une boucle infinie. Le texte publié par OpenAI le 3 décembre sur la mesure de l’alignement combine des évaluations statiques, l’observation des déploiements et l’audit adversarial, car aucun test isolé ne suffit à établir le comportement d’un modèle dans des conditions inconnues. Ces deux signaux dépassent le registre des tokens et la note de benchmark. Un système doit relier l’effort à un résultat et reconnaître le moment où une activité supplémentaire ne constitue plus une preuve de progrès.</p>
+
+                <blockquote>
+                    <p>L’autonomie devient utile lorsqu’un système sait reconnaître une fin acceptable et expliquer pourquoi il s’est arrêté à cet endroit.</p>
+                </blockquote>
+
+                <h2>L’activité n’est pas l’achèvement</h2>
+
+                <p>Les métriques logicielles rendent l’activité facile à compter. Nous pouvons compter les appels de modèle, les tokens, les invocations d’outils, les nouvelles tentatives, le temps écoulé, les fichiers modifiés ou les branches ouvertes. Ces mesures comptent parce qu’elles révèlent le coût et le comportement. Elles n’établissent pas que le travail a atteint son but.</p>
+
+                <p>Un agent de recherche peut lire cinquante articles et omettre la comparaison décisive. Un agent de programmation peut produire un patch volumineux sans tester la condition d’acceptation. Un agent d’achat peut consulter des centaines d’offres sans prouver que le choix respecte les contraintes initiales. Un agent de service public peut rédiger une réponse convaincante sans établir quel dossier donne à l’institution l’autorité de l’envoyer. Dans chaque cas, le système est actif. L’institution porte encore le travail non résolu.</p>
+
+                <p>Le texte de Google sur l’usage abusif des tokens décrit précisément l’erreur économique. Une limite uniforme de tokens traite comme équivalents un juriste qui prépare une note sérieuse et une session abusive qui produit une sortie illisible, car les deux peuvent consommer un volume comparable. Le détecteur examine plutôt le comportement de la session : le travail revient-il aux sources, suit-il un plan réel, aboutit-il à un livrable ? Les chiffres rapportés proviennent d’un trafic simulé de revue documentaire et doivent rester attachés à ce test. La leçon durable est architecturale : la consommation de ressources doit être interprétée selon le but déclaré du travail.</p>
+
+                <p>Cela change le sens du contrôle des coûts. La question ne porte pas seulement sur le nombre de tokens consommés. Il faut savoir si le token suivant possède une voie crédible vers un résultat qui pourra être inspecté, accepté, corrigé ou refusé. Un contrat d’achèvement donne au runtime un moyen de poser cette question avant de transformer une activité supplémentaire en coût supplémentaire.</p>
+
+                <h2>Une définition du travail terminé est une petite constitution</h2>
+
+                <p>Les équipes humaines utilisent des définitions du travail terminé parce que les tâches s’étendent sinon par implication. Une fonctionnalité est terminée lorsque ses tests passent, que sa documentation est à jour, que son responsable accepte le comportement et que la modification est prête pour l’étape suivante. Une note de recherche est terminée lorsque sa question reçoit une réponse, que ses sources sont traçables, que ses incertitudes sont indiquées et qu’un lecteur peut agir à partir du résultat. Il s’agit d’accords institutionnels sur le moment où le travail peut changer d’état.</p>
+
+                <p>Un agent a besoin du même accord sous une forme que son runtime peut évaluer. La définition devrait relier cinq éléments :</p>
+
+                <ul>
+                    <li><strong>But :</strong> la question, la décision ou l’effet de bord que le travail doit servir ;</li>
+                    <li><strong>Livrable :</strong> l’artefact à produire, avec son format, son public et ses champs obligatoires ;</li>
+                    <li><strong>Acceptation :</strong> les tests, preuves, comparaisons ou décisions humaines qui rendent l’artefact utilisable ;</li>
+                    <li><strong>Condition d’arrêt :</strong> le moment où le système doit terminer, suspendre, transmettre ou renvoyer un résultat partiel explicite ;</li>
+                    <li><strong>Suite :</strong> le chemin de correction, de révision, d’expiration ou de transmission qui demeure après la livraison initiale.</li>
+                </ul>
+
+                <p>Ce n’est pas un simple modèle de prompt. C’est une transition d’état. Le système passe de demandé à en cours, d’en cours à candidat, puis de candidat à accepté, refusé, suspendu ou incomplet. Chaque transition exige une raison. Un paragraphe final ne constitue pas un produit de recherche achevé tant que le dossier de sources et l’énoncé d’incertitude n’ont pas survécu à la revue. Une pull request ne constitue pas une modification terminée tant que la matrice de tests pertinente n’a pas été exécutée et que le responsable ne dispose pas d’un rapport utilisable.</p>
+
+                <p>Cette distinction protège l’institution et l’agent. Elle empêche le système de déclarer l’achèvement parce qu’il a épuisé sa fenêtre de contexte. Elle empêche aussi l’institution de traiter tout refus ou toute pause comme un échec. Le résultat correct peut être une déclaration explicite indiquant que les preuves sont insuffisantes, que l’autorité a expiré ou que le test d’acceptation ne peut pas encore être satisfait.</p>
+
+                <h2>L’évaluation doit toucher la fin du travail</h2>
+
+                <p>Le texte d’OpenAI sur la mesure de l’alignement décrit trois formes de preuve : les évaluations statiques pour les risques connus, l’observation pendant l’entraînement et le déploiement, et l’audit adversarial destiné à faire apparaître des échecs que l’usage ordinaire peut manquer. OpenAI souligne que chaque méthode possède des limites et que les preuves suffisantes pour une génération de modèle peuvent devenir insuffisantes pour la suivante. Ce cadre est pertinent pour l’achèvement : l’évaluation doit tester la fin du workflow, et pas seulement le comportement intermédiaire du modèle.</p>
+
+                <p>L’agent peut-il distinguer un livrable complet d’un brouillon séduisant ? Peut-il signaler l’absence d’une source au lieu de remplir silencieusement le vide ? Peut-il s’arrêter lorsque les contraintes de l’utilisateur se contredisent ? Peut-il conserver un résultat refusé et la raison du refus ? Peut-il éviter de réécrire indéfiniment sa réponse lorsqu’aucune preuve nouvelle n’est entrée dans le système ? Ces comportements déterminent si une session crée un état institutionnel utilisable.</p>
+
+                <p>Le récit public d’OpenAI sur Sierra donne un exemple concret, même si ses affirmations restent le récit publié par l’entreprise au sujet du travail de Sierra. Sierra décrit la connexion d’un harnais d’agent à des outils internes, l’usage d’agents par plusieurs départements et la vérification de pull requests par un orchestrateur utilisant des tests dans le navigateur et une matrice de vérification. Le détail important est le passage de la génération à la vérification. Le système avait de la valeur parce qu’un ingénieur responsable pouvait voir ce qui avait été contrôlé avant d’accepter la modification.</p>
+
+                <p>Les principes de conception publiés par le NIST en octobre sur l’identité des agents ajoutent une seconde exigence : l’autorisation doit être courte, dynamique et vérifiée en continu selon l’état présent, le contexte et le risque. Les contrats d’achèvement ont besoin de la même discipline. L’acceptation doit rester liée à l’artefact, à l’environnement, aux permissions et aux preuves dans lesquels le travail a été évalué. Un livrable accepté dans un contexte peut exiger une nouvelle évaluation après un changement de modèle, de politique ou de frontière de données.</p>
+
+                <p>Le dossier d’acceptation devrait donc répondre aux questions suivantes :</p>
+
+                <ul>
+                    <li>Quelle définition du travail terminé gouvernait la session ?</li>
+                    <li>Quel artefact et quelle version ont été évalués ?</li>
+                    <li>Quelles preuves, quels tests et quelles décisions humaines ont soutenu l’acceptation ?</li>
+                    <li>Quelles conditions sont restées non résolues ou conditionnelles ?</li>
+                    <li>Quel événement ultérieur pourrait rouvrir le travail ?</li>
+                </ul>
+
+                <p>Voilà la différence entre une sortie et une action institutionnelle achevée. La sortie est ce que le système a produit. L’achèvement est la relation entre cette sortie et les conditions qui permettent à une autre personne ou à un autre système de s’y fier.</p>
+
+                <h2>Les institutions africaines doivent posséder la fin du travail</h2>
+
+                <p>Le droit de définir l’achèvement est une question de souveraineté. Une plateforme étrangère peut décider qu’une réponse est réussie parce qu’elle respecte un objectif de latence, utilise un modèle préféré ou atteint un statut propre au fournisseur. Une institution locale peut avoir besoin d’un autre seuil : la réponse doit être disponible dans une langue locale, citer un dossier gouverné localement, survivre à une période hors ligne, inclure une voie d’appel humain ou rester exportable lorsque le fournisseur change.</p>
+
+                <p>Une université, un ministère, un éditeur, une coopérative ou une organisation de santé devrait pouvoir rédiger ses propres conditions d’acceptation et les conserver avec les preuves. Cela ne demande pas de rejeter les modèles ou les plateformes externes. Il faut refuser de leur confier le sens du travail terminé. Un système qui donne une réponse rapide à une institution tout en lui retirant la capacité de définir, d’inspecter et de contester l’achèvement augmente le débit en affaiblissant le jugement institutionnel.</p>
+
+                <p>Le principe vaut aussi pour les savoirs locaux. Un workflow linguistique peut être fluide tout en échouant au standard de respect ou de précision d’une communauté. Une archive publique peut être complète dans un index étranger tout en omettant les relations qui donnent du sens à ses dossiers pour les personnes qui les ont créés. Une couche d’achèvement doit permettre à des réviseurs locaux de définir le test, d’inscrire la raison et de transporter la politique d’acceptation vers un autre runtime. Le droit de dire « ceci est terminé » appartient à l’institution qui porte la conséquence.</p>
+
+                <h2>Là où la surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche d’achèvement</strong> : une infrastructure qui transforme une demande en contrat d’acceptation explicite, surveille la convergence du travail, teste l’artefact final, enregistre la personne qui l’a accepté et arrête ou transmet le travail lorsque les conditions d’achèvement sont absentes. Son unité de valeur est un livrable accepté, et non une session occupée.</p>
+
+                <ul>
+                    <li><strong>Moteurs de contrats d’achèvement :</strong> systèmes qui transforment une tâche en but, livrable, tests d’acceptation, règles d’arrêt et obligations de suite ;</li>
+                    <li><strong>Services d’acceptation des artefacts :</strong> évaluateurs indépendants qui testent les sorties selon des schémas, des exigences de sources, des politiques, des parcours navigateur, des standards linguistiques ou des critères de domaine ;</li>
+                    <li><strong>Moniteurs de convergence et de gaspillage :</strong> services de runtime qui distinguent l’itération productive de la réécriture récursive, de la production démesurée et des sessions sans voie crédible vers la clôture ;</li>
+                    <li><strong>Registres d’acceptation :</strong> dossiers reliant le travail demandé, l’artefact versionné, les preuves inspectées, la décision humaine et l’événement ultérieur qui peut le rouvrir ;</li>
+                    <li><strong>Autorités locales d’achèvement :</strong> opérateurs régionaux ou institutionnels qui permettent aux organisations africaines de définir leurs propres conditions linguistiques, juridictionnelles, de revue, de conservation et d’exportation.</li>
+                </ul>
+
+                <p>Le capital doit examiner le test d’arrêt avant la liste des fonctions. Un acheteur peut-il dire ce qui compte comme terminé pour une catégorie de travail ? Le système peut-il expliquer pourquoi il a continué au lieu de s’arrêter ? Peut-il distinguer un résultat partiel d’un résultat accepté ? Un réviseur peut-il reproduire la décision d’acceptation ? Une correction ultérieure peut-elle identifier tous les livrables qui ont hérité de la prémisse contestée ? L’institution peut-elle exporter ses définitions et ses dossiers d’acceptation vers un autre fournisseur ?</p>
+
+                <p>Les revenus peuvent venir de l’assurance des workflows, des services d’évaluation, de la revue gérée, des preuves de conformité, des opérations de qualité, du contrôle des coûts et des bibliothèques d’acceptation propres à un domaine. L’actif durable est la carte accumulée entre les buts institutionnels et les conditions fiables d’arrêt. Un fournisseur devient difficile à remplacer lorsqu’il comprend ce que son client appelle terminé, mais l’architecture ne reste digne de confiance que si le client peut exporter cette compréhension.</p>
+
+                <h2>Répéter le test de clôture avant d’élargir l’autonomie</h2>
+
+                <p>Choisissez une tâche délimitée : une synthèse de recherche, une modification de code, une comparaison d’achats, une réponse publique ou une note interne récurrente. Rédigez la définition du travail terminé avant le début de l’agent. Nommez l’artefact, les preuves nécessaires, l’autorité d’acceptation, l’incertitude maximale et l’événement qui doit rouvrir le travail. Donnez à l’agent un moyen de renvoyer un travail incomplet sans le déguiser en réussite.</p>
+
+                <p>Attaquez ensuite la fin. Retirez une source. Changez une permission. Introduisez une exigence contradictoire. Ajoutez une instruction non fiable dans le résultat d’un outil. Laissez la session tourner sans ajouter de preuve. Remplacez le modèle à mi-parcours. Demandez à un second réviseur de reproduire la décision d’acceptation. Le système doit s’arrêter, réduire son action, transmettre ou expliquer l’écart. Il ne doit pas fabriquer la clôture à partir du mouvement.</p>
+
+                <p>L’agent a besoin d’une définition du travail terminé parce que les institutions ne peuvent pas construire une capacité fiable à partir de l’activité seule. Elles ont besoin d’artefacts qui ont franchi un seuil visible, accompagnés d’un dossier expliquant pourquoi ce seuil était valide et qui peut rouvrir la décision. L’avenir du travail autonome se mesurera à la qualité de ses fins : ce que le système a terminé, ce qu’il a refusé de prétendre et la possibilité pour une autre institution d’hériter du résultat sans hériter de l’incertitude.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/" target="_blank" rel="noopener">Google Developers Blog, « Catch token misuse with Agent Anomaly Detection » (3 décembre 2026). Décrit les profils de production démesurée, de méta-résumé récursif et de boucle infinie ; explique pourquoi les limites de tokens confondent le travail intensif avec le gaspillage ; et rapporte des résultats issus d’un trafic simulé de revue documentaire. Les performances sont propres à ce test.</a></li>
+                    <li><a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">OpenAI, « How we measure alignment » (3 décembre 2026). Décrit les évaluations statiques, la surveillance pendant l’entraînement et le déploiement, ainsi que l’audit adversarial comme des preuves complémentaires ayant des limites distinctes.</a></li>
+                    <li><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener">OpenAI, « Sierra completes 3 months of work in 2 days with Codex » (4 décembre 2026). Présente le récit de Sierra sur une plateforme d’agents interne, le contrôle d’accès par rôles, la vérification dans le navigateur et une matrice de tests. Les affirmations opérationnelles sont rapportées par OpenAI et Sierra.</a></li>
+                    <li><a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener">National Institute of Standards and Technology, « Design Tenets for Agent Identity Management Systems » (27 octobre 2026). Propose l’identification distincte des agents, la délégation et l’atténuation, le moindre privilège et une autorisation dynamique de courte durée avec vérification continue du runtime.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
