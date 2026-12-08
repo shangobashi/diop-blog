@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Provider Exit Is a Memory Test — Diop Research</title>
+    <meta name="description" content="A provider change reveals whether an institution owns its agent memory or merely rents access to it. The investable object is an exit-ready continuity layer that exports policy, memory, evidence, and recovery across runtimes."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry194">Diop Daily #194 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 8, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>provider exit · institutional memory · portability</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Provider Exit Is a Memory Test</h1>
+
+                <p><em>Field note, December 8, 2026.</em> A supplier can disappear from a workflow without deleting a single file. A model reaches its shutdown date, a hosted builder is retired, a contract changes after an ownership event, or a provider moves a capability into a new product. The institution then faces a question that procurement documents often leave abstract: what, exactly, belongs to the institution when the service is gone?</p>
+
+                <p>OpenAI’s public deprecations page gives this question a concrete shape. It records that Agent Builder reached shutdown on November 30, 2026, with the Agents SDK or ChatGPT Workspace Agents listed as migration paths. The same page lists model shutdowns with dates and replacement recommendations. These notices do not prove that provider change is always harmful, and they do not establish a general market failure. They do show that an agent workflow can depend on a product boundary whose lifetime is set by someone else.</p>
+
+                <blockquote>
+                    <p>A system belongs to an institution when the institution can leave the supplier and still remember how to act.</p>
+                </blockquote>
+
+                <h2>Portability is larger than an export button</h2>
+
+                <p>An export can move files while leaving the operating knowledge behind. A workflow may depend on hidden prompt defaults, provider-specific tool schemas, model behaviour, conversation state, evaluation sets, routing rules, approval thresholds, identity bindings, and the operator’s accumulated exceptions. The visible agent is only the surface of that dependency.</p>
+
+                <p>The real exit test asks whether the institution can carry its own memory across a boundary. That memory has several forms:</p>
+
+                <ul>
+                    <li><strong>Policy:</strong> which actions are allowed, which records are protected, and which conditions require a human decision;</li>
+                    <li><strong>Operational knowledge:</strong> the tools, schemas, edge cases, recovery procedures, and local conventions that make a workflow usable;</li>
+                    <li><strong>Evidence:</strong> evaluations, accepted examples, rejected outputs, incident traces, and the reasons a route was approved;</li>
+                    <li><strong>Authority:</strong> the principals, agent identities, delegations, scopes, revocations, and jurisdictional limits that define who may act;</li>
+                    <li><strong>Continuity:</strong> open tasks, historical decisions, corrections, provenance, and the links that let a new runtime inherit responsibility without inventing the past.</li>
+                </ul>
+
+                <p>Files matter because they are portable. These relationships matter because they make the files intelligible and actionable. A prompt exported without its acceptance tests is a fragment. A conversation archive exported without its identity and retention rules is a liability. A model route exported without its evidence of language quality, data boundary, and fallback behaviour is a new procurement problem wearing the costume of continuity.</p>
+
+                <h2>The deprecation notice is an architectural signal</h2>
+
+                <p>The retirement of a product is a narrow event. Its architectural lesson is wider: every hosted capability should be treated as a dependency with an owner, a version, a replacement condition, and an exit rehearsal. The institution should know which parts of its agent are supplied by the provider, which parts are held locally, and which parts exist only as undocumented behaviour.</p>
+
+                <p>This changes how a buyer reads a roadmap. A new model, visual builder, memory feature, or orchestration surface may reduce the cost of the next deployment. It may also move more institutional knowledge into a surface that the buyer cannot export, inspect, or reproduce. The relevant comparison is the amount of institutional memory that remains legible when the feature is retired, rather than a feature-by-feature tally.</p>
+
+                <p>NIST’s AI Agent Standards Initiative describes three connected priorities: industry-led standards, community-led protocols, and research into agent authentication and identity infrastructure. The initiative’s language is about trusted, interoperable, and secure agents. For an institution, interoperability becomes meaningful when it includes the records that explain authority and responsibility alongside the wire format that carries a request.</p>
+
+                <p>The AI AGENT Act introduced in the United States Senate in July 2026 offers another public signal. Its text defines custodial user agents as transparent, scope-limited, and revocable, and describes open protocols, delegation credentials, real-time revocation, and auditable action records in its policy provisions. The bill is introduced legislation, not enacted law. Its value here is diagnostic: policymakers are beginning to describe agent portability and delegation as institutional conditions rather than as convenience features.</p>
+
+                <h2>Memory needs a jurisdiction</h2>
+
+                <p>Provider exit is also a question of where institutional memory is allowed to live. A university may need its research instructions, source permissions, and evaluation history to remain under its own governance. A public agency may need to preserve the chain behind a resident-facing decision. A publisher may need to retain rights metadata and correction history when a tool used in production changes. A cooperative may need to keep member identity and settlement rules usable during a connectivity or supplier interruption.</p>
+
+                <p>These are ordinary institutional requirements, yet hosted AI can make them appear optional because the first workflow is easy to start. The cost arrives later, when the institution discovers that the provider owns the only usable index of its memories, the only view of its execution traces, or the only interface that can reconstruct its approvals. At that point, “migration” means rebuilding the institution’s operating record under pressure.</p>
+
+                <p>UNDP’s September study of local AI compute infrastructure in six African countries makes the surrounding lesson explicit. It reports that sustained public value depends on accessible data, skilled operators, clear institutional responsibilities, governance, cybersecurity, sustainable financing, and concrete applications around the hardware. Compute capacity becomes capability through the systems that surround it. Provider exit follows the same rule: a local endpoint alone does not create sovereignty if the policy, evidence, memory, and recovery path remain external.</p>
+
+                <p>African institutions should therefore treat portability as a capacity-building programme. The aim is a federated position in which external models can be used without becoming the only custodians of local knowledge. Local language adaptations, public-service categories, community review standards, and institutional archives should remain attributable to their producers and transferable between runtimes.</p>
+
+                <h2>The exit-ready control layer</h2>
+
+                <p>The commercial object is an <strong>exit-ready continuity layer</strong>: infrastructure that inventories provider dependencies, exports policy and memory in usable form, preserves evaluation evidence and authority relationships, translates runtime-specific behaviour into portable records, and rehearses replacement before a shutdown becomes an emergency. Its unit of value is a workflow that can change suppliers while preserving its institutional meaning.</p>
+
+                <ul>
+                    <li><strong>Dependency maps:</strong> records connecting models, builders, tools, memory stores, identity services, data boundaries, contracts, and shutdown obligations;</li>
+                    <li><strong>Portable policy and memory stores:</strong> exports that preserve instructions, schemas, approvals, local terminology, retrieval structures, retention rules, and unresolved questions in inspectable formats;</li>
+                    <li><strong>Substitution evidence:</strong> test suites and review records that show what a replacement preserves, what it changes, and which claims must be re-established;</li>
+                    <li><strong>Continuity registries:</strong> systems that connect open work, historical outputs, authority, provenance, correction, and the new runtime without silently rewriting the past;</li>
+                    <li><strong>Regional custody and migration operations:</strong> services that help African institutions host, verify, transfer, and recover their agent records under rules they can govern.</li>
+                </ul>
+
+                <p>Capital should examine the exit rehearsal before the feature list. Can the buyer produce a complete dependency map without asking the provider to reveal its own system? Can a second runtime reproduce the workflow’s acceptance standard? Can a local operator recover open tasks and permissions during a network interruption? Can the institution identify which historical outputs were produced under the retired service? Can a correction travel from the old record to every derived decision? Can the buyer leave without losing the knowledge that made the first deployment useful?</p>
+
+                <p>Revenue may come from migration assessments, managed registries, policy extraction, evaluation services, compliance evidence, regional hosting, and continuity operations. The durable asset is the map between an institution’s accumulated judgment and the machines that currently express it. A provider becomes strategically valuable by making that judgment more portable and preserving a viable departure.</p>
+
+                <h2>Run the exit drill before expanding the workflow</h2>
+
+                <p>Choose one bounded agent workflow. Record its owner, provider dependencies, model route, tool schemas, memory stores, identity bindings, evaluation set, acceptance conditions, open tasks, retention policy, and recovery procedure. Export the record into a format a second operator can inspect without the original console.</p>
+
+                <p>Then simulate the boundary. Retire the model. Remove the builder. Change the tool schema. Move the memory store. Revoke the original credential. Introduce a replacement model with a different language profile. Ask the second runtime to continue an open task and explain which historical decisions it inherited. The test should reveal the parts of the system that are genuinely owned and the parts that were merely available through a subscription.</p>
+
+                <p>A provider exit is a memory test because institutional sovereignty appears when knowledge, authority, evidence, and correction paths survive a change in the machinery. The replacement path is where ownership becomes observable.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener">OpenAI API, “Deprecations.” The page records the November 30, 2026 shutdown of Agent Builder, lists the Agents SDK and ChatGPT Workspace Agents as migration paths, and distinguishes active, deprecated, and shutdown lifecycle states. This supports a narrow claim about provider-managed product change, not a universal conclusion about migration outcomes.</a></li>
+                    <li><a href="https://nist.gov/caisi/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated November 9, 2026). Describes standards, open protocols, agent authentication, identity infrastructure, and security evaluations as parts of a trusted and interoperable agent ecosystem.</a></li>
+                    <li><a href="https://www.congress.gov/bill/119th-congress/senate-bill/5051/text" target="_blank" rel="noopener">U.S. Congress, S.5051, “AI AGENT Act of 2026,” introduced July 21, 2026. The introduced bill defines scope-limited and revocable custodial user agents and includes provisions concerning open protocols, delegation credentials, revocation, and auditable action records. It is proposed legislation, not enacted law.</a></li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">United Nations Development Programme, “Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use” (September 17, 2026). Reports that sustained public value around local compute depends on data, skills, institutional ownership, governance, cybersecurity, financing, and concrete applications.</a></li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/ai-office" target="_blank" rel="noopener">European Commission, “European AI Office” (last update November 25, 2026). Describes an institutional capacity for model evaluation, information requests, corrective action, compliance monitoring, and coordination under the AI Act; it supports the governance context, not a specific portability product.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Quitter un fournisseur est un test de mémoire</h1>
+
+                <p><em>Note de terrain, 8 décembre 2026.</em> Un fournisseur peut disparaître d’un workflow sans qu’un seul fichier soit supprimé. Un modèle atteint sa date d’arrêt, un outil hébergé est retiré, un contrat change après un événement de propriété ou un fournisseur déplace une capacité vers un nouveau produit. L’institution doit alors répondre à une question que les dossiers d’achat laissent souvent abstraite : qu’est-ce qui appartient exactement à l’institution lorsque le service a disparu ?</p>
+
+                <p>La page publique des dépréciations d’OpenAI donne une forme concrète à cette question. Elle indique qu’Agent Builder a été arrêté le 30 novembre 2026 et propose l’Agents SDK ou ChatGPT Workspace Agents comme voies de migration. La même page énumère des arrêts de modèles avec leurs dates et des recommandations de remplacement. Ces avis ne prouvent pas qu’un changement de fournisseur soit toujours nuisible et ne démontrent pas un échec général du marché. Ils montrent qu’un workflow d’agent peut dépendre d’une frontière produit dont la durée de vie est fixée par une autre partie.</p>
+
+                <blockquote>
+                    <p>Un système appartient à une institution lorsque celle-ci peut quitter le fournisseur tout en se souvenant de la manière d’agir.</p>
+                </blockquote>
+
+                <h2>La portabilité dépasse le bouton d’exportation</h2>
+
+                <p>Un export peut déplacer des fichiers tout en laissant derrière lui le savoir opérationnel. Un workflow peut dépendre de paramètres de prompt invisibles, de schémas d’outils propres au fournisseur, du comportement du modèle, de l’état des conversations, des jeux d’évaluation, des règles de routage, des seuils d’approbation, des liens d’identité et des exceptions accumulées par l’opérateur. L’agent visible n’est que la surface de cette dépendance.</p>
+
+                <p>Le véritable test de sortie demande si l’institution peut transporter sa propre mémoire à travers une frontière. Cette mémoire prend plusieurs formes :</p>
+
+                <ul>
+                    <li><strong>La politique :</strong> les actions permises, les dossiers protégés et les conditions qui exigent une décision humaine ;</li>
+                    <li><strong>Le savoir opérationnel :</strong> les outils, les schémas, les cas limites, les procédures de reprise et les conventions locales qui rendent un workflow utilisable ;</li>
+                    <li><strong>Les preuves :</strong> les évaluations, les exemples acceptés, les sorties rejetées, les traces d’incident et les raisons de l’approbation d’une route ;</li>
+                    <li><strong>L’autorité :</strong> les responsables, les identités d’agents, les délégations, les périmètres, les révocations et les limites juridictionnelles qui définissent qui peut agir ;</li>
+                    <li><strong>La continuité :</strong> les tâches ouvertes, les décisions historiques, les corrections, la provenance et les liens qui permettent à un nouveau runtime d’hériter d’une responsabilité sans inventer le passé.</li>
+                </ul>
+
+                <p>Les fichiers comptent parce qu’ils sont portables. Ces relations comptent parce qu’elles rendent les fichiers intelligibles et actionnables. Un prompt exporté sans ses tests d’acceptation est un fragment. Une archive de conversations exportée sans ses règles d’identité et de conservation est une responsabilité. Une route de modèle exportée sans les preuves de sa qualité linguistique, de sa frontière de données et de son comportement de repli est un nouveau problème d’achat déguisé en continuité.</p>
+
+                <h2>L’avis de dépréciation est un signal architectural</h2>
+
+                <p>Le retrait d’un produit est un événement limité. Sa leçon architecturale est plus large : toute capacité hébergée doit être traitée comme une dépendance avec un responsable, une version, une condition de remplacement et une répétition de sortie. L’institution doit savoir quelles parties de son agent sont fournies par le fournisseur, lesquelles sont détenues localement et lesquelles existent seulement comme comportement non documenté.</p>
+
+                <p>Cela change la manière dont un acheteur lit une feuille de route. Un nouveau modèle, un constructeur visuel, une fonction de mémoire ou une surface d’orchestration peut réduire le coût du prochain déploiement. Il peut aussi déplacer davantage de savoir institutionnel vers une surface que l’acheteur ne peut ni exporter, ni inspecter, ni reproduire. La comparaison pertinente oppose donc la quantité de mémoire institutionnelle qui reste lisible lorsque la fonction est retirée, et non une fonctionnalité à une autre.</p>
+
+                <p>L’Initiative du NIST sur les standards des agents d’IA décrit trois priorités liées : les standards conduits par l’industrie, les protocoles conduits par les communautés et la recherche sur l’authentification des agents et l’infrastructure d’identité. Le vocabulaire de l’initiative porte sur des agents fiables, interopérables et sécurisés. Pour une institution, l’interopérabilité devient réelle lorsqu’elle inclut les dossiers qui expliquent l’autorité et la responsabilité, et non seulement le format qui transporte une requête.</p>
+
+                <p>Le projet de loi AI AGENT Act, présenté au Sénat américain en juillet 2026, fournit un autre signal public. Son texte définit les agents utilisateurs dépositaires comme transparents, limités dans leur périmètre et révocables, et décrit dans ses dispositions des protocoles ouverts, des identifiants de délégation, la révocation en temps réel et des registres auditables d’actions. Le projet est une proposition et non une loi en vigueur. Sa valeur est diagnostique : les responsables publics commencent à décrire la portabilité et la délégation des agents comme des conditions institutionnelles plutôt que comme des fonctions de confort.</p>
+
+                <h2>La mémoire a besoin d’une juridiction</h2>
+
+                <p>La sortie d’un fournisseur pose aussi la question de l’endroit où la mémoire institutionnelle peut vivre. Une université peut avoir besoin de conserver sous sa propre gouvernance ses instructions de recherche, ses permissions de sources et son historique d’évaluation. Une administration publique peut devoir préserver la chaîne qui se trouve derrière une décision adressée à un résident. Un éditeur peut devoir garder les métadonnées de droits et l’historique des corrections lorsqu’un outil de production change. Une coopérative peut devoir maintenir l’identité de ses membres et ses règles de règlement pendant une interruption de connectivité ou de fournisseur.</p>
+
+                <p>Ce sont des exigences institutionnelles ordinaires, mais l’IA hébergée peut les faire paraître facultatives parce que le premier workflow est facile à lancer. Le coût arrive plus tard, lorsque l’institution découvre que le fournisseur possède le seul index utilisable de ses mémoires, la seule vue de ses traces d’exécution ou la seule interface capable de reconstituer ses approbations. La « migration » signifie alors reconstruire sous pression le dossier opérationnel de l’institution.</p>
+
+                <p>L’étude publiée en septembre par le PNUD sur l’infrastructure locale de calcul IA dans six pays africains rend la leçon environnante explicite. Elle indique que la valeur publique durable dépend de données accessibles, d’opérateurs qualifiés, de responsabilités institutionnelles claires, de la gouvernance, de la cybersécurité, d’un financement durable et d’applications concrètes autour du matériel. La capacité de calcul devient une capacité par les systèmes qui l’entourent. La sortie d’un fournisseur obéit à la même règle : un endpoint local ne crée pas à lui seul la souveraineté si la politique, les preuves, la mémoire et le chemin de reprise restent externes.</p>
+
+                <p>Les institutions africaines devraient donc traiter la portabilité comme un programme de capacité. Le but est une position fédérée dans laquelle des modèles externes peuvent être utilisés sans devenir les seuls gardiens des savoirs locaux. Les adaptations en langue locale, les catégories de service public, les standards de revue communautaire et les archives institutionnelles doivent rester attribuables à leurs producteurs et transférables entre runtimes.</p>
+
+                <h2>La couche de continuité prête à la sortie</h2>
+
+                <p>L’objet commercial est une <strong>couche de continuité prête à la sortie</strong> : une infrastructure qui inventorie les dépendances aux fournisseurs, exporte la politique et la mémoire sous une forme utilisable, conserve les preuves d’évaluation et les relations d’autorité, traduit les comportements propres au runtime en dossiers portables et répète le remplacement avant qu’un arrêt ne devienne une urgence. Son unité de valeur est un workflow capable de changer de fournisseur tout en conservant sa signification institutionnelle.</p>
+
+                <ul>
+                    <li><strong>Cartes de dépendances :</strong> dossiers reliant modèles, constructeurs, outils, magasins de mémoire, services d’identité, frontières de données, contrats et obligations d’arrêt ;</li>
+                    <li><strong>Magasins portables de politique et de mémoire :</strong> exports qui préservent instructions, schémas, approbations, terminologie locale, structures de recherche, règles de conservation et questions non résolues dans des formats inspectables ;</li>
+                    <li><strong>Preuves de substitution :</strong> suites de tests et dossiers de revue qui montrent ce qu’un remplacement conserve, ce qu’il modifie et quelles affirmations doivent être établies à nouveau ;</li>
+                    <li><strong>Registres de continuité :</strong> systèmes qui relient le travail ouvert, les sorties historiques, l’autorité, la provenance, la correction et le nouveau runtime sans réécrire silencieusement le passé ;</li>
+                    <li><strong>Garde régionale et opérations de migration :</strong> services qui aident les institutions africaines à héberger, vérifier, transférer et restaurer leurs dossiers d’agents selon des règles qu’elles peuvent gouverner.</li>
+                </ul>
+
+                <p>Le capital doit examiner la répétition de sortie avant la liste des fonctions. L’acheteur peut-il produire une carte complète des dépendances sans demander au fournisseur de révéler son propre système ? Un second runtime peut-il reproduire le standard d’acceptation du workflow ? Un opérateur local peut-il restaurer les tâches ouvertes et les permissions pendant une interruption de réseau ? L’institution peut-elle identifier les sorties historiques produites par le service retiré ? Une correction peut-elle voyager de l’ancien dossier vers chaque décision dérivée ? L’acheteur peut-il partir sans perdre le savoir qui rendait le premier déploiement utile ?</p>
+
+                <p>Les revenus peuvent venir des évaluations de migration, des registres gérés, de l’extraction de politiques, des services d’évaluation, des preuves de conformité, de l’hébergement régional et des opérations de continuité. L’actif durable est la carte qui relie le jugement accumulé d’une institution aux machines qui l’expriment actuellement. Un fournisseur devient stratégiquement utile lorsqu’il rend ce jugement plus portable, et non lorsqu’il rend le départ impossible.</p>
+
+                <h2>Répéter le test de sortie avant d’élargir le workflow</h2>
+
+                <p>Choisissez un workflow d’agent délimité. Inscrivez son responsable, ses dépendances de fournisseur, sa route de modèle, ses schémas d’outils, ses magasins de mémoire, ses liens d’identité, son jeu d’évaluation, ses conditions d’acceptation, ses tâches ouvertes, sa politique de conservation et sa procédure de reprise. Exportez le dossier dans un format qu’un second opérateur peut inspecter sans la console originale.</p>
+
+                <p>Simulez ensuite la frontière. Retirez le modèle. Supprimez le constructeur. Modifiez le schéma d’un outil. Déplacez le magasin de mémoire. Révoquez l’identifiant initial. Introduisez un modèle de remplacement dont le profil linguistique diffère. Demandez au second runtime de poursuivre une tâche ouverte et d’expliquer quelles décisions historiques il a héritées. L’exercice doit révéler les parties du système qui sont réellement possédées et celles qui étaient seulement disponibles grâce à un abonnement.</p>
+
+                <p>Quitter un fournisseur est un test de mémoire parce que les institutions ne deviennent pas souveraines en possédant un endpoint. Elles le deviennent lorsque leurs savoirs, leur autorité, leurs preuves et leurs chemins de correction survivent à un changement de machine. C’est dans la voie de remplacement que la propriété devient observable.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener">OpenAI API, « Deprecations ». La page indique l’arrêt d’Agent Builder le 30 novembre 2026, cite l’Agents SDK et ChatGPT Workspace Agents comme voies de migration et distingue les états actif, déprécié et arrêté. Elle soutient une affirmation limitée sur un changement de produit géré par un fournisseur, et non une conclusion universelle sur les résultats de migration.</a></li>
+                    <li><a href="https://nist.gov/caisi/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour du 9 novembre 2026). Décrit les standards, les protocoles ouverts, l’authentification des agents, l’infrastructure d’identité et les évaluations de sécurité comme des composantes d’un écosystème d’agents fiable et interopérable.</a></li>
+                    <li><a href="https://www.congress.gov/bill/119th-congress/senate-bill/5051/text" target="_blank" rel="noopener">Congrès des États-Unis, S.5051, « AI AGENT Act of 2026 », présenté le 21 juillet 2026. Le projet définit les agents utilisateurs dépositaires dont le périmètre est limité et révocable et contient des dispositions relatives aux protocoles ouverts, aux identifiants de délégation, à la révocation et aux registres auditables. Il s’agit d’un projet de loi, et non d’une loi en vigueur.</a></li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">Programme des Nations unies pour le développement, « Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use » (17 septembre 2026). Le rapport indique que la valeur publique durable du calcul local dépend des données, des compétences, de la propriété institutionnelle, de la gouvernance, de la cybersécurité, du financement et d’applications concrètes.</a></li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/ai-office" target="_blank" rel="noopener">Commission européenne, « European AI Office » (dernière mise à jour le 25 novembre 2026). Décrit une capacité institutionnelle d’évaluation des modèles, de demande d’informations, d’action corrective, de contrôle de conformité et de coordination dans le cadre de l’AI Act ; la page soutient le contexte de gouvernance, et non un produit précis de portabilité.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

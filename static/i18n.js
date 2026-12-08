@@ -220,6 +220,7 @@
         'article.entry191':     { en: 'Diop Daily #191 — December 2026', fr: 'Diop Quotidien n°191 — Décembre 2026' },
         'article.entry192':     { en: 'Diop Daily #192 — December 2026', fr: 'Diop Quotidien n°192 — Décembre 2026' },
         'article.entry193':     { en: 'Diop Daily #193 — December 2026', fr: 'Diop Quotidien n°193 — Décembre 2026' },
+        'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
@@ -235,6 +236,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-194': {
+        title: {
+            en: 'A Provider Exit Is a Memory Test',
+            fr: 'Quitter un fournisseur est un test de mémoire'
+        },
+        excerpt: {
+            en: 'A provider change reveals whether an institution owns its agent memory or merely rents access to it. The investable object is an exit-ready continuity layer that exports policy, memory, evidence, and recovery across runtimes.',
+            fr: 'Un changement de fournisseur révèle si une institution possède la mémoire de son agent ou si elle ne fait que la louer. L’objet d’investissement est une couche de continuité prête à la sortie qui exporte la politique, la mémoire, les preuves et la reprise entre runtimes.'
+        }
+    },
     'diop-daily-193': {
         title: {
             en: 'The Agent Needs a Definition of Done',
