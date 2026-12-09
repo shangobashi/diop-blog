@@ -220,6 +220,7 @@
         'article.entry191':     { en: 'Diop Daily #191 — December 2026', fr: 'Diop Quotidien n°191 — Décembre 2026' },
         'article.entry192':     { en: 'Diop Daily #192 — December 2026', fr: 'Diop Quotidien n°192 — Décembre 2026' },
         'article.entry193':     { en: 'Diop Daily #193 — December 2026', fr: 'Diop Quotidien n°193 — Décembre 2026' },
+        'article.entry195':     { en: 'Diop Daily #195 — December 2026', fr: 'Diop Quotidien n°195 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
@@ -236,6 +237,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-195': {
+        title: {
+            en: 'The Archive Must Be Able to Disagree',
+            fr: 'L’archive doit pouvoir être en désaccord'
+        },
+        excerpt: {
+            en: 'An institution loses judgment when its archive can store answers but cannot preserve disagreement. The investable object is a deliberation layer that keeps competing interpretations, provenance, authority, and correction visible to agents and people.',
+            fr: 'Une institution perd son jugement lorsque son archive peut conserver des réponses sans préserver le désaccord. L’objet d’investissement est une couche de délibération qui garde visibles pour les agents et les personnes les interprétations concurrentes, la provenance, l’autorité et la correction.'
+        }
+    },
     'diop-daily-194': {
         title: {
             en: 'A Provider Exit Is a Memory Test',

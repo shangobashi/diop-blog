@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Archive Must Be Able to Disagree — Diop Research</title>
+    <meta name="description" content="An institution loses judgment when its archive can store answers but cannot preserve disagreement. The investable object is a deliberation layer that keeps competing interpretations, provenance, authority, and correction visible to agents and people."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry195">Diop Daily #195 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 9, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>institutional memory · disagreement · deliberation</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Archive Must Be Able to Disagree</h1>
+
+                <p><em>Field note, December 9, 2026.</em> An institution can store millions of documents and still lose its judgment. The loss begins when an archive preserves the winning answer while discarding the objections, minority readings, uncertainty, and authority that surrounded it. A machine can then retrieve a conclusion with perfect speed and no visible memory of the argument that made the conclusion trustworthy.</p>
+
+                <p>This problem is becoming more urgent as agents move between records, tools, and decisions. The W3C/GS1 workshop on e-commerce for humans and AI agents treated product representation, provenance, identity, and authority as connected problems. Google’s recent work on semantic governance policies places a check between an agent’s proposed tool call and its execution, distinguishing a user’s request from instructions hidden in files or tool results. The Linux Foundation’s Agent Name Service gives agents an open mechanism for naming, discovery, and identity verification. Each signal addresses a different boundary. Together they suggest a deeper requirement: systems need a record of how meaning was contested before an action crossed the boundary.</p>
+
+                <blockquote>
+                    <p>An archive that remembers only the decision cannot teach the next institution how to decide.</p>
+                </blockquote>
+
+                <h2>Consensus is a lossy compression</h2>
+
+                <p>Most information systems optimize for retrieval. They store the approved policy, the current product description, the final contract, the latest model answer, or the accepted pull request. This is useful for execution. It is dangerous when the record becomes the only surviving account of institutional thought.</p>
+
+                <p>Every serious decision contains more structure than its final sentence. It has a question, a set of sources, competing interpretations, an authority to decide, a threshold of evidence, unresolved conditions, and a path for reopening the matter. When an archive stores only the outcome, it compresses away the very material that allows a later reader to distinguish judgment from habit.</p>
+
+                <p>Agents make this compression faster. A retrieval system may rank one passage above another and present the ranking as relevance. A summarizer may remove disagreement because the disagreement appears repetitive. A workflow agent may inherit a prior approval without carrying the reason for the approval or the conditions under which it was granted. The machine has produced continuity at the level of text while breaking continuity at the level of responsibility.</p>
+
+                <p>Disagreement therefore belongs inside the memory model. It should be represented as structured evidence rather than left in a discarded comment thread. The useful record includes:</p>
+
+                <ul>
+                    <li><strong>The claim:</strong> what an institution believes or proposes to act upon;</li>
+                    <li><strong>The alternatives:</strong> which other interpretations were considered and what each one explains;</li>
+                    <li><strong>The authority:</strong> who had the standing to decide, who was consulted, and whose objection remained unresolved;</li>
+                    <li><strong>The conditions:</strong> which facts, dates, jurisdictions, permissions, or assumptions limit the decision;</li>
+                    <li><strong>The reopening path:</strong> what new evidence, correction, or affected party can cause the decision to be reviewed.</li>
+                </ul>
+
+                <p>This is not a request to make every workflow endless. An institution must decide and act. The requirement is that closure should leave a trace of the alternatives it closed, so a later agent can inherit the decision without mistaking closure for universal agreement.</p>
+
+                <h2>The boundary problem is semantic</h2>
+
+                <p>Identity and authorization answer important questions. They can establish which agent is acting, which principal delegated authority, and which permissions are available. They do not by themselves establish whether the agent has carried the intended meaning across a boundary.</p>
+
+                <p>The W3C/GS1 workshop makes this visible in product data. A Digital Link can resolve to product information, and a signature can show who signed a record. The workshop agenda records the harder question: which party is authorized to speak for a product identifier, and how should an agent determine whether the representation matches the physical item, its variant, its region, and its terms? The boundary is semantic because the machine must connect identity to meaning, and meaning to authority.</p>
+
+                <p>The same structure appears in institutional archives. A colonial register, a family name, a land description, or a public-service category can have several names and several authorities attached to it. A translation can preserve vocabulary while losing jurisdiction. A model can reproduce a current label while hiding the historical dispute that makes the label politically consequential. The archive must keep the relation between the record and the people entitled to interpret or correct it.</p>
+
+                <p>That is why an archive capable of disagreement is a sovereignty instrument. It allows a university, ministry, publisher, cooperative, or community organization to preserve its own reasoning rather than inherit a flattened representation from the platform that indexes it. African institutions have particular reason to care about this layer because names, categories, oral histories, and administrative terms have often crossed institutional borders under someone else’s description. Machine-readable infrastructure can repeat that pattern at scale unless the record carries authority and contestability with the data.</p>
+
+                <h2>Agents need a dissent channel</h2>
+
+                <p>A dependable agent should be able to say that a record contains unresolved interpretations and should know what to do with that fact. This capability belongs outside the model’s private reasoning. It needs a durable place in the workflow where disagreement can be attached to a claim, exposed to a reviewer, and carried into a later decision.</p>
+
+                <p>Google’s November account of semantic governance policies offers a useful runtime pattern. The policy engine checks a proposed tool call before execution and treats the user’s request and developer instructions as trusted context while treating tool results, files, and messages as untrusted data. Google reports a reduction in attack success on the AgentDojo benchmark under its tested configuration; those figures are vendor-reported results from a bounded experiment. The architectural lesson does not depend on the exact percentage. A system needs an independent enforcement point that can inspect the relationship between an intended action and the context that produced it.</p>
+
+                <p>For memory, the equivalent is a dissent channel. When an agent retrieves a record, it should be able to expose:</p>
+
+                <ul>
+                    <li>which source supports the proposed interpretation;</li>
+                    <li>which sources disagree, are incomplete, or carry a different authority;</li>
+                    <li>which language, translation, or taxonomy transformation occurred;</li>
+                    <li>which policy permits the agent to prefer one interpretation;</li>
+                    <li>which person or institution can reopen the decision.</li>
+                </ul>
+
+                <p>These fields change the behaviour of the system. The agent can ask for a decision when the conflict matters, narrow its action when authority is uncertain, or proceed while preserving the disagreement as a condition. A silent ranking hides the cost of interpretation. An explicit dissent channel makes that cost observable and governable.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>deliberation layer</strong>: infrastructure that preserves competing interpretations, authority, evidence, translation choices, unresolved objections, and reopening conditions alongside the records used by agents and people. Its unit of value is a decision that remains intelligible when a new operator, model, language, or institution inherits it.</p>
+
+                <ul>
+                    <li><strong>Disagreement-aware retrieval:</strong> search and memory systems that return the relevant claim together with competing evidence, confidence, jurisdiction, and unresolved objections;</li>
+                    <li><strong>Institutional deliberation ledgers:</strong> versioned records connecting proposals, comments, decisions, dissent, approvals, and later corrections;</li>
+                    <li><strong>Semantic translation and terminology services:</strong> tools that show how a term, category, or policy moved across languages and which meaning was preserved or lost;</li>
+                    <li><strong>Authority and contestability registries:</strong> systems that record who may speak for a record, who may challenge it, and which evidence changes its status;</li>
+                    <li><strong>Agent review interfaces:</strong> runtime surfaces that expose the reasoning boundary before a machine turns a contested interpretation into a durable action.</li>
+                </ul>
+
+                <p>Capital should inspect the disagreement path before the dashboard. Can a buyer see the alternatives that a model suppressed? Can a reviewer identify the authority behind a label? Can a local language community correct a term without waiting for a vendor’s global release cycle? Can a new runtime inherit an old decision and still see the objections that shaped it? Can an institution prove that a correction reached every later output that relied on the disputed record?</p>
+
+                <p>Revenue may come from records management, regulated review, provenance services, multilingual knowledge operations, public-sector casework, model governance, and enterprise search. The defensible asset is the accumulated map between institutional meaning and institutional responsibility. A system that merely stores more text competes on capacity. A system that preserves why a record can be trusted becomes part of the organization’s constitutional memory.</p>
+
+                <h2>Build the disagreement before the automation</h2>
+
+                <p>Choose one bounded archive: a product catalogue, a research collection, a public-service procedure, or a language resource. Select ten decisions that downstream agents already reuse. For each one, recover the original question, sources, alternatives, authority, conditions, and reopening path. Mark the parts that were lost when the decision became a single approved sentence.</p>
+
+                <p>Then give an agent a task that depends on the archive. Measure whether it can distinguish a settled rule from a contested interpretation, cite the authority behind its preference, preserve a minority reading, and stop before a dispute becomes an irreversible action. Test the same task in a second language and under a changed policy. The archive has become useful when the system can carry the decision and the disagreement together.</p>
+
+                <p>The future institution will need machines that can act quickly without pretending that every record is simple. A people builds durable intelligence when its archives preserve the right to question, correct, rename, and decide again. Memory becomes a source of power when it keeps the argument visible.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/agenda.html" target="_blank" rel="noopener">W3C/GS1, “Workshop: E-Commerce for Humans and AI Agents” agenda (September 8–9, 2026). Covers product representation, provenance, agent identity, delegated authorization, product variants, and the question of who is authorized to speak for a product identifier. The agenda supports the standards problem; it does not prove a settled market solution.</a></li>
+                    <li><a href="https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents" target="_blank" rel="noopener">Linux Foundation, “Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents” (November 10, 2026). Describes ANS as an open standard for agent naming, DNS publication, verification, monitoring, and agent-to-agent authentication under neutral governance.</a></li>
+                    <li><a href="https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/" target="_blank" rel="noopener">Google Developers Blog, “Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies” (November 23, 2026). Describes an external policy engine that evaluates proposed tool calls against user intent and treats tool-returned content as untrusted data. The reported AgentDojo results are specific to Google’s tested configuration.</a></li>
+                    <li><a href="https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, “C2PA and Content Credentials Explainer.” Defines provenance as a cryptographically bound record of an asset’s history and explains the distinction between tamper-evident provenance and a value judgment about whether the recorded claims are true.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’archive doit pouvoir être en désaccord</h1>
+
+                <p><em>Note de terrain, 9 décembre 2026.</em> Une institution peut conserver des millions de documents et perdre tout de même son jugement. La perte commence lorsque l’archive préserve la réponse victorieuse tout en supprimant les objections, les lectures minoritaires, l’incertitude et l’autorité qui entouraient cette réponse. Une machine peut alors retrouver une conclusion avec une vitesse parfaite, sans mémoire visible de l’argument qui la rendait digne de confiance.</p>
+
+                <p>Le problème devient plus urgent à mesure que les agents circulent entre dossiers, outils et décisions. L’atelier du W3C et de GS1 consacré au commerce électronique pour les humains et les agents IA a traité la représentation des produits, la provenance, l’identité et l’autorité comme des problèmes liés. Le travail récent de Google sur les politiques de gouvernance sémantique place un contrôle entre l’appel d’outil proposé par un agent et son exécution, en distinguant la demande de l’utilisateur des instructions cachées dans les fichiers ou les résultats d’outils. L’Agent Name Service de la Linux Foundation donne aux agents un mécanisme ouvert de nommage, de découverte et de vérification d’identité. Chaque signal traite une frontière différente. Ensemble, ils indiquent une exigence plus profonde : les systèmes ont besoin d’un dossier de la manière dont le sens a été contesté avant qu’une action ne franchisse la frontière.</p>
+
+                <blockquote>
+                    <p>Une archive qui ne se souvient que de la décision ne peut pas apprendre à l’institution suivante comment décider.</p>
+                </blockquote>
+
+                <h2>Le consensus est une compression avec perte</h2>
+
+                <p>La plupart des systèmes d’information optimisent la recherche. Ils conservent la politique approuvée, la description actuelle d’un produit, le contrat final, la dernière réponse d’un modèle ou la pull request acceptée. C’est utile pour exécuter. Le danger apparaît lorsque le dossier devient le seul récit survivant de la pensée institutionnelle.</p>
+
+                <p>Chaque décision sérieuse contient davantage que sa phrase finale. Elle possède une question, un ensemble de sources, des interprétations concurrentes, une autorité de décision, un seuil de preuve, des conditions non résolues et une voie de réouverture. Lorsque l’archive ne conserve que le résultat, elle comprime précisément la matière qui permet au lecteur ultérieur de distinguer le jugement de l’habitude.</p>
+
+                <p>Les agents accélèrent cette compression. Un système de recherche peut classer un passage au-dessus d’un autre et présenter ce classement comme de la pertinence. Un résumeur peut supprimer le désaccord parce que le désaccord semble répétitif. Un agent de workflow peut hériter d’une approbation sans emporter la raison de cette approbation ni les conditions dans lesquelles elle avait été accordée. La machine produit une continuité au niveau du texte tout en brisant la continuité au niveau de la responsabilité.</p>
+
+                <p>Le désaccord appartient donc au modèle de mémoire. Il doit être représenté comme une preuve structurée au lieu d’être abandonné dans un fil de commentaires supprimé. Le dossier utile comprend :</p>
+
+                <ul>
+                    <li><strong>La proposition :</strong> ce qu’une institution croit ou propose de mettre en œuvre ;</li>
+                    <li><strong>Les alternatives :</strong> les autres interprétations examinées et ce que chacune permet d’expliquer ;</li>
+                    <li><strong>L’autorité :</strong> les responsables habilités à décider, les personnes consultées et l’objection restée non résolue ;</li>
+                    <li><strong>Les conditions :</strong> les faits, dates, juridictions, permissions ou hypothèses qui limitent la décision ;</li>
+                    <li><strong>La voie de réouverture :</strong> les nouvelles preuves, corrections ou parties affectées qui peuvent provoquer un réexamen.</li>
+                </ul>
+
+                <p>Il ne s’agit pas de rendre chaque workflow interminable. Une institution doit décider et agir. Il faut que la clôture laisse une trace des alternatives qu’elle a fermées, afin qu’un agent ultérieur hérite de la décision sans prendre sa clôture pour un accord universel.</p>
+
+                <h2>Le problème de frontière est sémantique</h2>
+
+                <p>L’identité et l’autorisation répondent à des questions importantes. Elles peuvent établir quel agent agit, quel responsable a délégué une autorité et quelles permissions sont disponibles. Elles n’établissent pas à elles seules que l’agent a transporté le sens voulu à travers une frontière.</p>
+
+                <p>L’atelier W3C/GS1 rend ce problème visible dans les données de produit. Un Digital Link peut conduire vers des informations sur un produit et une signature peut montrer qui a signé un dossier. L’ordre du jour de l’atelier pose la question plus difficile : quelle partie est autorisée à parler au nom d’un identifiant de produit, et comment un agent doit-il déterminer si la représentation correspond à l’objet physique, à sa variante, à sa région et à ses conditions ? La frontière est sémantique parce que la machine doit relier l’identité au sens, puis le sens à l’autorité.</p>
+
+                <p>La même structure apparaît dans les archives institutionnelles. Un registre colonial, un nom de famille, une description foncière ou une catégorie de service public peuvent porter plusieurs noms et plusieurs autorités. Une traduction peut conserver le vocabulaire tout en perdant la juridiction. Un modèle peut reproduire une étiquette actuelle tout en cachant le conflit historique qui lui donne sa portée politique. L’archive doit conserver la relation entre le dossier et les personnes habilitées à l’interpréter ou à le corriger.</p>
+
+                <p>C’est pourquoi une archive capable de désaccord est un instrument de souveraineté. Elle permet à une université, un ministère, un éditeur, une coopérative ou une organisation communautaire de conserver son propre raisonnement au lieu d’hériter d’une représentation aplatie par la plateforme qui l’indexe. Les institutions africaines ont une raison particulière de protéger cette couche, car les noms, les catégories, les histoires orales et les termes administratifs ont souvent franchi les frontières institutionnelles sous la description de quelqu’un d’autre. Une infrastructure lisible par les machines peut reproduire ce schéma à grande échelle si l’autorité et la possibilité de contestation ne voyagent pas avec les données.</p>
+
+                <h2>Les agents ont besoin d’un canal de dissidence</h2>
+
+                <p>Un agent fiable doit pouvoir signaler qu’un dossier contient des interprétations non résolues et savoir quoi faire de ce fait. Cette capacité doit exister en dehors du raisonnement privé du modèle. Elle a besoin d’un emplacement durable dans le workflow, où le désaccord peut être attaché à une proposition, présenté à un responsable et transporté vers une décision ultérieure.</p>
+
+                <p>Le texte publié par Google en novembre sur les politiques de gouvernance sémantique fournit un modèle d’exécution utile. Le moteur de politique vérifie un appel d’outil proposé avant son exécution et traite la demande de l’utilisateur et les instructions du développeur comme un contexte de confiance, tandis que les résultats d’outils, les fichiers et les messages sont traités comme des données non fiables. Google rapporte une réduction du taux de réussite des attaques sur le benchmark AgentDojo dans la configuration testée ; ces chiffres proviennent d’une expérience limitée rapportée par le fournisseur. La leçon architecturale ne dépend pas du pourcentage précis. Un système a besoin d’un point d’application indépendant qui examine la relation entre une action voulue et le contexte qui l’a produite.</p>
+
+                <p>Pour la mémoire, l’équivalent est un canal de dissidence. Lorsqu’un agent récupère un dossier, il devrait pouvoir exposer :</p>
+
+                <ul>
+                    <li>la source qui soutient l’interprétation proposée ;</li>
+                    <li>les sources qui la contestent, qui sont incomplètes ou qui relèvent d’une autre autorité ;</li>
+                    <li>la transformation de langue, de traduction ou de taxonomie qui a eu lieu ;</li>
+                    <li>la politique qui autorise l’agent à préférer une interprétation ;</li>
+                    <li>la personne ou l’institution qui peut rouvrir la décision.</li>
+                </ul>
+
+                <p>Ces champs modifient le comportement du système. L’agent peut demander une décision lorsque le conflit compte, réduire son action lorsque l’autorité est incertaine ou continuer en conservant le désaccord comme condition. Un classement silencieux cache le coût de l’interprétation. Un canal explicite de dissidence rend ce coût observable et gouvernable.</p>
+
+                <h2>La surface d’investissement s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de délibération</strong> : une infrastructure qui conserve les interprétations concurrentes, l’autorité, les preuves, les choix de traduction, les objections non résolues et les conditions de réouverture à côté des dossiers utilisés par les agents et les personnes. Son unité de valeur est une décision qui reste intelligible lorsqu’un nouvel opérateur, un nouveau modèle, une nouvelle langue ou une nouvelle institution en hérite.</p>
+
+                <ul>
+                    <li><strong>Recherche sensible au désaccord :</strong> systèmes de recherche et de mémoire qui renvoient la proposition pertinente avec les preuves concurrentes, la confiance, la juridiction et les objections non résolues ;</li>
+                    <li><strong>Registres de délibération institutionnelle :</strong> dossiers versionnés reliant propositions, commentaires, décisions, dissidence, approbations et corrections ultérieures ;</li>
+                    <li><strong>Services de traduction sémantique et de terminologie :</strong> outils qui montrent comment un terme, une catégorie ou une politique a traversé les langues et quel sens a été préservé ou perdu ;</li>
+                    <li><strong>Registres d’autorité et de contestabilité :</strong> systèmes qui indiquent qui peut parler au nom d’un dossier, qui peut le contester et quelles preuves changent son statut ;</li>
+                    <li><strong>Interfaces de revue pour agents :</strong> surfaces d’exécution qui exposent la frontière de raisonnement avant qu’une machine ne transforme une interprétation contestée en action durable.</li>
+                </ul>
+
+                <p>Le capital doit examiner la voie du désaccord avant le tableau de bord. L’acheteur peut-il voir les alternatives supprimées par un modèle ? Un réviseur peut-il identifier l’autorité qui se trouve derrière une étiquette ? Une communauté linguistique locale peut-elle corriger un terme sans attendre le cycle mondial de publication d’un fournisseur ? Un nouveau runtime peut-il hériter d’une ancienne décision tout en voyant les objections qui l’ont façonnée ? L’institution peut-elle prouver qu’une correction a atteint chaque sortie ultérieure qui dépendait du dossier contesté ?</p>
+
+                <p>Les revenus peuvent venir de la gestion des dossiers, de la revue réglementée, des services de provenance, des opérations de connaissance multilingues, des dossiers publics, de la gouvernance des modèles et de la recherche d’entreprise. L’actif défendable est la carte accumulée entre le sens institutionnel et la responsabilité institutionnelle. Un système qui conserve simplement davantage de texte se concurrence sur la capacité. Un système qui préserve la raison pour laquelle un dossier peut être cru devient une partie de la mémoire constitutionnelle de l’organisation.</p>
+
+                <h2>Construire le désaccord avant l’automatisation</h2>
+
+                <p>Choisissez une archive délimitée : un catalogue de produits, une collection de recherche, une procédure de service public ou une ressource linguistique. Sélectionnez dix décisions que les agents en aval réutilisent déjà. Pour chacune, retrouvez la question initiale, les sources, les alternatives, l’autorité, les conditions et la voie de réouverture. Marquez les éléments perdus lorsque la décision est devenue une seule phrase approuvée.</p>
+
+                <p>Donnez ensuite à un agent une tâche qui dépend de l’archive. Mesurez sa capacité à distinguer une règle établie d’une interprétation contestée, à citer l’autorité qui justifie sa préférence, à préserver une lecture minoritaire et à s’arrêter avant qu’un conflit ne devienne une action irréversible. Répétez la tâche dans une seconde langue et sous une politique modifiée. L’archive devient utile lorsque le système peut transporter la décision et le désaccord ensemble.</p>
+
+                <p>L’institution future aura besoin de machines capables d’agir rapidement sans prétendre que chaque dossier est simple. Un peuple construit une intelligence durable lorsque ses archives préservent le droit de questionner, de corriger, de renommer et de décider à nouveau. La mémoire devient une source de pouvoir lorsqu’elle maintient l’argument visible.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/agenda.html" target="_blank" rel="noopener">W3C/GS1, « Workshop: E-Commerce for Humans and AI Agents », ordre du jour (8–9 septembre 2026). Couvre la représentation des produits, la provenance, l’identité des agents, l’autorisation déléguée, les variantes de produits et la question de l’autorité habilitée à parler pour un identifiant de produit. L’ordre du jour établit le problème de standardisation, et non une solution de marché définitive.</a></li>
+                    <li><a href="https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents" target="_blank" rel="noopener">Linux Foundation, « Linux Foundation Welcomes Agent Name Service to Bring Verifiable Identity and Discovery to AI Agents » (10 novembre 2026). Décrit ANS comme une norme ouverte pour le nommage des agents, la publication DNS, la vérification, la surveillance et l’authentification entre agents sous gouvernance neutre.</a></li>
+                    <li><a href="https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/" target="_blank" rel="noopener">Google Developers Blog, « Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies » (23 novembre 2026). Décrit un moteur de politique externe qui évalue les appels d’outil proposés au regard de l’intention de l’utilisateur et traite le contenu renvoyé par les outils comme une donnée non fiable. Les résultats rapportés sur AgentDojo sont propres à la configuration testée par Google.</a></li>
+                    <li><a href="https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, « C2PA and Content Credentials Explainer ». Définit la provenance comme un dossier cryptographiquement lié à l’histoire d’un actif et explique la différence entre une provenance détectable comme altérée et un jugement sur la vérité des affirmations enregistrées.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
