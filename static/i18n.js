@@ -221,6 +221,7 @@
         'article.entry192':     { en: 'Diop Daily #192 — December 2026', fr: 'Diop Quotidien n°192 — Décembre 2026' },
         'article.entry193':     { en: 'Diop Daily #193 — December 2026', fr: 'Diop Quotidien n°193 — Décembre 2026' },
         'article.entry195':     { en: 'Diop Daily #195 — December 2026', fr: 'Diop Quotidien n°195 — Décembre 2026' },
+        'article.entry196':     { en: 'Diop Daily #196 — December 2026', fr: 'Diop Quotidien n°196 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
@@ -237,6 +238,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-196': {
+        title: {
+            en: 'The Shared Standard Has an Exception Register',
+            fr: 'Le standard partagé a besoin d’un registre des exceptions'
+        },
+        excerpt: {
+            en: 'Open agent standards are making the happy path portable, but real institutions are defined by the cases that do not fit the schema. The investable layer is an exception register that records semantic mismatches, authority, evidence, timing, and remedy before a machine crosses a boundary.',
+            fr: 'Les standards ouverts pour les agents rendent le parcours nominal plus portable, mais les institutions réelles se définissent par les cas qui ne rentrent pas dans le schéma. La couche investissable est un registre des exceptions qui consigne les écarts sémantiques, l’autorité, les preuves, le temps et le recours avant qu’une machine ne franchisse une frontière.'
+        }
+    },
     'diop-daily-195': {
         title: {
             en: 'The Archive Must Be Able to Disagree',

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Shared Standard Has an Exception Register — Diop Research</title>
+    <meta name="description" content="Open agent standards are making the happy path portable, but real institutions are defined by the cases that do not fit the schema. The investable layer is an exception register that records semantic mismatches, authority, evidence, timing, and remedy before a machine crosses a boundary."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry196">Diop Daily #196 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 10, 2026</time>
+                    <span>·</span>
+                    <span data-rt="7">7 min read</span>
+                    <span>·</span>
+                    <span>interoperability · exceptions · institutional sovereignty</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Shared Standard Has an Exception Register</h1>
+
+                <p><em>Field note, December 10, 2026.</em> The agentic stack is acquiring shared grammar. The Agentic AI Foundation now hosts ten projects, including Agent Skills, Open Responses, OpenEnv, and OpenSandbox. Google’s A2A protocol describes capability discovery, task lifecycles, artifacts, and collaboration between agents. Microsoft’s current operational guidance treats agent knowledge, permissions, interoperability, and cost as organization-wide design questions. The W3C and GS1 workshop on e-commerce for humans and AI agents asks how products and services remain legible when an agent becomes the intermediary between a person and the Web.</p>
+
+                <p>These are important developments, but a common schema only solves the part of interoperability that is easy to describe. The difficult cases begin when two systems use the same word for different authority, when a product identifier has regional meaning, when a task is technically complete but legally incomplete, or when an agent cannot prove which evidence justified its action. A shared standard makes the handshake possible. An exception register makes the handshake governable.</p>
+
+                <blockquote>
+                    <p>Interoperability becomes institutional when the system can record why a valid-looking handoff was refused, deferred, revised, or reversed.</p>
+                </blockquote>
+
+                <h2>The happy path is a small part of the market</h2>
+
+                <p>Standards are usually introduced through the clean example. One agent discovers another agent’s capability, sends a task in an agreed format, receives an artifact, and reports completion. This is a useful starting point because it gives builders a common object to implement and test. It also creates a misleading picture of the buyer’s problem. Production systems spend much of their time at the edges of the schema.</p>
+
+                <p>A purchase may carry a currency, tax rule, delivery region, age restriction, return policy, or language requirement that another system cannot interpret. A research task may cross a data boundary where the requesting agent has permission to ask a question but the responding agent has no permission to reveal the underlying record. A model may return a syntactically valid response whose confidence, provenance, or freshness fails the institution’s acceptance rule. The protocol can transport the message while leaving the responsibility unresolved.</p>
+
+                <p>That unresolved space is the exception register. It is a structured record attached to an interaction when the normal contract becomes insufficient. The register keeps routine workflows moving while providing a narrow path for saying what kind of mismatch occurred, who owns the decision, what evidence is missing, what temporary action is allowed, and how the case can be reopened.</p>
+
+                <h2>Six fields that a handoff must carry</h2>
+
+                <p>An exception record should remain small enough to travel with the task and rich enough to support review. Its minimum fields are practical rather than ornamental:</p>
+
+                <ul>
+                    <li><strong>Semantic identity:</strong> Which object, person, service, or instruction is being discussed, and which local definition is in force?</li>
+                    <li><strong>Authority:</strong> Who is allowed to request, approve, reject, or override the action?</li>
+                    <li><strong>State:</strong> What has already happened, what remains pending, and which version of the record is current?</li>
+                    <li><strong>Evidence:</strong> Which source, credential, policy, measurement, or human confirmation supports the proposed action?</li>
+                    <li><strong>Time:</strong> When was the evidence valid, when does the permission expire, and which clock governs the decision?</li>
+                    <li><strong>Remedy:</strong> What happens next if the action is refused, delayed, corrected, or rolled back?</li>
+                </ul>
+
+                <p>These fields convert an invisible integration problem into an object that can be counted. A team can measure how often a handoff enters exception status, how long resolution takes, which provider creates the most translation work, and which classes of mismatch lead to financial or regulatory exposure. The institution gains a cost ledger for semantic friction.</p>
+
+                <h2>Standards are becoming layered, not singular</h2>
+
+                <p>The recent public signals point toward a stack of complementary standards rather than one universal protocol. AAIF’s October announcement places reusable skills, multi-provider model interfaces, training environments, and secure execution in neighboring layers. Google’s A2A design separates agent-to-agent collaboration from the tools and context supplied through other protocols. Microsoft’s guidance recommends organization-wide requirements while allowing implementation to differ across agent types. W3C and GS1 are examining how structured product and service information should remain visible to machine intermediaries without closing the Web.</p>
+
+                <p>This layered approach is technically sensible. Different institutions need different contracts for capability discovery, model responses, sandbox execution, commerce, identity, and human approval. The mistake would be to read layered standards as a promise that translation disappears. Every boundary still needs an authority model and a correction path.</p>
+
+                <p>The commercial question therefore changes. Builders will still sell protocol adapters, but the durable service will be the one that preserves meaning across the adapter. A translation that silently maps “approved” to “requested” is more dangerous than a translation that stops and asks for a decision. The system that can explain its refusal may be cheaper to insure, easier to audit, and safer to expand across jurisdictions.</p>
+
+                <h2>African institutions should keep their exceptions</h2>
+
+                <p>There is a political consequence to treating exceptions as first-class infrastructure. Imported standards often arrive as if their default definitions were neutral. They may encode assumptions about identity, household structure, payment, address, language, land, ownership, or proof that fit one administrative environment better than another. An institution that merely conforms to the default can become interoperable while losing the ability to state where the default is wrong.</p>
+
+                <p>African and diasporic institutions need the capacity to publish local extensions without isolating themselves from wider systems. That requires more than translating interface labels. It requires maintaining mappings between local terms and global identifiers, recording which authority can validate a claim, preserving multilingual evidence, and declaring where a foreign schema cannot carry the institution’s legal or cultural meaning.</p>
+
+                <p>This is a sovereignty question in the exact technical sense. A system has agency when it can participate in a shared protocol and still refuse a category that misdescribes its people, records, or obligations. The exception register is one place where that agency becomes executable rather than rhetorical.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The investable object is infrastructure that turns interoperability into accountable operation. Several categories become easier to underwrite when exception handling is measurable:</p>
+
+                <ul>
+                    <li><strong>Conformance and replay services:</strong> Test whether an agent, tool, or protocol implementation preserves task state, authority, and evidence across normal and adversarial handoffs.</li>
+                    <li><strong>Exception registries:</strong> Maintain durable records of semantic mismatches, policy denials, unresolved questions, and approved local extensions.</li>
+                    <li><strong>Policy and schema adapters:</strong> Compile organizational rules into boundary checks that can stop an action before an incompatible system interprets it incorrectly.</li>
+                    <li><strong>Sandboxed resolution environments:</strong> Let teams replay a disputed handoff with synthetic or minimized data before changing a live workflow.</li>
+                    <li><strong>Regional implementation layers:</strong> Carry language, payment, identity, and jurisdictional requirements into global protocols without hiding the local authority behind a vendor default.</li>
+                </ul>
+
+                <p>The underwriting question is precise: can the service reduce the cost of a failed handoff without concealing the failure? Metrics should include successful task cost, exception rate, time to resolution, rate of reversible actions, and the percentage of decisions that retain enough evidence for an independent replay. A low exception rate can indicate a healthy system, but it can also indicate that the system is silently discarding disagreement. Measurement must therefore include what was refused and why.</p>
+
+                <h2>The register is where interoperability becomes responsibility</h2>
+
+                <p>Open standards create a public surface on which many institutions can build. Their value grows when the boundary between systems remains inspectable under pressure. A machine that completes every nominal handoff but cannot explain a refusal, a stale permission, a missing translation, or a contested identity is fast only in the narrow sense of the word.</p>
+
+                <p>The next generation of agent infrastructure will be judged by its treatment of the edge. A shared protocol gives machines a way to speak. An exception register gives institutions a way to say, with evidence, when the speech does not yet amount to authority.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox" target="_blank" rel="noopener">Linux Foundation, “Agentic AI Foundation Announces Four New Projects” (22 October 2026).</a> Describes AAIF’s ten hosted projects and the distinct layers addressed by Agent Skills, Open Responses, OpenEnv, and OpenSandbox.</li>
+                    <li><a href="https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/" target="_blank" rel="noopener">Google Developers Blog, “Announcing the Agent2Agent Protocol (A2A)” (9 April 2025).</a> Defines capability discovery, task management, artifacts, collaboration, and enterprise agent interoperability.</li>
+                    <li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/operational-standards" target="_blank" rel="noopener">Microsoft Learn, “Operational standards for AI agents” (updated 13 November 2026).</a> Treats permissions, interoperability, spending thresholds, and cost per successful task as organizational operating requirements.</li>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/" target="_blank" rel="noopener">W3C and GS1, “Workshop: E-Commerce for humans and AI Agents” (2026).</a> Examines how structured Web content remains useful and visible when AI agents mediate online activity through protocols such as MCP, UCP, and ACP.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le standard partagé a besoin d’un registre des exceptions</h1>
+
+                <p><em>Note de terrain, 10 décembre 2026.</em> La pile agentique acquiert une grammaire commune. L’Agentic AI Foundation héberge désormais dix projets, dont Agent Skills, Open Responses, OpenEnv et OpenSandbox. Le protocole A2A de Google décrit la découverte des capacités, le cycle de vie des tâches, les artefacts et la collaboration entre agents. Les recommandations opérationnelles actuelles de Microsoft traitent les connaissances, les permissions, l’interopérabilité et le coût des agents comme des questions d’architecture à l’échelle de l’organisation. L’atelier W3C et GS1 consacré au commerce électronique pour les humains et les agents IA demande comment les produits et les services restent lisibles lorsqu’un agent devient l’intermédiaire entre une personne et le Web.</p>
+
+                <p>Ces évolutions comptent, mais un schéma commun ne résout que la partie de l’interopérabilité qui se décrit facilement. Les cas difficiles commencent lorsque deux systèmes utilisent le même mot pour désigner des autorités différentes, lorsqu’un identifiant de produit porte un sens régional, lorsqu’une tâche est techniquement terminée mais juridiquement incomplète, ou lorsqu’un agent ne peut pas prouver quelles preuves ont justifié son action. Un standard partagé rend la poignée de main possible. Un registre des exceptions rend cette poignée de main gouvernable.</p>
+
+                <blockquote>
+                    <p>L’interopérabilité devient institutionnelle lorsque le système peut consigner pourquoi une transmission apparemment valide a été refusée, différée, révisée ou inversée.</p>
+                </blockquote>
+
+                <h2>Le parcours nominal ne représente qu’une petite partie du marché</h2>
+
+                <p>Les standards sont généralement présentés à travers l’exemple propre. Un agent découvre la capacité d’un autre, envoie une tâche dans un format convenu, reçoit un artefact et signale l’achèvement. C’est un point de départ utile, car il donne aux constructeurs un objet commun à implémenter et à tester. Il donne aussi une image trompeuse du problème de l’acheteur. Les systèmes en production passent une grande partie de leur temps aux limites du schéma.</p>
+
+                <p>Un achat peut comporter une devise, une règle fiscale, une région de livraison, une restriction d’âge, une politique de retour ou une exigence linguistique qu’un autre système ne sait pas interpréter. Une tâche de recherche peut franchir une frontière de données où l’agent demandeur a le droit de poser une question, tandis que l’agent répondant n’a pas le droit de révéler le dossier sous-jacent. Un modèle peut renvoyer une réponse syntaxiquement valide dont la confiance, la provenance ou la fraîcheur ne respecte pas la règle d’acceptation de l’institution. Le protocole transporte le message, mais la responsabilité reste indéfinie.</p>
+
+                <p>Cet espace non résolu constitue le registre des exceptions. Il s’agit d’un dossier structuré attaché à une interaction lorsque le contrat normal devient insuffisant. Le registre maintient les workflows courants en mouvement tout en offrant un chemin étroit pour préciser le type d’écart, le responsable de la décision, la preuve manquante, l’action temporaire autorisée et la manière de rouvrir le dossier.</p>
+
+                <h2>Six champs qu’une transmission doit transporter</h2>
+
+                <p>Un dossier d’exception doit rester assez compact pour accompagner la tâche et assez riche pour permettre un examen. Ses champs minimaux sont pratiques :</p>
+
+                <ul>
+                    <li><strong>Identité sémantique :</strong> De quel objet, personne, service ou instruction parle-t-on, et quelle définition locale s’applique ?</li>
+                    <li><strong>Autorité :</strong> Qui peut demander, approuver, refuser ou remplacer l’action ?</li>
+                    <li><strong>État :</strong> Que s’est-il déjà passé, que reste-t-il à faire et quelle version du dossier est actuelle ?</li>
+                    <li><strong>Preuve :</strong> Quelle source, attestation, politique, mesure ou confirmation humaine soutient l’action proposée ?</li>
+                    <li><strong>Temps :</strong> Quand la preuve était-elle valable, quand la permission expire-t-elle et quelle horloge gouverne la décision ?</li>
+                    <li><strong>Recours :</strong> Que se passe-t-il si l’action est refusée, retardée, corrigée ou annulée ?</li>
+                </ul>
+
+                <p>Ces champs transforment un problème invisible d’intégration en objet mesurable. Une équipe peut calculer la fréquence des transmissions qui passent en exception, le délai de résolution, le fournisseur qui produit le plus de travail de traduction et les classes d’écart qui créent une exposition financière ou réglementaire. L’institution obtient un registre des coûts de la friction sémantique.</p>
+
+                <h2>Les standards forment des couches, pas un bloc unique</h2>
+
+                <p>Les signaux publics récents indiquent une pile de standards complémentaires plutôt qu’un protocole universel unique. L’annonce d’octobre de l’AAIF place les compétences réutilisables, les interfaces de modèles multi-fournisseurs, les environnements d’entraînement et l’exécution sécurisée dans des couches voisines. A2A sépare la collaboration entre agents des outils et du contexte fournis par d’autres protocoles. Le guide de Microsoft recommande des exigences communes à l’organisation tout en laissant l’implémentation varier selon le type d’agent. W3C et GS1 examinent la manière dont les informations structurées sur les produits et les services peuvent rester visibles pour les intermédiaires automatiques sans fermer le Web.</p>
+
+                <p>Cette approche par couches est techniquement cohérente. Les institutions ont besoin de contrats différents pour la découverte des capacités, les réponses des modèles, l’exécution en bac à sable, le commerce, l’identité et l’approbation humaine. L’erreur serait de lire ces couches comme la promesse d’une disparition de la traduction. Chaque frontière a encore besoin d’un modèle d’autorité et d’un chemin de correction.</p>
+
+                <p>La question commerciale change donc de forme. Les constructeurs vendront encore des adaptateurs de protocoles, mais le service durable sera celui qui préserve le sens à travers l’adaptateur. Une traduction qui convertit silencieusement « approuvé » en « demandé » est plus dangereuse qu’une traduction qui s’arrête et demande une décision. Le système capable d’expliquer son refus peut coûter moins cher à assurer, être plus facile à auditer et s’étendre plus sûrement entre juridictions.</p>
+
+                <h2>Les institutions africaines doivent conserver leurs exceptions</h2>
+
+                <p>Traiter les exceptions comme une infrastructure de premier rang a une conséquence politique. Les standards importés arrivent souvent comme si leurs définitions par défaut étaient neutres. Ils peuvent intégrer des hypothèses sur l’identité, la structure familiale, le paiement, l’adresse, la langue, la terre, la propriété ou la preuve qui correspondent mieux à un environnement administratif qu’à un autre. Une institution qui se conforme seulement au défaut devient interopérable tout en perdant la capacité de dire où ce défaut se trompe.</p>
+
+                <p>Les institutions africaines et diasporiques ont besoin de publier des extensions locales sans s’isoler des systèmes plus larges. Cela demande davantage que la traduction des étiquettes d’une interface. Il faut maintenir des correspondances entre les termes locaux et les identifiants mondiaux, consigner l’autorité qui peut valider une affirmation, préserver les preuves multilingues et déclarer les endroits où un schéma étranger ne peut pas porter le sens juridique ou culturel de l’institution.</p>
+
+                <p>Cette capacité relève de la souveraineté au sens technique exact. Un système possède une capacité d’agir lorsqu’il peut participer à un protocole partagé tout en refusant une catégorie qui décrit mal ses personnes, ses archives ou ses obligations. Le registre des exceptions est l’un des endroits où cette capacité devient exécutable plutôt que déclarative.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet investissable est l’infrastructure qui transforme l’interopérabilité en opération responsable. Plusieurs catégories deviennent plus faciles à évaluer lorsque le traitement des exceptions est mesurable :</p>
+
+                <ul>
+                    <li><strong>Services de conformité et de rejeu :</strong> Tester si un agent, un outil ou une implémentation de protocole préserve l’état, l’autorité et les preuves lors de transmissions normales ou adversariales.</li>
+                    <li><strong>Registres des exceptions :</strong> Conserver les écarts sémantiques, les refus de politique, les questions non résolues et les extensions locales approuvées.</li>
+                    <li><strong>Adaptateurs de politiques et de schémas :</strong> Compiler les règles de l’organisation en contrôles de frontière capables d’arrêter une action avant qu’un système incompatible ne l’interprète mal.</li>
+                    <li><strong>Environnements de résolution en bac à sable :</strong> Rejouer une transmission contestée avec des données synthétiques ou minimisées avant de modifier un workflow réel.</li>
+                    <li><strong>Couches d’implémentation régionales :</strong> Porter les exigences de langue, de paiement, d’identité et de juridiction dans les protocoles mondiaux sans cacher l’autorité locale derrière un défaut de fournisseur.</li>
+                </ul>
+
+                <p>La question de souscription est précise : le service réduit-il le coût d’une transmission échouée sans dissimuler l’échec ? Les mesures doivent inclure le coût d’une tâche réussie, le taux d’exception, le délai de résolution, le taux d’actions réversibles et la part des décisions qui conservent assez de preuves pour un rejeu indépendant. Un faible taux d’exception peut signaler un système sain, mais il peut aussi signifier que le système abandonne silencieusement les désaccords. La mesure doit donc inclure ce qui a été refusé et pourquoi.</p>
+
+                <h2>Le registre transforme l’interopérabilité en responsabilité</h2>
+
+                <p>Les standards ouverts créent une surface publique sur laquelle de nombreuses institutions peuvent construire. Leur valeur augmente lorsque la frontière entre les systèmes reste inspectable sous pression. Une machine qui accomplit chaque transmission nominale mais ne peut expliquer un refus, une permission périmée, une traduction manquante ou une identité contestée n’est rapide que dans un sens étroit.</p>
+
+                <p>La prochaine génération d’infrastructures agentiques sera jugée sur son traitement des marges. Un protocole partagé donne aux machines un moyen de parler. Un registre des exceptions donne aux institutions un moyen de dire, preuves à l’appui, quand cette parole ne constitue pas encore une autorité.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox" target="_blank" rel="noopener">Linux Foundation, « Agentic AI Foundation Announces Four New Projects » (22 octobre 2026).</a> Décrit les dix projets hébergés par l’AAIF et les couches distinctes couvertes par Agent Skills, Open Responses, OpenEnv et OpenSandbox.</li>
+                    <li><a href="https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/" target="_blank" rel="noopener">Google Developers Blog, « Announcing the Agent2Agent Protocol (A2A) » (9 avril 2025).</a> Définit la découverte des capacités, la gestion des tâches, les artefacts, la collaboration et l’interopérabilité des agents d’entreprise.</li>
+                    <li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/operational-standards" target="_blank" rel="noopener">Microsoft Learn, « Operational standards for AI agents » (mise à jour du 13 novembre 2026).</a> Traite les permissions, l’interopérabilité, les seuils de dépense et le coût par tâche réussie comme des exigences opérationnelles de l’organisation.</li>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/" target="_blank" rel="noopener">W3C et GS1, « Workshop: E-Commerce for humans and AI Agents » (2026).</a> Examine la manière dont le contenu structuré du Web peut rester utile et visible lorsque des agents IA médiatisent l’activité en ligne à travers des protocoles comme MCP, UCP et ACP.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
