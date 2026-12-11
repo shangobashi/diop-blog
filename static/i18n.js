@@ -222,6 +222,7 @@
         'article.entry193':     { en: 'Diop Daily #193 — December 2026', fr: 'Diop Quotidien n°193 — Décembre 2026' },
         'article.entry195':     { en: 'Diop Daily #195 — December 2026', fr: 'Diop Quotidien n°195 — Décembre 2026' },
         'article.entry196':     { en: 'Diop Daily #196 — December 2026', fr: 'Diop Quotidien n°196 — Décembre 2026' },
+        'article.entry197':     { en: 'Diop Daily #197 — December 2026', fr: 'Diop Quotidien n°197 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
@@ -238,6 +239,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-197': {
+        title: {
+            en: 'The Agent Needs a School',
+            fr: 'L’agent a besoin d’une école'
+        },
+        excerpt: {
+            en: 'AI systems become institutional capability through trained operators who can interpret uncertainty, escalate authority, recover from failure, and preserve local knowledge. The investable layer is an operator school: simulation, certification, review, and regional capacity around the model.',
+            fr: 'Les systèmes d’IA deviennent une capacité institutionnelle grâce à des opérateurs formés pour interpréter l’incertitude, faire remonter l’autorité, reprendre après un échec et préserver le savoir local. La couche investissable est une école pour opérateurs : simulation, certification, revue et capacité régionale autour du modèle.'
+        }
+    },
     'diop-daily-196': {
         title: {
             en: 'The Shared Standard Has an Exception Register',

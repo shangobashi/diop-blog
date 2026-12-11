@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Agent Needs a School — Diop Research</title>
+    <meta name="description" content="AI systems become institutional capability through trained operators who can interpret uncertainty, escalate authority, recover from failure, and preserve local knowledge. The investable layer is an operator school: simulation, certification, review, and regional capacity around the model."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry197">Diop Daily #197 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 11, 2026</time>
+                    <span>·</span>
+                    <span data-rt="10">10 min read</span>
+                    <span>·</span>
+                    <span>operator formation · institutional capacity · African sovereignty</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Agent Needs a School</h1>
+
+                <p><em>Field note, December 11, 2026.</em> The current conversation about agents still treats the model as the centre of competence. Teams compare reasoning scores, tool access, context windows, and latency, then ask whether the machine is ready for production. The more consequential question sits around the model: who has learned to supervise the system, interpret its uncertainty, recover its failures, and carry its local meaning into the next case?</p>
+
+                <p>Three public signals point toward the same institutional requirement. Microsoft’s November guidance on operational standards for AI agents asks organizations to establish common requirements for knowledge access, action permissions, model selection, cost monitoring, and human approval. NIST released a draft update to its risk-management framework on December 9 and opened it for public comment, extending the language of risk management around increasingly capable systems. Google’s June release of ADK Go 2.0 treats graph execution, durable pause-and-resume, retries, and human approval as runtime primitives rather than improvised application code.</p>
+
+                <blockquote>
+                    <p>An agent becomes an institutional instrument when the people around it can teach it a boundary, recognize a failure, and explain the next legitimate action.</p>
+                </blockquote>
+
+                <h2>Training is part of the system boundary</h2>
+
+                <p>Model training ends before institutional work begins. A model may have learned patterns from a vast corpus, yet an organization still needs people who can decide whether a retrieved record is authoritative, whether a permission applies to the present case, whether a tool result is trustworthy, and whether an action should be delayed. These judgments are specific to the institution’s mandate, language, jurisdiction, risk tolerance, and history. They must be taught through cases, reviewed in public, and retained after the original operator leaves.</p>
+
+                <p>That is why an agent deployment cannot be evaluated by its interface alone. The interface hides the operator’s work. Someone has to define the acceptable result, recognize the boundary between an ordinary request and an exceptional one, inspect the evidence behind a recommendation, and choose a reversible step when the record is incomplete. When those skills remain informal, the organization has a fragile dependency on a few people who carry the real system in their memory.</p>
+
+                <p>A school, in this sense, is an operating layer. It does not mean a classroom where people memorize prompts. It means a repeatable institution for forming judgment around machine action. Its curriculum should be built from the cases that create cost, delay, harm, or confusion:</p>
+
+                <ul>
+                    <li><strong>Boundary reading:</strong> identify the data, identity, jurisdiction, language, and permission conditions that limit a request;</li>
+                    <li><strong>Evidence handling:</strong> separate a source, an inference, a model-generated suggestion, and a human decision;</li>
+                    <li><strong>Escalation:</strong> recognize when authority, uncertainty, or consequence requires another person or office;</li>
+                    <li><strong>Recovery:</strong> restore a workflow after a tool, provider, credential, record, or network fails;</li>
+                    <li><strong>Local interpretation:</strong> preserve the terms, categories, histories, and obligations that a general model cannot safely infer.</li>
+                </ul>
+
+                <p>These are operational competencies, not soft additions. They determine whether a system can be trusted beyond its demonstration. A faster model with an untrained operator can multiply the speed of a wrong decision. A smaller model surrounded by disciplined review can produce a reliable service because the organization knows when to accept, inspect, pause, or repair.</p>
+
+                <h2>The apprenticeship loop</h2>
+
+                <p>Institutions have long developed difficult expertise through apprenticeship. A junior clinician observes cases before taking responsibility. An engineer learns a plant through supervised maintenance. A civil servant learns which document carries authority and which apparent shortcut creates a legal problem. Agentic systems need the same structure because the hard knowledge is carried by cases, exceptions, and consequences rather than by a static instruction sheet.</p>
+
+                <p>The apprenticeship loop for an agent team can be explicit:</p>
+
+                <ol>
+                    <li>A trainee handles a bounded case in a sandbox or under close review.</li>
+                    <li>The trainee records the proposed action, evidence, uncertainty, and escalation choice.</li>
+                    <li>An experienced operator compares the decision with the institution’s policy and local practice.</li>
+                    <li>The case becomes a reusable evaluation example, including the mistake or disagreement.</li>
+                    <li>The team revisits the example after a model, policy, language, or tool changes.</li>
+                </ol>
+
+                <p>This loop turns experience into institutional memory, and it changes the economics of deployment. Every resolved case can reduce future review time, reveal a missing policy, improve a routing rule, or expose a translation that should never have been automated. The organization begins to accumulate operator knowledge as a measurable asset instead of treating it as an unrecorded cost.</p>
+
+                <p>Microsoft’s operational guidance gives this argument a practical anchor: organizations should distinguish routine actions from actions with significant consequences, set permissions accordingly, monitor cost against successful outcomes, and trigger review when quality or economics deteriorate. Those requirements cannot be implemented by the model alone. They require people who know how to classify a task and maintain the standards when the system changes.</p>
+
+                <h2>African sovereignty requires operator capacity</h2>
+
+                <p>Compute sovereignty is often discussed as a question of servers, energy, and procurement. Those elements matter, but a machine room does not become public capability until someone can put its capacity to work under local rules. The surrounding conditions are practical: usable data, skilled users, clear responsibilities, governance, cybersecurity, sustainable financing, and a path from priority applications to operational services.</p>
+
+                <p>The same logic applies to language and historical knowledge. A general model can generate a fluent answer in a widely represented language while missing the administrative meaning of a local term, the authority of an oral record, or the social consequence of a category. The operator who notices that difference is part of the system’s intelligence. If the institution imports the model but cannot form, retain, and remunerate the people who interpret its outputs, the institution has purchased access without building capability.</p>
+
+                <p>For African and diasporic institutions, the school should therefore be multilingual and federated. A regional operator may need to understand local language variation, public-service procedure, payment practice, community authority, data protection, and the limits of an imported taxonomy. The curriculum can share common technical principles while allowing each institution to keep its own cases, corrections, and jurisdictional memory.</p>
+
+                <p>This is a sovereignty argument in a precise sense. A people exercises agency when it can participate in a global technical system while retaining the ability to define its own evidence, teach its own boundaries, correct its own records, and decide which machine actions require human authority. Operator formation is one of the least visible ways to make that ability durable.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is an <strong>operator school</strong>: infrastructure that turns human supervision into a repeatable, measurable, and transferable capability around AI systems. Its value appears in the distance between a model’s nominal competence and an institution’s reliable service.</p>
+
+                <ul>
+                    <li><strong>Simulation and replay workbenches:</strong> environments where operators practise ambiguous cases, provider failures, permission changes, language shifts, and recovery without exposing live records;</li>
+                    <li><strong>Case-based certification:</strong> assessments that test evidence handling, escalation, correction, and judgment in the actual workflows a buyer intends to run;</li>
+                    <li><strong>Operator memory systems:</strong> records that connect a case, the decision, the authority, the evidence, the correction, and the next training example;</li>
+                    <li><strong>Regional capability networks:</strong> multilingual teams that adapt general systems to local administrative, commercial, cultural, and legal conditions;</li>
+                    <li><strong>Managed review capacity:</strong> services that provide trained operators for institutions that need supervision before they can staff a full internal function.</li>
+                </ul>
+
+                <p>Capital should examine the school’s evidence rather than its course catalogue. Can a trainee show which facts changed the decision? Can the organization measure escalation quality, correction latency, recovery time, and the share of cases that become reusable training material? Can a local operator challenge a model’s category without losing the underlying record? Can a second team inherit the standard and reproduce the judgment? Can the service demonstrate that human review becomes more precise over time rather than merely more expensive?</p>
+
+                <p>Revenue can come from certification, simulation licences, managed review, institutional training, language adaptation, compliance evidence, and long-term maintenance. The defensible asset is the case library joined to the organization’s authority and practice. A course can be copied. A living record of difficult cases, validated decisions, local terminology, and successful recoveries becomes harder to replace because it carries the history of how an institution learned to act with machines.</p>
+
+                <h2>Build the school before scaling the agent</h2>
+
+                <p>Choose one bounded workflow with a clear owner. Collect twenty real or safely redacted cases: routine requests, ambiguous records, missing permissions, conflicting sources, language variation, tool failure, and a case that must be refused. Ask operators to work each case without hiding their uncertainty. Record the evidence they used, the action they proposed, the reason they escalated or proceeded, and the condition that would make them reopen the decision.</p>
+
+                <p>Run the same cases after a model change and with a second operator. Compare not only answer accuracy but also boundary recognition, evidence quality, escalation discipline, recovery time, and the preservation of local meaning. The resulting set is a first institutional curriculum. It can expose whether the system is ready for a wider workload and whether the organization is ready to carry the system.</p>
+
+                <p>NIST’s draft framework gives current public language to the need for structured risk management around advanced systems. Microsoft’s operating standards show how that language becomes organizational requirements. Google’s runtime work shows how pause, approval, retry, and resumption can become explicit execution primitives. Read together, these sources point to a simple conclusion: the human capability surrounding an agent is part of the product being deployed.</p>
+
+                <p>The next durable AI institution will keep a school beside its model registry. It will teach people how to question a machine, and it will teach the machine’s surrounding systems how to remember what the people learned. Capability becomes sovereign when it can be transmitted, corrected, and carried by more than one operator.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/operational-standards" target="_blank" rel="noopener">Microsoft Learn, “Operational standards for AI agents” (updated November 13, 2026). The guidance describes organization-wide requirements for agent knowledge, actions, permissions, human approval, cost monitoring, and measuring cost against successful outcomes.</a></li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, “AI Risk Management Framework” (page updated December 9, 2026). NIST announced a draft Super Intelligence Risk Management Framework 2.0 and opened a public comment period; the page provides an official risk-management context, not a product specification.</a></li>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-go-20/" target="_blank" rel="noopener">Google Developers Blog, “Build reliable multi-agent applications with ADK Go 2.0” (June 30, 2026). The release describes graph-based execution, durable pause-and-resume, human-in-the-loop approval, retries, and state reconstruction across process restarts as runtime primitives for production agents.</a></li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’agent a besoin d’une école</h1>
+
+                <p><em>Note de terrain, 11 décembre 2026.</em> La conversation actuelle sur les agents considère encore le modèle comme le centre de la compétence. Les équipes comparent les scores de raisonnement, l’accès aux outils, les fenêtres de contexte et la latence, puis demandent si la machine est prête pour la production. La question plus décisive se situe autour du modèle : qui a appris à superviser le système, à interpréter son incertitude, à récupérer ses échecs et à porter son sens local vers le cas suivant ?</p>
+
+                <p>Trois signaux publics pointent vers la même exigence institutionnelle. Les recommandations publiées par Microsoft en novembre sur les standards opérationnels des agents IA demandent aux organisations d’établir des exigences communes pour l’accès aux connaissances, les permissions d’action, le choix des modèles, le suivi des coûts et l’approbation humaine. Le NIST a publié le 9 décembre un projet de mise à jour de son cadre de gestion des risques et l’a soumis aux commentaires publics, en élargissant le langage de la gestion des risques autour de systèmes de plus en plus capables. La publication de juin de l’ADK Go 2.0 par Google traite l’exécution en graphe, la suspension et la reprise durables, les nouvelles tentatives et l’approbation humaine comme des primitives du runtime plutôt que comme du code applicatif improvisé.</p>
+
+                <blockquote>
+                    <p>Un agent devient un instrument institutionnel lorsque les personnes qui l’entourent peuvent lui enseigner une limite, reconnaître un échec et expliquer l’action légitime suivante.</p>
+                </blockquote>
+
+                <h2>La formation appartient à la frontière du système</h2>
+
+                <p>L’entraînement du modèle s’arrête avant le début du travail institutionnel. Un modèle peut avoir appris des régularités dans un vaste corpus, mais une organisation a encore besoin de personnes capables de décider si un dossier retrouvé fait autorité, si une permission s’applique au cas présent, si le résultat d’un outil est fiable et si une action doit être différée. Ces jugements dépendent du mandat, de la langue, de la juridiction, de la tolérance au risque et de l’histoire de l’institution. Ils doivent être enseignés par des cas, examinés ouvertement et conservés après le départ de l’opérateur initial.</p>
+
+                <p>C’est pourquoi un déploiement d’agent ne peut pas être évalué par son interface seule. L’interface dissimule le travail de l’opérateur. Quelqu’un doit définir le résultat acceptable, reconnaître la frontière entre une demande ordinaire et une demande exceptionnelle, examiner les preuves d’une recommandation et choisir une étape réversible lorsque le dossier est incomplet. Lorsque ces compétences restent informelles, l’organisation dépend fragilement de quelques personnes qui portent le véritable système dans leur mémoire.</p>
+
+                <p>Une école, dans ce sens, est une couche opératoire. Il ne s’agit pas d’une salle de classe où l’on mémorise des prompts. Il s’agit d’une institution répétable qui forme le jugement autour de l’action machine. Son programme doit partir des cas qui créent du coût, du retard, du dommage ou de la confusion :</p>
+
+                <ul>
+                    <li><strong>Lecture des frontières :</strong> identifier les conditions de données, d’identité, de juridiction, de langue et de permission qui limitent une demande ;</li>
+                    <li><strong>Traitement des preuves :</strong> distinguer une source, une inférence, une suggestion produite par un modèle et une décision humaine ;</li>
+                    <li><strong>Escalade :</strong> reconnaître les situations où l’autorité, l’incertitude ou la conséquence exigent une autre personne ou un autre service ;</li>
+                    <li><strong>Reprise :</strong> restaurer un workflow après la défaillance d’un outil, d’un fournisseur, d’un identifiant, d’un dossier ou du réseau ;</li>
+                    <li><strong>Interprétation locale :</strong> préserver les termes, catégories, histoires et obligations qu’un modèle général ne peut pas déduire sans risque.</li>
+                </ul>
+
+                <p>Ces compétences opérationnelles ne sont pas des ajouts secondaires. Elles déterminent si un système peut être fiable au-delà de sa démonstration. Un modèle plus rapide entouré d’un opérateur non formé peut multiplier la vitesse d’une mauvaise décision. Un modèle plus petit, entouré d’une revue disciplinée, peut produire un service fiable parce que l’organisation sait quand accepter, examiner, suspendre ou réparer.</p>
+
+                <h2>La boucle d’apprentissage</h2>
+
+                <p>Les institutions ont depuis longtemps développé les savoirs difficiles par l’apprentissage auprès de praticiens expérimentés. Un jeune médecin observe des cas avant d’assumer une responsabilité. Un ingénieur découvre une usine par la maintenance supervisée. Un fonctionnaire apprend quel document fait autorité et quel raccourci apparent crée un problème juridique. Les systèmes agentiques ont besoin de la même structure, car le savoir difficile se trouve dans les cas, les exceptions et les conséquences plutôt que dans une fiche d’instructions immobile.</p>
+
+                <p>La boucle d’apprentissage d’une équipe d’agents peut être explicite :</p>
+
+                <ol>
+                    <li>Un stagiaire traite un cas délimité dans un bac à sable ou sous une supervision rapprochée.</li>
+                    <li>Il inscrit l’action proposée, les preuves, l’incertitude et le choix d’escalade.</li>
+                    <li>Un opérateur expérimenté compare la décision avec la politique et la pratique locale de l’institution.</li>
+                    <li>Le cas devient un exemple d’évaluation réutilisable, avec l’erreur ou le désaccord.</li>
+                    <li>L’équipe reprend l’exemple après une modification du modèle, de la politique, de la langue ou de l’outil.</li>
+                </ol>
+
+                <p>Cette boucle transforme l’expérience en mémoire institutionnelle et modifie aussi l’économie du déploiement. Chaque cas résolu peut réduire le temps de revue futur, révéler une politique manquante, améliorer une règle de routage ou exposer une traduction qui n’aurait jamais dû être automatisée. L’organisation commence à accumuler le savoir des opérateurs comme un actif mesurable au lieu de le traiter comme un coût invisible.</p>
+
+                <p>Les recommandations opérationnelles de Microsoft donnent un ancrage pratique à cette idée : les organisations doivent distinguer les actions courantes des actions aux conséquences importantes, ajuster les permissions, suivre le coût par rapport aux résultats réussis et déclencher une revue lorsque la qualité ou l’économie se dégrade. Ces exigences ne peuvent pas être mises en œuvre par le modèle seul. Elles demandent des personnes capables de classer une tâche et de maintenir les standards lorsque le système change.</p>
+
+                <h2>La souveraineté africaine exige une capacité d’opération</h2>
+
+                <p>La souveraineté du calcul est souvent présentée comme une question de serveurs, d’énergie et d’achat. Ces éléments comptent, mais une salle de machines ne devient une capacité publique que lorsque quelqu’un peut employer sa puissance selon des règles locales. Les conditions environnantes sont concrètes : données utilisables, utilisateurs qualifiés, responsabilités claires, gouvernance, cybersécurité, financement durable et passage des applications prioritaires aux services opérationnels.</p>
+
+                <p>La même logique s’applique à la langue et au savoir historique. Un modèle général peut produire une réponse fluide dans une langue fortement représentée tout en manquant le sens administratif d’un terme local, l’autorité d’un récit oral ou la conséquence sociale d’une catégorie. L’opérateur qui repère cette différence fait partie de l’intelligence du système. Si l’institution importe le modèle sans former, conserver et rémunérer les personnes qui interprètent ses résultats, elle achète un accès sans construire une capacité.</p>
+
+                <p>Pour les institutions africaines et diasporiques, l’école doit donc être multilingue et fédérée. Un opérateur régional peut devoir comprendre les variations d’une langue locale, les procédures de service public, les pratiques de paiement, l’autorité communautaire, la protection des données et les limites d’une taxonomie importée. Le programme peut partager des principes techniques communs tout en laissant à chaque institution ses cas, ses corrections et sa mémoire juridictionnelle.</p>
+
+                <p>Il s’agit d’un argument de souveraineté au sens précis. Un peuple exerce sa capacité d’agir lorsqu’il peut participer à un système technique mondial tout en conservant la possibilité de définir ses propres preuves, d’enseigner ses propres frontières, de corriger ses propres dossiers et de décider quelles actions machine exigent une autorité humaine. La formation des opérateurs est l’une des façons les moins visibles de rendre cette capacité durable.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>école pour opérateurs</strong> : une infrastructure qui transforme la supervision humaine en capacité répétable, mesurable et transmissible autour des systèmes d’IA. Sa valeur apparaît dans l’écart entre la compétence nominale d’un modèle et la fiabilité d’un service institutionnel.</p>
+
+                <ul>
+                    <li><strong>Ateliers de simulation et de rejeu :</strong> environnements où les opérateurs répètent des cas ambigus, des défaillances de fournisseur, des changements de permission, des variations linguistiques et des reprises sans exposer les dossiers actifs ;</li>
+                    <li><strong>Certification fondée sur des cas :</strong> évaluations qui testent le traitement des preuves, l’escalade, la correction et le jugement dans les workflows réels du client ;</li>
+                    <li><strong>Systèmes de mémoire des opérateurs :</strong> dossiers reliant un cas, la décision, l’autorité, les preuves, la correction et le prochain exemple de formation ;</li>
+                    <li><strong>Réseaux régionaux de capacité :</strong> équipes multilingues qui adaptent les systèmes généraux aux conditions administratives, commerciales, culturelles et juridiques locales ;</li>
+                    <li><strong>Revue gérée :</strong> services fournissant des opérateurs formés aux institutions qui ont besoin de supervision avant de constituer une fonction interne complète.</li>
+                </ul>
+
+                <p>Le capital doit examiner les preuves de l’école plutôt que son catalogue de cours. Un stagiaire peut-il montrer quels faits ont changé la décision ? L’organisation peut-elle mesurer la qualité des escalades, le délai de correction, le temps de reprise et la part des cas qui devient un matériau de formation réutilisable ? Un opérateur local peut-il contester la catégorie du modèle sans perdre le dossier sous-jacent ? Une seconde équipe peut-elle hériter du standard et reproduire le jugement ? Le service peut-il montrer que la revue humaine devient plus précise avec le temps, et non simplement plus coûteuse ?</p>
+
+                <p>Les revenus peuvent venir de la certification, des licences de simulation, de la revue gérée, de la formation institutionnelle, de l’adaptation linguistique, des preuves de conformité et de la maintenance à long terme. L’actif défendable est la bibliothèque de cas reliée à l’autorité et à la pratique de l’organisation. Un cours peut être copié. Un dossier vivant de cas difficiles, de décisions validées, de terminologie locale et de reprises réussies devient plus difficile à remplacer, car il porte l’histoire de la manière dont une institution a appris à agir avec des machines.</p>
+
+                <h2>Construire l’école avant d’élargir l’agent</h2>
+
+                <p>Choisissez un workflow délimité avec un responsable clair. Rassemblez vingt cas réels ou correctement anonymisés : demandes courantes, dossiers ambigus, permissions absentes, sources contradictoires, variations de langue, panne d’outil et cas qui doit être refusé. Demandez aux opérateurs de traiter chaque cas sans dissimuler leur incertitude. Inscrivez les preuves utilisées, l’action proposée, la raison de l’escalade ou de la poursuite et la condition qui provoquerait la réouverture.</p>
+
+                <p>Répétez les mêmes cas après une modification du modèle et avec un second opérateur. Comparez la précision des réponses, mais aussi la reconnaissance des frontières, la qualité des preuves, la discipline d’escalade, le temps de reprise et la conservation du sens local. L’ensemble constitue un premier programme institutionnel. Il peut montrer si le système est prêt pour une charge plus large et si l’organisation est prête à porter le système.</p>
+
+                <p>Le projet de cadre du NIST donne un langage public actuel au besoin d’une gestion structurée des risques liés aux systèmes avancés. Les standards opérationnels de Microsoft montrent comment ce langage devient une exigence organisationnelle. Le travail de Google sur le runtime montre comment la suspension, l’approbation, la nouvelle tentative et la reprise peuvent devenir des primitives explicites d’exécution. Lus ensemble, ces éléments conduisent à une conclusion simple : la capacité humaine qui entoure un agent appartient au produit déployé.</p>
+
+                <p>La prochaine institution durable de l’IA gardera une école à côté de son registre de modèles. Elle apprendra aux personnes à questionner une machine et apprendra aux systèmes qui entourent la machine à se souvenir de ce que les personnes ont appris. Une capacité devient souveraine lorsqu’elle peut être transmise, corrigée et portée par plus d’un opérateur.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/operational-standards" target="_blank" rel="noopener">Microsoft Learn, « Operational standards for AI agents » (mise à jour du 13 novembre 2026). Le guide décrit les exigences organisationnelles relatives aux connaissances, aux actions, aux permissions, à l’approbation humaine, au suivi des coûts et à la mesure du coût par rapport aux résultats réussis.</a></li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, « AI Risk Management Framework » (page mise à jour le 9 décembre 2026). Le NIST a annoncé un projet de Super Intelligence Risk Management Framework 2.0 et ouvert une période de commentaires publics ; la page fournit un contexte officiel de gestion des risques, et non une spécification de produit.</a></li>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-go-20/" target="_blank" rel="noopener">Google Developers Blog, « Build reliable multi-agent applications with ADK Go 2.0 » (30 juin 2026). La publication décrit l’exécution en graphe, la suspension et la reprise durables, l’approbation humaine, les nouvelles tentatives et la reconstruction de l’état après un redémarrage comme des primitives du runtime pour les agents de production.</a></li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
