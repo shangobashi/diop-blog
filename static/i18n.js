@@ -223,6 +223,7 @@
         'article.entry195':     { en: 'Diop Daily #195 — December 2026', fr: 'Diop Quotidien n°195 — Décembre 2026' },
         'article.entry196':     { en: 'Diop Daily #196 — December 2026', fr: 'Diop Quotidien n°196 — Décembre 2026' },
         'article.entry197':     { en: 'Diop Daily #197 — December 2026', fr: 'Diop Quotidien n°197 — Décembre 2026' },
+        'article.entry198':     { en: 'Diop Daily #198 — December 2026', fr: 'Diop Quotidien n°198 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
@@ -239,6 +240,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-198': {
+        title: {
+            en: 'The Session Should Give Back the Machine',
+            fr: 'La session doit rendre la machine'
+        },
+        excerpt: {
+            en: 'Agent sessions retain memory while their sandboxes wait between turns. The investable layer is a session runtime that separates continuity from idle compute, making suspension, recovery, isolation, and cost visible to the institution that pays for autonomy.',
+            fr: 'Les sessions d’agents conservent leur mémoire tandis que leurs bacs à sable attendent entre deux tours. La couche investissable est un runtime de session qui sépare la continuité du calcul inactif et rend visibles la suspension, la reprise, l’isolation et le coût pour l’institution qui paie l’autonomie.'
+        }
+    },
     'diop-daily-197': {
         title: {
             en: 'The Agent Needs a School',

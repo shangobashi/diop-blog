@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Session Should Give Back the Machine — Diop Research</title>
+    <meta name="description" content="Agent sessions retain memory while their sandboxes wait between turns. The investable layer is a session runtime that separates continuity from idle compute, making suspension, recovery, isolation, and cost visible to the institution that pays for autonomy."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="5.64"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry198">Diop Daily #198 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 12, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>session runtimes · elastic compute · agent infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Session Should Give Back the Machine</h1>
+
+                <p><em>Field note, December 12, 2026.</em> The unit of agentic software is often described as a request: a prompt arrives, a model responds, and the infrastructure moves on. That model works for short-lived inference. It becomes expensive and conceptually wrong when an agent keeps a workspace, memory, identity, files, tools, and unfinished work across a human’s day. The session remains alive while the machine that serves it may be doing nothing.</p>
+
+                <p>Two recent Google accounts make the distinction concrete. A November analysis of agent sessions on Kubernetes describes a coding session that stays open for a workday while the agent acts only during short turns; in the example, the system works for roughly 22 percent of the day and waits for the user for the rest. A December account of AX, an open control plane for agent workloads, declares the task, workspace, and gateway separately so the same workload can move from a laptop to Kubernetes. The Cloud Native Computing Foundation’s November announcement places Agent Substrate, gVisor, and related runtime work inside an open infrastructure conversation around isolated agent sandboxes.</p>
+
+                <blockquote>
+                    <p>A session should preserve its continuity while releasing the scarce machine resource that continuity does not need.</p>
+                </blockquote>
+
+                <h2>Requests finish; sessions wait</h2>
+
+                <p>A web request has a simple economic shape. It arrives, consumes compute, returns a response, and disappears. Autoscaling systems can observe traffic and add or remove replicas. An agent session carries a different burden. It may keep a conversation history, a workspace snapshot, a set of credentials, a task plan, and a pending human decision while the process waits for the next turn.</p>
+
+                <p>This creates a hidden form of infrastructure waste. If every open session holds a dedicated process and node, an institution pays for memory and isolation during periods in which no useful work is occurring. If the team scales the process to zero, it saves compute but must reconstruct the environment, restore the files, re-establish identity, and decide which state survived. The apparent choice is between paying for idleness and risking discontinuity.</p>
+
+                <p>The better abstraction separates the session from the sandbox. The session is the durable relationship: its history, task state, owner, permissions, budget, and next legitimate action. The sandbox is the temporary execution body: the process, files, network path, model connection, and isolated machine capacity used for one turn. A runtime that knows this difference can park the body while keeping the relationship intact.</p>
+
+                <h2>Suspension is a governance event</h2>
+
+                <p>Suspending an agent is more serious than stopping a container. The runtime must decide which state is authoritative, which secrets may be reconstructed, which network permissions expire, and whether the next turn should use the same policy. A careless snapshot can preserve a credential beyond its intended lifetime. A weak resume path can restore files while losing the decision that gave the files meaning. A silent restart can make a human believe the agent continued when it actually began a new run.</p>
+
+                <p>A governed session runtime should record the transition as an explicit event. At minimum, the record should state:</p>
+
+                <ul>
+                    <li><strong>Session identity:</strong> which principal, agent, task, and workspace are being resumed;</li>
+                    <li><strong>State boundary:</strong> which memory, files, tool results, and pending decisions were captured;</li>
+                    <li><strong>Authority:</strong> which permissions, credentials, and policies remain valid after the pause;</li>
+                    <li><strong>Economic state:</strong> the compute, storage, network, and review budget consumed before suspension;</li>
+                    <li><strong>Recovery condition:</strong> what must be checked before the session is allowed to act again.</li>
+                </ul>
+
+                <p>This is where infrastructure becomes institutional rather than merely efficient. The system can reduce cost while preserving a visible account of what changed. It can refuse to resume when a credential expired, a policy version changed, a provider is unavailable, or the workspace no longer matches the approved task. Resumption becomes a controlled admission decision.</p>
+
+                <h2>The runtime must price waiting</h2>
+
+                <p>Agent economics will be distorted if institutions measure only tokens or active execution seconds. A session consumes several kinds of capacity even while it waits: storage for its workspace, memory for state, reserved identity, warm-start capacity, observability, and the option value of rapid resumption. These costs belong on the same ledger as inference.</p>
+
+                <p>The ledger should distinguish at least four quantities. Active work measures the time spent running a model or tool. Parked continuity measures the durable state held between turns. Recovery work measures the cost of restoring and validating the sandbox. Human latency measures the time a workflow waits for a decision, evidence, or correction. A system that reports only active compute can look efficient while shifting the real expense into storage, operations, reviewers, and failed resumes.</p>
+
+                <p>Google’s November figures are explicitly a bounded cost model, not a universal law. Their value is methodological: the prompt rate, idle interval, node size, snapshot mechanism, and restore path all change the cost of an agent platform. An institution should calculate its own session profile instead of applying a request-serving assumption to long-lived work.</p>
+
+                <h2>Portability begins with the workload, not the server</h2>
+
+                <p>AX’s design is significant because it treats a task as a declared unit of execution. A workspace describes what the agent knows. A gateway describes what it may reach and how credentials are introduced. A task joins the image, command, limits, workspace, gateway, and goal into a stateful run. This gives another operator something inspectable to move, rather than a collection of hand-built scripts that happen to work on one laptop.</p>
+
+                <p>Portability matters for African institutions because infrastructure conditions vary sharply across regions and providers. A research team may begin on a developer machine, move to a university cluster, use a regional cloud, and later operate across intermittent connectivity or a constrained energy envelope. The session should carry its purpose, state, language requirements, evidence, and recovery instructions across those environments. It should not force the institution to rebuild its memory each time the physical host changes.</p>
+
+                <p>The distinction also protects sovereignty. A provider can supply a capable runtime without owning the institution’s definition of continuity. The institution should retain the session record, the workspace boundaries, the policy that authorizes action, the evidence of each resume, and the ability to export the state to an approved environment. A local operator should be able to inspect what was parked and why a session was admitted again.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>session runtime</strong>: infrastructure that decouples durable agent relationships from temporary compute while preserving isolation, authority, recovery, and cost evidence. It sits between model APIs and cluster schedulers. Its unit of value is a session that can wait cheaply, resume correctly, and prove what happened between turns.</p>
+
+                <ul>
+                    <li><strong>Stateful session planes:</strong> systems that preserve conversation, workspace, identity, and task state while releasing active compute between turns;</li>
+                    <li><strong>Sandbox parking and restoration:</strong> runtimes that snapshot or reconstruct isolated environments with explicit checks for files, memory, credentials, and network policy;</li>
+                    <li><strong>Session cost ledgers:</strong> accounting that attributes active compute, parked state, storage, recovery, human review, and failed resumes to the responsible workload;</li>
+                    <li><strong>Portable workload control planes:</strong> declarative task, workspace, gateway, and policy packages that move from local development to regional or public infrastructure;</li>
+                    <li><strong>Regional session operators:</strong> managed services that provide multilingual support, local data boundaries, connectivity-aware recovery, and institution-owned export paths.</li>
+                </ul>
+
+                <p>Capital should inspect the resume path before the dashboard. Does the system preserve the state that matters and discard the state that should expire? Can an institution prove that the same task resumed under a new policy? How much does a parked session cost per day, and how much does a successful resume cost? Can the runtime release compute without destroying local files or leaking credentials? Can a second provider restore the workload from the exported declaration? Does the operator measure useful work per session rather than counting open sessions as usage?</p>
+
+                <p>Revenue may come from control-plane licensing, sandbox operations, storage and recovery, managed session hosting, regional deployment, security review, and cost optimization. The defensible asset is the map between session behaviour and infrastructure conditions: prompt cadence, workspace size, restore time, failure modes, permissions, model choice, and accepted result. That map lets an institution price continuity honestly. It also gives smaller operators a way to compete through efficient, trustworthy service rather than through the largest cluster.</p>
+
+                <h2>Build one session ledger</h2>
+
+                <p>An institution can test the architecture with one long-running workflow. Choose a task that spans several human turns and has a bounded workspace. Define its owner, data boundary, model policy, tool permissions, expected result, and expiry conditions. Run it on a local environment, pause it between turns, resume it after a policy change, and force a provider or network interruption. Record what the runtime preserved, what it re-created, what it rejected, and what the operator had to repair.</p>
+
+                <p>Measure active execution time, parked duration, storage cost, restore latency, credential revalidation, human waiting time, and the share of sessions that resume without hidden state loss. Repeat the test on a second approved environment. The result should be a workload record that a procurement officer, engineer, local operator, and auditor can read together.</p>
+
+                <p>The next generation of agent infrastructure will be judged by its treatment of waiting. A system that burns a machine for every open relationship confuses continuity with occupancy. A system that destroys the relationship whenever it releases the machine confuses efficiency with memory. Durable capability requires both: a session that remembers what it is responsible for and a runtime disciplined enough to give back the capacity it is not using.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/" target="_blank" rel="noopener">Google Developers Blog, “Agents are sessions, not requests: size GKE node pools for AI agent sessions” (November 16, 2026).</a> Describes the difference between short-lived web requests and long-lived agent sessions, including a bounded cost model and suspend/resume architecture for parked sandboxes.</li>
+                    <li><a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/" target="_blank" rel="noopener">Google Developers Blog, “Declare AI agent workloads once and run them from your laptop to Kubernetes with AX” (December 10, 2026).</a> Describes AX as an open control plane using declared Tasks, Workspaces, Gateways, sandboxes, credentials, and stateful execution across local and Kubernetes environments.</li>
+                    <li><a href="https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/" target="_blank" rel="noopener">Cloud Native Computing Foundation, “CNCF Hits Major Milestones … and a New Generation of Projects to Build AI Systems in Production” (November 10, 2026).</a> Announces Agent Substrate as a CNCF Sandbox project and describes its zero-trust runtime for isolating autonomous-agent workloads on Kubernetes.</li>
+                    <li><a href="https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/" target="_blank" rel="noopener">Kubernetes documentation, “Horizontal Pod Autoscaling.”</a> Provides the conventional workload-scaling reference point: adjusting replicated workload resources from observed metrics, a model that must be extended when agent continuity persists between active turns.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">La session doit rendre la machine</h1>
+
+                <p><em>Note de terrain, 12 décembre 2026.</em> L’unité des logiciels agentiques est souvent décrite comme une requête : un prompt arrive, un modèle répond, puis l’infrastructure passe à autre chose. Ce modèle convient à une inférence brève. Il devient coûteux et conceptuellement faux lorsqu’un agent conserve un espace de travail, une mémoire, une identité, des fichiers, des outils et un travail inachevé pendant toute la journée d’une personne. La session reste active alors que la machine qui la sert peut ne rien faire.</p>
+
+                <p>Deux textes récents de Google rendent cette distinction concrète. Une analyse publiée en novembre sur les sessions d’agents dans Kubernetes décrit une session de programmation qui reste ouverte pendant une journée de travail alors que l’agent n’agit que par courtes périodes ; dans l’exemple, le système travaille environ 22 % de la journée et attend l’utilisateur le reste du temps. Un texte de décembre sur AX, un plan de contrôle ouvert pour les workloads agentiques, déclare séparément la tâche, l’espace de travail et la passerelle afin que le même workload puisse passer d’un ordinateur portable à Kubernetes. L’annonce de novembre de la Cloud Native Computing Foundation place Agent Substrate, gVisor et les travaux associés dans une conversation ouverte sur les bacs à sable isolés pour agents.</p>
+
+                <blockquote>
+                    <p>Une session doit préserver sa continuité tout en libérant la ressource machine rare dont cette continuité n’a pas besoin.</p>
+                </blockquote>
+
+                <h2>Les requêtes se terminent ; les sessions attendent</h2>
+
+                <p>Une requête Web possède une forme économique simple. Elle arrive, consomme du calcul, renvoie une réponse et disparaît. Les systèmes de mise à l’échelle peuvent observer le trafic et ajouter ou retirer des répliques. Une session d’agent porte une charge différente. Elle peut conserver un historique de conversation, un instantané de l’espace de travail, des identifiants, un plan de tâche et une décision humaine en attente, tandis que le processus attend le tour suivant.</p>
+
+                <p>Cette situation crée une forme invisible de gaspillage infrastructurel. Si chaque session ouverte retient un processus et un nœud dédiés, l’institution paie la mémoire et l’isolation pendant les périodes où aucun travail utile n’a lieu. Si l’équipe ramène le processus à zéro, elle économise le calcul mais doit reconstruire l’environnement, restaurer les fichiers, rétablir l’identité et déterminer quel état a survécu. Le choix apparent oppose le paiement de l’inactivité au risque de discontinuité.</p>
+
+                <p>La meilleure abstraction sépare la session du bac à sable. La session est la relation durable : son historique, l’état de la tâche, son propriétaire, ses permissions, son budget et la prochaine action légitime. Le bac à sable est le corps d’exécution temporaire : processus, fichiers, chemin réseau, connexion au modèle et capacité machine isolée utilisés pour un tour. Un runtime qui connaît cette différence peut garer le corps tout en conservant la relation.</p>
+
+                <h2>La suspension est un événement de gouvernance</h2>
+
+                <p>Suspendre un agent est plus sérieux qu’arrêter un conteneur. Le runtime doit décider quel état fait autorité, quels secrets peuvent être reconstruits, quelles permissions réseau expirent et si le tour suivant doit utiliser la même politique. Un instantané imprudent peut conserver un identifiant au-delà de sa durée prévue. Une reprise faible peut restaurer les fichiers tout en perdant la décision qui leur donnait un sens. Un redémarrage silencieux peut faire croire à une personne que l’agent a continué alors qu’il a commencé une nouvelle exécution.</p>
+
+                <p>Un runtime de session gouverné doit inscrire la transition comme un événement explicite. Le dossier devrait au minimum préciser :</p>
+
+                <ul>
+                    <li><strong>Identité de la session :</strong> le responsable, l’agent, la tâche et l’espace de travail repris ;</li>
+                    <li><strong>Frontière de l’état :</strong> la mémoire, les fichiers, les résultats d’outils et les décisions en attente capturés ;</li>
+                    <li><strong>Autorité :</strong> les permissions, identifiants et politiques encore valables après la pause ;</li>
+                    <li><strong>État économique :</strong> le calcul, le stockage, le réseau et la revue consommés avant la suspension ;</li>
+                    <li><strong>Condition de reprise :</strong> les vérifications à effectuer avant d’autoriser à nouveau l’action.</li>
+                </ul>
+
+                <p>C’est à cet endroit que l’infrastructure devient institutionnelle plutôt que simplement efficace. Le système peut réduire le coût tout en conservant un compte visible de ce qui a changé. Il peut refuser la reprise lorsqu’un identifiant a expiré, qu’une version de politique a changé, qu’un fournisseur est indisponible ou que l’espace de travail ne correspond plus à la tâche approuvée. La reprise devient une décision d’admission contrôlée.</p>
+
+                <h2>Le runtime doit faire payer l’attente</h2>
+
+                <p>L’économie des agents sera faussée si les institutions mesurent seulement les tokens ou les secondes d’exécution active. Une session consomme plusieurs formes de capacité même lorsqu’elle attend : stockage de l’espace de travail, mémoire de l’état, identité réservée, capacité de redémarrage rapide, observabilité et option de reprise immédiate. Ces coûts appartiennent au même registre que l’inférence.</p>
+
+                <p>Le registre doit distinguer au moins quatre quantités. Le travail actif mesure le temps passé à exécuter un modèle ou un outil. La continuité stationnée mesure l’état durable conservé entre les tours. Le travail de reprise mesure le coût de restauration et de validation du bac à sable. La latence humaine mesure le temps pendant lequel le workflow attend une décision, une preuve ou une correction. Un système qui ne déclare que le calcul actif peut paraître efficace tout en déplaçant la dépense réelle vers le stockage, les opérations, les réviseurs et les reprises échouées.</p>
+
+                <p>Les chiffres de novembre publiés par Google constituent explicitement un modèle de coût limité, et non une loi universelle. Leur valeur est méthodologique : le rythme des prompts, l’intervalle d’inactivité, la taille du nœud, le mécanisme d’instantané et le chemin de restauration modifient tous le coût d’une plateforme d’agents. Une institution doit calculer son propre profil de session au lieu d’appliquer une hypothèse de service par requêtes aux travaux de longue durée.</p>
+
+                <h2>La portabilité commence avec le workload, pas avec le serveur</h2>
+
+                <p>La conception d’AX est importante parce qu’elle traite une tâche comme une unité d’exécution déclarée. Un espace de travail décrit ce que l’agent connaît. Une passerelle décrit ce qu’il peut atteindre et la manière dont les identifiants sont introduits. Une tâche réunit l’image, la commande, les limites, l’espace de travail, la passerelle et l’objectif dans une exécution avec état. Un autre opérateur dispose ainsi d’un objet inspectable à déplacer, et non d’un ensemble de scripts construits à la main qui ne fonctionnent que sur un ordinateur.</p>
+
+                <p>La portabilité compte pour les institutions africaines parce que les conditions d’infrastructure varient fortement selon les régions et les fournisseurs. Une équipe de recherche peut commencer sur une machine de développement, passer à un cluster universitaire, utiliser un cloud régional et fonctionner ensuite avec une connectivité intermittente ou une enveloppe énergétique contrainte. La session doit transporter son objectif, son état, ses exigences linguistiques, ses preuves et ses instructions de reprise entre ces environnements. Elle ne doit pas obliger l’institution à reconstruire sa mémoire chaque fois que l’hôte physique change.</p>
+
+                <p>Cette distinction protège aussi la souveraineté. Un fournisseur peut offrir un runtime compétent sans posséder la définition institutionnelle de la continuité. L’institution doit conserver le dossier de session, les frontières de l’espace de travail, la politique qui autorise l’action, les preuves de chaque reprise et la capacité d’exporter l’état vers un environnement approuvé. Un opérateur local doit pouvoir examiner ce qui a été garé et pourquoi une session a été admise de nouveau.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>runtime de session</strong> : une infrastructure qui découple les relations durables entre agents et le calcul temporaire tout en préservant l’isolation, l’autorité, la reprise et les preuves de coût. Il se situe entre les API de modèles et les ordonnanceurs de clusters. Son unité de valeur est une session qui peut attendre à faible coût, reprendre correctement et prouver ce qui s’est produit entre les tours.</p>
+
+                <ul>
+                    <li><strong>Plans de session avec état :</strong> systèmes qui préservent la conversation, l’espace de travail, l’identité et l’état de la tâche tout en libérant le calcul actif entre les tours ;</li>
+                    <li><strong>Mise en veille et restauration des bacs à sable :</strong> runtimes qui prennent des instantanés ou reconstruisent des environnements isolés en vérifiant explicitement les fichiers, la mémoire, les identifiants et la politique réseau ;</li>
+                    <li><strong>Registres de coût des sessions :</strong> comptabilité attribuant au workload responsable le calcul actif, l’état stationné, le stockage, la reprise, la revue humaine et les reprises échouées ;</li>
+                    <li><strong>Plans de contrôle des workloads portables :</strong> paquets déclaratifs de tâches, d’espaces de travail, de passerelles et de politiques qui passent du développement local à une infrastructure régionale ou publique ;</li>
+                    <li><strong>Opérateurs régionaux de sessions :</strong> services gérés offrant un soutien multilingue, des frontières de données locales, une reprise adaptée à la connectivité et des chemins d’exportation détenus par l’institution.</li>
+                </ul>
+
+                <p>Le capital doit examiner le chemin de reprise avant le tableau de bord. Le système préserve-t-il l’état important et supprime-t-il celui qui doit expirer ? Une institution peut-elle prouver que la même tâche a repris sous une nouvelle politique ? Combien coûte une session stationnée par jour, et combien coûte une reprise réussie ? Le runtime peut-il libérer le calcul sans détruire les fichiers locaux ni divulguer les identifiants ? Un second fournisseur peut-il restaurer le workload à partir de la déclaration exportée ? L’opérateur mesure-t-il le travail utile par session plutôt que de compter les sessions ouvertes comme une utilisation ?</p>
+
+                <p>Les revenus peuvent venir de licences de plans de contrôle, de l’exploitation de bacs à sable, du stockage et de la reprise, de l’hébergement géré de sessions, du déploiement régional, de la revue de sécurité et de l’optimisation des coûts. L’actif défendable est la carte entre le comportement des sessions et les conditions d’infrastructure : rythme des prompts, taille de l’espace de travail, temps de restauration, modes de panne, permissions, choix du modèle et résultat accepté. Cette carte permet à une institution de tarifer honnêtement la continuité. Elle donne aussi aux opérateurs plus modestes un moyen de rivaliser par un service efficace et fiable plutôt que par le plus grand cluster.</p>
+
+                <h2>Construire un registre pour une session</h2>
+
+                <p>Une institution peut tester cette architecture avec un seul workflow de longue durée. Choisissez une tâche qui traverse plusieurs tours humains et possède un espace de travail délimité. Définissez son responsable, sa frontière de données, sa politique de modèle, ses permissions d’outils, son résultat attendu et ses conditions d’expiration. Exécutez-la dans un environnement local, mettez-la en pause entre les tours, reprenez-la après une modification de politique et forcez une interruption du fournisseur ou du réseau. Consignez ce que le runtime a préservé, recréé ou refusé, ainsi que ce que l’opérateur a dû réparer.</p>
+
+                <p>Mesurez le temps d’exécution active, la durée stationnée, le coût de stockage, la latence de restauration, la revalidation des identifiants, le temps d’attente humaine et la part des sessions qui reprennent sans perte d’état cachée. Répétez le test dans un second environnement approuvé. Le résultat doit être un dossier de workload qu’un responsable des achats, un ingénieur, un opérateur local et un auditeur peuvent lire ensemble.</p>
+
+                <p>La prochaine génération d’infrastructures agentiques sera jugée sur son traitement de l’attente. Un système qui brûle une machine pour chaque relation ouverte confond continuité et occupation. Un système qui détruit la relation chaque fois qu’il libère la machine confond efficacité et mémoire. Une capacité durable exige les deux : une session qui se souvient de ce dont elle est responsable et un runtime assez discipliné pour rendre la capacité qu’il n’utilise pas.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/" target="_blank" rel="noopener">Google Developers Blog, « Agents are sessions, not requests: size GKE node pools for AI agent sessions » (16 novembre 2026).</a> Décrit la différence entre les requêtes Web brèves et les sessions d’agents de longue durée, avec un modèle de coût limité et une architecture de mise en veille et de reprise des bacs à sable.</li>
+                    <li><a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/" target="_blank" rel="noopener">Google Developers Blog, « Declare AI agent workloads once and run them from your laptop to Kubernetes with AX » (10 décembre 2026).</a> Décrit AX comme un plan de contrôle ouvert utilisant des tâches, espaces de travail, passerelles, bacs à sable, identifiants et exécutions avec état entre environnements locaux et Kubernetes.</li>
+                    <li><a href="https://www.cncf.io/announcements/2026/11/10/cncf-hits-major-milestones-with-global-community-growth-record-industry-investment-and-a-new-generation-of-projects-to-build-ai-systems-in-production/" target="_blank" rel="noopener">Cloud Native Computing Foundation, « CNCF Hits Major Milestones … and a New Generation of Projects to Build AI Systems in Production » (10 novembre 2026).</a> Annonce Agent Substrate comme projet Sandbox de la CNCF et décrit son runtime zero-trust pour isoler les workloads d’agents autonomes dans Kubernetes.</li>
+                    <li><a href="https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/" target="_blank" rel="noopener">Documentation Kubernetes, « Horizontal Pod Autoscaling ».</a> Fournit le point de comparaison classique de la mise à l’échelle : ajuster les ressources répliquées à partir de métriques observées, modèle qui doit être étendu lorsque la continuité d’un agent persiste entre ses périodes d’activité.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
