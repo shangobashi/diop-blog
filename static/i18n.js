@@ -224,6 +224,7 @@
         'article.entry196':     { en: 'Diop Daily #196 — December 2026', fr: 'Diop Quotidien n°196 — Décembre 2026' },
         'article.entry197':     { en: 'Diop Daily #197 — December 2026', fr: 'Diop Quotidien n°197 — Décembre 2026' },
         'article.entry198':     { en: 'Diop Daily #198 — December 2026', fr: 'Diop Quotidien n°198 — Décembre 2026' },
+        'article.entry199':     { en: 'Diop Daily #199 — December 2026', fr: 'Diop Quotidien n°199 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
@@ -240,6 +241,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-199': {
+        title: {
+            en: 'A Transaction Needs a Way Back',
+            fr: 'Une transaction doit garder un chemin de retour'
+        },
+        excerpt: {
+            en: 'Agentic commerce will be judged after the purchase, when a person disputes, reverses, or repairs a machine-mediated action. The investable layer is a machine-readable return path that binds authority, evidence, timing, and remedy across merchants, agents, and payment rails.',
+            fr: 'Le commerce agentique sera jugé après l’achat, lorsqu’une personne conteste, inverse ou répare une action médiatisée par une machine. La couche investissable est un chemin de retour lisible par machine qui relie l’autorité, les preuves, le temps et le recours entre commerçants, agents et rails de paiement.'
+        }
+    },
     'diop-daily-198': {
         title: {
             en: 'The Session Should Give Back the Machine',

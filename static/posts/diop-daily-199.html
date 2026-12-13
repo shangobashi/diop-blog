@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Transaction Needs a Way Back — Diop Research</title>
+    <meta name="description" content="Agentic commerce will be judged after the purchase, when a person disputes, reverses, or repairs a machine-mediated action. The investable layer is a machine-readable return path that binds authority, evidence, timing, and remedy across merchants, agents, and payment rails."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry199">Diop Daily #199 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 13, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>agentic commerce · recourse · reversible settlement</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Transaction Needs a Way Back</h1>
+
+                <p><em>Field note, December 13, 2026.</em> Agentic commerce is usually described at the moment of initiation: an agent discovers a product, negotiates a price, requests authorization, and completes a purchase. The harder institutional question begins after the confirmation. A person sees the wrong item, a merchant disputes the instruction, a payment is duplicated, a delivery condition changes, or an agent acts within a permission that the user understood differently. The system must then provide a way back that is legible to every party involved.</p>
+
+                <p>Recent public work gives this question a concrete shape. The W3C and GS1 workshop report on e-commerce for humans and AI agents calls for a trusted confirmation surface at the last reversible moment and for standard evidence that allows responsibility to be reconstructed in disputes. Google’s Universal Commerce Protocol describes a common layer for discovery, checkout, payments, and order management, with the merchant remaining the Merchant of Record and authorizations backed by cryptographic proof of consent. GS1’s work on trusted identification and data connects machine-readable commerce to provenance, quality, and integrity.</p>
+
+                <blockquote>
+                    <p>The real test of an agentic transaction is the quality of its return path: who can stop it, who can repair it, and which evidence decides what happened.</p>
+                </blockquote>
+
+                <h2>The last reversible moment</h2>
+
+                <p>Human interfaces often place confirmation near the point where an action can still be stopped. A person checks an amount, a recipient, a delivery address, or a recurring term before pressing the final button. Agentic systems distribute that moment across several machines. One agent may choose the product, another may handle payment, a merchant system may create an order, and a logistics service may update the state later. The user’s final opportunity to inspect the action can disappear inside a chain of protocol calls.</p>
+
+                <p>A trustworthy design must preserve a recognizable last reversible moment. That moment can be a human confirmation, a bounded hold, a cancellation window, or a policy-controlled pause before settlement. Its form will vary by transaction and risk. The architectural requirement remains stable: the system must say which state is provisional, which state is final, who may reverse it, and when the right to reverse expires.</p>
+
+                <p>This changes the meaning of speed. A transaction that completes instantly but takes weeks to explain is not faster for the institution carrying the dispute. A purchase that pauses for three seconds to display the authority, amount, evidence, and reversal condition may reduce the total cost of service. The useful measure is the time from request to an accepted and recoverable state.</p>
+
+                <h2>A transaction is a sequence of state changes</h2>
+
+                <p>Protocols often represent commerce as a request followed by a response. Institutions experience it as a series of state changes, each with a different owner and remedy. A machine-readable return path should make those transitions explicit:</p>
+
+                <ul>
+                    <li><strong>Considered:</strong> the agent has found an offer, but no party has accepted its terms;</li>
+                    <li><strong>Reserved:</strong> inventory, price, funds, or attention is held under a stated expiry;</li>
+                    <li><strong>Authorized:</strong> a principal has granted a defined permission with scope, amount, and time;</li>
+                    <li><strong>Committed:</strong> the merchant or payment system has accepted the state change and assigned responsibility;</li>
+                    <li><strong>Fulfilled:</strong> the service or goods have met the conditions recorded in the transaction;</li>
+                    <li><strong>Contested:</strong> a party has raised a specific disagreement and the disputed state is preserved;</li>
+                    <li><strong>Reversed or repaired:</strong> the authorized remedy has changed the state, with the reason and evidence attached.</li>
+                </ul>
+
+                <p>These names are more than interface labels. They determine which system can act, which evidence must be retained, and which costs can be allocated. A reservation that expires is different from a charge that settles. A fulfillment failure is different from an unauthorized action. If the record collapses them into “completed,” a later agent cannot choose a safe remedy because the history has already discarded the distinctions that matter.</p>
+
+                <h2>Recourse needs an owner</h2>
+
+                <p>Delegated commerce creates a temptation to distribute responsibility until no one owns the outcome. The consumer blames the agent, the agent points to the merchant API, the merchant points to the payment handler, and the payment handler points to the authorization token. A useful protocol can connect the parties without deciding who must answer the complaint. Institutions need an explicit responsibility graph alongside the transaction graph.</p>
+
+                <p>The Merchant of Record is one important anchor because it identifies the party responsible for the commercial sale. It does not settle every question. The agent platform may have failed to preserve the user’s constraints. The payment handler may have accepted a token outside its intended scope. A logistics provider may have changed a delivery state without carrying forward the original condition. The return path should identify each relevant actor, the authority they exercised, and the remedy they can provide.</p>
+
+                <p>That record should be portable. A user should be able to take the transaction history from a conversational surface to a merchant, a bank, a consumer-protection office, or a human support desk without translating the event from memory. A merchant should be able to distinguish a genuine reversal from a new request that happens to use similar words. A regional operator should be able to inspect the evidence without surrendering the whole commerce relationship to a foreign platform.</p>
+
+                <h2>Evidence is a control surface</h2>
+
+                <p>Evidence is often treated as material for the dispute team after the system has failed. In agentic commerce, evidence should shape the action while it is still reversible. Before settlement, the system can show the product identity, the version of the offer, the authority of the agent, the payment method, the expiry window, and the conditions for cancellation. During fulfillment, it can record changes to inventory, price, address, or delivery promise. After completion, it can preserve the chain needed for correction.</p>
+
+                <p>GS1’s distinction between identification and trusted data is useful here. A product identifier can tell an agent which object it is discussing. Provenance and data integrity help establish whether the description, measurement, or status can support a decision. The agent still needs a policy for uncertainty. A stale inventory record should trigger a refresh or a pause, not an optimistic purchase. A missing return condition should prevent silent commitment when the buyer’s risk is material.</p>
+
+                <p>This record should also preserve disagreement. If a person says that the agent exceeded its instructions, the system must retain the instruction as it existed at the time, the interpretation presented to the agent, and the action that followed. The same institutional principle protects an archive from being cleaned into false unanimity: a later policy update must preserve the earlier transaction as it was.</p>
+
+                <h2>African commerce needs portable recourse</h2>
+
+                <p>For African and diasporic commerce, the return path has a sovereignty dimension. Transactions may cross languages, currencies, mobile-money systems, logistics networks, and jurisdictional boundaries. A buyer can be represented by one system, charged by another, and served by a merchant whose operational records live somewhere else. Interoperability without portable recourse can make the transaction easy to initiate and difficult to contest.</p>
+
+                <p>The practical response is a federated evidence layer. A local merchant, payment provider, cooperative, marketplace, or public service should be able to expose the facts needed for an agent-mediated transaction without handing over the institution’s entire customer history. The institution should retain the ability to define its own return windows, identity rules, language of explanation, and escalation authority while participating in wider protocols.</p>
+
+                <p>This is where intellectual sovereignty becomes an engineering property. The institution owns a meaningful part of its relationship with the buyer when it can state what was promised, what was authorized, what changed, and what remedy is available in its own terms. A global agent may carry the request, but the local institution must retain a voice in the record that determines whether the request became a legitimate obligation.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>machine-readable recourse layer</strong>: infrastructure that keeps delegated transactions reversible, attributable, and repairable across agents, merchants, payment providers, and fulfillment systems. It sits after authorization and alongside settlement. Its value appears when a transaction remains understandable under disagreement.</p>
+
+                <ul>
+                    <li><strong>Reversal and hold services:</strong> bounded mechanisms for pausing, cancelling, or undoing state changes before irreversible settlement;</li>
+                    <li><strong>Transaction evidence ledgers:</strong> tamper-evident records of product identity, terms, authority, consent, state changes, and fulfillment conditions;</li>
+                    <li><strong>Dispute translation layers:</strong> services that convert protocol events into a common case file for merchants, payment providers, users, and human reviewers;</li>
+                    <li><strong>Merchant-owned return APIs:</strong> interfaces through which businesses publish cancellation, refund, replacement, and escalation rules to agents without surrendering their operating authority;</li>
+                    <li><strong>Regional commerce operators:</strong> infrastructure that carries local language, payment, identity, and jurisdictional requirements into global agent protocols.</li>
+                </ul>
+
+                <p>Capital should inspect the remedy path before counting completed checkouts. Can the service identify the exact state that is disputed? Can a user prove the instruction that was given? Can the merchant show the terms presented at the time? Can the payment provider hold or reverse funds without destroying the rest of the transaction history? Can a human operator take over without forcing the customer to start again? Can a second approved agent read the case and reach the same factual starting point?</p>
+
+                <p>Revenue may come from transaction assurance, evidence retention, dispute operations, reversal orchestration, merchant integration, payment risk services, and regional deployment. The defensible asset is the normalized map between actions and remedies: which state changed, under whose authority, with which evidence, within which time window, and at whose cost. That map can lower the operational price of delegated commerce without pretending that friction has disappeared.</p>
+
+                <h2>Build the way back first</h2>
+
+                <p>A team can test this architecture with one bounded purchase flow. Define a product with a versioned description, a price, an inventory condition, an agent mandate, a payment method, a cancellation window, a fulfillment obligation, and a human escalation route. Then simulate the cases that a happy-path demo avoids: the price changes after reservation, the agent selects the wrong variant, the user withdraws consent, the payment is duplicated, the merchant cannot fulfill, or the delivery record conflicts with the original promise.</p>
+
+                <p>For each case, record the last reversible moment, the responsible party, the evidence available at that moment, the state that must be preserved, and the remedy that should follow. Measure time to identify the disputed state, time to reach a human, time to reverse or repair, and the amount of history lost during the process. Repeat the test across two agents and two payment or merchant environments. If the case cannot travel, the commerce protocol has built a tunnel rather than a market.</p>
+
+                <p>The agentic economy will mature through its treatment of disagreement. Discovery and checkout can make a transaction appear complete. A way back makes it worthy of institutional trust. The strongest commerce rails will let machines move quickly while preserving the human power to inspect, interrupt, correct, and return.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/news/2026/w3c-gs1-workshop-report-e-commerce-for-humans-and-ai-agents/" target="_blank" rel="noopener">W3C, “W3C/GS1 Workshop Report: E-commerce for Humans and AI Agents” (December 10, 2026).</a> Identifies trusted confirmation at the last reversible moment, bounded delegation, verifiable authorization, and preservation of evidence for disputes as principal directions.</li>
+                    <li><a href="https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/" target="_blank" rel="noopener">Google Developers Blog, “Under the Hood: Universal Commerce Protocol (UCP)” (January 11, 2026).</a> Describes UCP’s discovery, checkout, payment, and order-management capabilities, the Merchant of Record model, and cryptographic proof for agentic payment authorization.</li>
+                    <li><a href="https://www.gs1.org/resources/articles/core-relevance-trusted-identification-and-data-ai-driven-world" target="_blank" rel="noopener">GS1, “The core relevance of trusted identification and data in an AI-driven world” (December 1, 2025).</a> Connects trusted identification, structured data, provenance, quality, and integrity to reliable machine-mediated commerce.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Une transaction doit garder un chemin de retour</h1>
+
+                <p><em>Note de terrain, 13 décembre 2026.</em> Le commerce agentique est généralement décrit au moment de son déclenchement : un agent découvre un produit, négocie un prix, demande une autorisation et réalise un achat. La question institutionnelle plus difficile commence après la confirmation. Une personne découvre le mauvais article, un commerçant conteste l’instruction, un paiement est dupliqué, une condition de livraison change ou un agent agit dans le cadre d’une permission que l’utilisateur comprenait autrement. Le système doit alors offrir à toutes les parties un chemin de retour lisible.</p>
+
+                <p>Des travaux publics récents donnent une forme concrète à cette question. Le rapport de l’atelier W3C et GS1 sur le commerce électronique pour les humains et les agents IA appelle à une surface de confirmation fiable au dernier moment réversible, ainsi qu’à des preuves normalisées permettant de reconstruire les responsabilités en cas de litige. Le protocole Universal Commerce Protocol de Google décrit une couche commune pour la découverte, le paiement et la gestion des commandes, le commerçant restant le Merchant of Record et les autorisations étant appuyées par une preuve cryptographique du consentement. Les travaux de GS1 sur l’identification et les données fiables relient le commerce lisible par machine à la provenance, à la qualité et à l’intégrité.</p>
+
+                <blockquote>
+                    <p>Le véritable test d’une transaction agentique est la qualité de son chemin de retour : qui peut l’arrêter, qui peut la réparer et quelles preuves établissent ce qui s’est produit.</p>
+                </blockquote>
+
+                <h2>Le dernier moment réversible</h2>
+
+                <p>Les interfaces humaines placent souvent la confirmation près du point où une action peut encore être arrêtée. Une personne vérifie un montant, un destinataire, une adresse de livraison ou une condition récurrente avant d’appuyer sur le bouton final. Les systèmes agentiques répartissent ce moment entre plusieurs machines. Un agent peut choisir le produit, un autre gérer le paiement, un système marchand créer la commande et un service logistique modifier ensuite son état. La dernière possibilité offerte à l’utilisateur d’examiner l’action peut disparaître dans une chaîne d’appels de protocoles.</p>
+
+                <p>Une conception fiable doit préserver un dernier moment réversible identifiable. Il peut s’agir d’une confirmation humaine, d’une retenue temporaire, d’une fenêtre d’annulation ou d’une pause contrôlée par une politique avant le règlement. Sa forme variera selon la transaction et le risque. L’exigence architecturale reste stable : le système doit préciser quel état est provisoire, lequel est définitif, qui peut l’inverser et quand le droit d’inversion expire.</p>
+
+                <p>Cela modifie le sens de la rapidité. Une transaction qui s’achève immédiatement mais demande des semaines d’explication n’est pas plus rapide pour l’institution qui porte le litige. Un achat qui prend trois secondes de plus pour afficher l’autorité, le montant, les preuves et la condition d’annulation peut réduire le coût total du service. La mesure utile est le temps qui sépare la demande d’un état accepté et récupérable.</p>
+
+                <h2>Une transaction est une suite de changements d’état</h2>
+
+                <p>Les protocoles représentent souvent le commerce comme une requête suivie d’une réponse. Les institutions le vivent comme une suite de changements d’état, chacun avec son responsable et son recours. Un chemin de retour lisible par machine doit rendre ces transitions explicites :</p>
+
+                <ul>
+                    <li><strong>Considérée :</strong> l’agent a trouvé une offre, mais aucune partie n’a accepté ses conditions ;</li>
+                    <li><strong>Réservée :</strong> le stock, le prix, les fonds ou l’attention sont retenus jusqu’à une expiration indiquée ;</li>
+                    <li><strong>Autorisée :</strong> un principal a accordé une permission définie par son périmètre, son montant et sa durée ;</li>
+                    <li><strong>Engagée :</strong> le commerçant ou le système de paiement a accepté le changement d’état et attribué la responsabilité ;</li>
+                    <li><strong>Exécutée :</strong> le service ou les biens ont respecté les conditions inscrites dans la transaction ;</li>
+                    <li><strong>Contestée :</strong> une partie a formulé un désaccord précis et l’état contesté est conservé ;</li>
+                    <li><strong>Inversée ou réparée :</strong> le recours autorisé a modifié l’état, avec sa raison et ses preuves.</li>
+                </ul>
+
+                <p>Ces termes sont davantage que des étiquettes d’interface. Ils déterminent quel système peut agir, quelles preuves doivent être conservées et quels coûts peuvent être attribués. Une réservation qui expire diffère d’un débit réglé. Un échec de livraison diffère d’une action non autorisée. Si le dossier les réduit tous à « terminé », un agent ultérieur ne peut plus choisir un recours sûr, car l’historique a déjà supprimé les distinctions décisives.</p>
+
+                <h2>Le recours doit avoir un responsable</h2>
+
+                <p>Le commerce délégué crée la tentation de distribuer la responsabilité jusqu’à ce que personne ne porte le résultat. Le consommateur accuse l’agent, l’agent renvoie vers l’API du commerçant, le commerçant renvoie vers le gestionnaire de paiement et celui-ci renvoie vers le jeton d’autorisation. Un protocole utile peut relier les parties sans décider qui doit répondre à la plainte. Les institutions ont besoin d’un graphe explicite des responsabilités à côté du graphe des transactions.</p>
+
+                <p>Le Merchant of Record constitue un point d’ancrage important, car il identifie la partie responsable de la vente commerciale. Cela ne règle pas toutes les questions. La plateforme agentique a pu mal conserver les contraintes de l’utilisateur. Le gestionnaire de paiement a pu accepter un jeton hors de son périmètre. Un prestataire logistique a pu modifier l’état d’une livraison sans transmettre la condition initiale. Le chemin de retour doit identifier chaque acteur concerné, l’autorité qu’il a exercée et le recours qu’il peut fournir.</p>
+
+                <p>Ce dossier doit être portable. Un utilisateur devrait pouvoir porter l’historique de la transaction d’une interface conversationnelle vers un commerçant, une banque, un service de protection du consommateur ou un support humain sans reconstruire l’événement de mémoire. Un commerçant doit pouvoir distinguer une véritable inversion d’une nouvelle demande formulée avec des mots proches. Un opérateur régional doit pouvoir examiner les preuves sans céder toute la relation commerciale à une plateforme étrangère.</p>
+
+                <h2>La preuve est une surface de contrôle</h2>
+
+                <p>La preuve est souvent réservée à l’équipe chargée des litiges après l’échec du système. Dans le commerce agentique, elle doit orienter l’action pendant qu’elle reste réversible. Avant le règlement, le système peut afficher l’identité du produit, la version de l’offre, l’autorité de l’agent, le moyen de paiement, la fenêtre d’expiration et les conditions d’annulation. Pendant l’exécution, il peut consigner les changements de stock, de prix, d’adresse ou de promesse de livraison. Après l’achèvement, il peut conserver la chaîne nécessaire à la correction.</p>
+
+                <p>La distinction de GS1 entre identification et données fiables est utile ici. Un identifiant de produit peut dire à un agent de quel objet il est question. La provenance et l’intégrité des données aident à déterminer si la description, la mesure ou le statut peuvent soutenir une décision. L’agent a encore besoin d’une politique d’incertitude. Un stock périmé doit provoquer une actualisation ou une pause, et non un achat optimiste. Une condition de retour absente doit empêcher un engagement silencieux lorsque le risque pour l’acheteur est important.</p>
+
+                <p>La surface de preuve doit aussi préserver le désaccord. Si une personne affirme que l’agent a dépassé ses instructions, le système doit conserver l’instruction telle qu’elle existait, l’interprétation présentée à l’agent et l’action qui a suivi. Une mise à jour ultérieure de la politique ne doit pas réécrire l’ancienne transaction pour la rendre conforme. Le même principe institutionnel protège une archive contre un nettoyage qui fabriquerait une fausse unanimité.</p>
+
+                <h2>Le commerce africain a besoin d’un recours portable</h2>
+
+                <p>Pour le commerce africain et diasporique, le chemin de retour possède une dimension de souveraineté. Les transactions peuvent traverser des langues, des monnaies, des systèmes d’argent mobile, des réseaux logistiques et des juridictions. Un acheteur peut être représenté par un système, débité par un autre et servi par un commerçant dont les dossiers opérationnels se trouvent ailleurs. Une interopérabilité sans recours portable rend la transaction facile à engager et difficile à contester.</p>
+
+                <p>La réponse pratique est une couche fédérée de preuves. Un commerçant local, un prestataire de paiement, une coopérative, une place de marché ou un service public doit pouvoir exposer les faits nécessaires à une transaction médiatisée par un agent sans transmettre tout son historique client. L’institution doit conserver la capacité de définir ses fenêtres de retour, ses règles d’identité, sa langue d’explication et son autorité d’escalade tout en participant à des protocoles plus larges.</p>
+
+                <p>C’est ici que la souveraineté intellectuelle devient une propriété d’ingénierie. L’institution possède une part réelle de sa relation avec l’acheteur lorsqu’elle peut dire ce qui a été promis, ce qui a été autorisé, ce qui a changé et quel recours existe dans ses propres termes. Un agent mondial peut transporter la demande, mais l’institution locale doit garder une voix dans le dossier qui détermine si la demande est devenue une obligation légitime.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de recours lisible par machine</strong> : une infrastructure qui maintient les transactions déléguées réversibles, attribuables et réparables entre agents, commerçants, prestataires de paiement et systèmes d’exécution. Elle se situe après l’autorisation et à côté du règlement. Sa valeur apparaît lorsqu’une transaction reste compréhensible en cas de désaccord.</p>
+
+                <ul>
+                    <li><strong>Services d’inversion et de retenue :</strong> mécanismes limités pour suspendre, annuler ou défaire un changement d’état avant le règlement irréversible ;</li>
+                    <li><strong>Registres de preuves transactionnelles :</strong> dossiers infalsifiables de l’identité du produit, des conditions, de l’autorité, du consentement, des changements d’état et de l’exécution ;</li>
+                    <li><strong>Couches de traduction des litiges :</strong> services transformant les événements de protocoles en dossier commun pour commerçants, prestataires de paiement, utilisateurs et réviseurs humains ;</li>
+                    <li><strong>API de retour détenues par les commerçants :</strong> interfaces par lesquelles les entreprises publient aux agents leurs règles d’annulation, de remboursement, de remplacement et d’escalade sans abandonner leur autorité opérationnelle ;</li>
+                    <li><strong>Opérateurs régionaux du commerce :</strong> infrastructures portant les exigences locales de langue, de paiement, d’identité et de juridiction dans les protocoles mondiaux d’agents.</li>
+                </ul>
+
+                <p>Le capital doit examiner le chemin du recours avant de compter les paiements terminés. Le service peut-il identifier l’état exact qui est contesté ? L’utilisateur peut-il prouver l’instruction donnée ? Le commerçant peut-il montrer les conditions affichées à ce moment-là ? Le prestataire de paiement peut-il retenir ou inverser les fonds sans détruire le reste de l’historique ? Un opérateur humain peut-il reprendre la main sans contraindre le client à recommencer ? Un second agent approuvé peut-il lire le dossier et retrouver le même point de départ factuel ?</p>
+
+                <p>Les revenus peuvent venir de l’assurance transactionnelle, de la conservation des preuves, des opérations de litige, de l’orchestration des inversions, de l’intégration marchande, des services de risque de paiement et du déploiement régional. L’actif défendable est la carte normalisée entre actions et recours : quel état a changé, sous quelle autorité, avec quelles preuves, dans quelle fenêtre de temps et à quel coût. Cette carte peut réduire le prix opérationnel du commerce délégué sans prétendre que la friction a disparu.</p>
+
+                <h2>Construire le chemin de retour en premier</h2>
+
+                <p>Une équipe peut tester cette architecture avec un flux d’achat délimité. Définissez un produit avec une description versionnée, un prix, une condition de stock, un mandat d’agent, un moyen de paiement, une fenêtre d’annulation, une obligation d’exécution et une route d’escalade humaine. Simulez ensuite les cas qu’une démonstration du parcours nominal évite : le prix change après la réservation, l’agent choisit la mauvaise variante, l’utilisateur retire son consentement, le paiement est dupliqué, le commerçant ne peut pas exécuter la commande ou le dossier de livraison contredit la promesse initiale.</p>
+
+                <p>Pour chaque cas, consignez le dernier moment réversible, la partie responsable, les preuves disponibles à ce moment, l’état à conserver et le recours à appliquer. Mesurez le temps nécessaire pour identifier l’état contesté, atteindre un humain, inverser ou réparer l’action, ainsi que la quantité d’historique perdue. Répétez le test avec deux agents et deux environnements de paiement ou de commerce. Si le dossier ne peut pas voyager, le protocole commercial a construit un tunnel plutôt qu’un marché.</p>
+
+                <p>L’économie agentique mûrira par son traitement du désaccord. La découverte et le paiement peuvent donner l’impression qu’une transaction est achevée. Un chemin de retour la rend digne de la confiance institutionnelle. Les rails commerciaux les plus solides permettront aux machines d’aller vite tout en préservant le pouvoir humain d’examiner, d’interrompre, de corriger et de revenir en arrière.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/news/2026/w3c-gs1-workshop-report-e-commerce-for-humans-and-ai-agents/" target="_blank" rel="noopener">W3C, « W3C/GS1 Workshop Report: E-commerce for Humans and AI Agents » (10 décembre 2026).</a> Identifie la confirmation fiable au dernier moment réversible, la délégation limitée, l’autorisation vérifiable et la conservation des preuves pour les litiges comme des orientations principales.</li>
+                    <li><a href="https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/" target="_blank" rel="noopener">Google Developers Blog, « Under the Hood: Universal Commerce Protocol (UCP) » (11 janvier 2026).</a> Décrit les fonctions de découverte, de paiement et de gestion des commandes d’UCP, le modèle du Merchant of Record et la preuve cryptographique de l’autorisation des paiements agentiques.</li>
+                    <li><a href="https://www.gs1.org/resources/articles/core-relevance-trusted-identification-and-data-ai-driven-world" target="_blank" rel="noopener">GS1, « The core relevance of trusted identification and data in an AI-driven world » (1er décembre 2025).</a> Relie l’identification fiable, les données structurées, la provenance, la qualité et l’intégrité au commerce médiatisé par des machines.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
