@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Who Gets Seen When the Agent Shops? — Diop Research</title>
+    <meta name="description" content="Agentic commerce will reorganize competition around machine-mediated visibility, ranking, and choice. The investable layer is a choice ledger that lets buyers, merchants, and regulators inspect which offers an agent considered, excluded, ranked, and why."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry200">Diop Daily #200 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 14, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>agentic markets · choice infrastructure · competition</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">Who Gets Seen When the Agent Shops?</h1>
+
+                <p><em>Field note, December 14, 2026.</em> A market changes when a buyer stops looking at offers directly and asks a machine to choose among them. The visible storefront becomes a selection system: it searches, filters, ranks, bundles, and sometimes negotiates before the person sees a result. The merchant who is absent from that machine-mediated shortlist may as well be absent from the market for that buyer, even when the product is available and the price is competitive.</p>
+
+                <p>Public institutions are beginning to describe this shift in economic rather than purely technical terms. In October, the UK Competition and Markets Authority wrote that agentic systems could improve comparison and lower engagement costs while also creating risks from steering, hidden incentives, poor switching, and loss of consumer agency. The OECD’s December background note on competition and agentic AI identifies biased selection, restricted supplier access, lock-in, and reduced transparency as mechanisms that could weaken competition. The French Competition Authority’s July opinion describes agents as new gateways to digital services and recommends portability, interoperability, and open standards.</p>
+
+                <blockquote>
+                    <p>When an agent chooses the shelf, competition depends on whether the buyer can inspect the shelf that was chosen.</p>
+                </blockquote>
+
+                <h2>The new shelf is a policy</h2>
+
+                <p>Traditional commerce gives a buyer several ways to encounter an offer. A person can search by name, walk through a category, compare a label, ask a friend, visit a local shop, or follow a recommendation. Each route carries imperfections, yet the buyer can often see enough of the surrounding market to understand that alternatives exist.</p>
+
+                <p>An agent compresses those routes into a decision pipeline. It interprets a goal, translates preferences into filters, retrieves candidate offers, removes items that appear irrelevant, ranks the remainder, and presents a small answer. Every step contains a policy. The search universe determines which merchants can enter consideration. The schema determines which attributes can be compared. The ranking function determines which trade-offs matter. The interface determines whether the buyer sees alternatives or only a conclusion.</p>
+
+                <p>This creates a new form of market visibility. A merchant may be indexed but still excluded because its product data lacks the field an agent expects. A local seller may offer the better product for a particular buyer but disappear because its address format, language, payment terms, or delivery conditions do not fit the agent’s representation. A platform may claim to show the best options while quietly prioritising offers that generate higher commissions or keep the user inside its own ecosystem.</p>
+
+                <p>The important distinction is between availability and consideration. Availability asks whether an offer can be found somewhere. Consideration asks whether the offer entered the actual choice set that shaped the recommendation. Institutions, merchants, and regulators will need evidence about the second question.</p>
+
+                <h2>Delegation can narrow the market</h2>
+
+                <p>The economic promise of an agent is persuasive: it can search more widely than a person, compare complex terms, and negotiate across several services. The same mechanism can narrow the market when the agent’s search is bounded by a provider’s incentives, data access, or technical vocabulary.</p>
+
+                <p>W3C’s October Web and AI discussion made the tension explicit. An economist presenting to the group described personal agents as proxy consumers that could exchange information with seller agents, reduce communication costs, and alter intermediary power. The discussion also raised the possibility that agents could direct purchases toward fewer suppliers, reduce competition, or make commercial incentives difficult to observe. An open protocol can lower the cost of communication while leaving the market’s selection rules opaque.</p>
+
+                <p>Preference itself is harder to encode than a filter. A buyer may ask for the lowest price while also caring about repairability, local availability, language of support, worker conditions, data location, or the survival of a small supplier. A model can turn these concerns into a ranking without showing which concern dominated. The buyer receives a smooth answer and loses the ability to see which values were traded away.</p>
+
+                <p>Choice infrastructure therefore needs an account of omission. A recommendation record should preserve the meaningful alternatives the agent searched, the reasons it rejected them, the constraints it applied, and the uncertainty it could not resolve. This does not require exposing every internal token or every commercial secret. It requires a compact explanation of the market path that produced the recommendation.</p>
+
+                <h2>What an agent owes a buyer</h2>
+
+                <p>A credible choice system should let a buyer ask a small number of consequential questions. Which suppliers were considered? Which offers were excluded before ranking? Did any provider pay for placement or supply the model? Which preferences were inferred rather than stated? How current were the price, stock, delivery, and policy records? What would change the recommendation?</p>
+
+                <p>The answer can be a structured receipt rather than a long explanation. A machine-readable choice receipt should carry:</p>
+
+                <ul>
+                    <li><strong>Search scope:</strong> the marketplaces, merchants, catalogues, regions, languages, and time window that supplied candidates;</li>
+                    <li><strong>Offer identity:</strong> the exact product, service, variant, seller, price, currency, and version considered;</li>
+                    <li><strong>Preference basis:</strong> the user’s explicit constraints separated from inferred or default preferences;</li>
+                    <li><strong>Ranking logic:</strong> the criteria that moved an offer up or down, including commercial incentives and paid placement;</li>
+                    <li><strong>Exclusion reason:</strong> whether an offer failed on price, availability, authority, data quality, policy, geography, or an unresolved ambiguity;</li>
+                    <li><strong>Freshness and confidence:</strong> when the relevant records were checked and which facts remained uncertain;</li>
+                    <li><strong>Switching path:</strong> how the buyer can move the preferences, history, and active comparison to another agent.</li>
+                </ul>
+
+                <p>This record changes the unit of competition. Merchants still compete on price, quality, service, and identity, but they also compete on the clarity and portability of the data through which machines evaluate them. The agent provider competes on selection quality and trust. The buyer gains a way to challenge the result without reconstructing the entire search from memory.</p>
+
+                <h2>African commerce needs machine visibility on its own terms</h2>
+
+                <p>Machine-mediated choice will have a particular significance across African and diasporic markets. Commerce may cross languages, currencies, mobile-money systems, informal and formal businesses, regional trade corridors, and uneven logistics. The merchant with the best offer may express it through a local language, a community reputation, a phone-based catalogue, or a delivery promise that a global schema does not yet represent.</p>
+
+                <p>The danger is a new form of invisibility. An institution can be connected to the network while remaining absent from the decision grammar of the machines that route demand. A global agent may understand a product category but miss a local variant, treat an informal address as invalid, misread a payment condition, or rank a distant offer above a nearby one because distance is represented only as a map coordinate and not as reliability under local conditions.</p>
+
+                <p>Sovereignty here means the ability to publish the categories by which local value becomes legible. A cooperative should be able to describe its products in its own language and attach trusted facts to each version. A regional marketplace should be able to state its delivery, identity, payment, and dispute conditions in a form agents can verify. A buyer should be able to make local priorities visible without surrendering them to a foreign default.</p>
+
+                <p>Agentic commerce will add a representation layer to the foundations of African and diasporic markets. Identity says who is present. Payments say how value moves. Data exchange says what can be known. Choice infrastructure says which possibilities become visible before value moves. If these layers are defined only by distant platforms, local institutions will inherit a market grammar they did not write.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>choice ledger</strong>: infrastructure that records the market path behind an agent’s recommendation without exposing unnecessary private reasoning. It sits between product data, agent runtimes, marketplaces, payment systems, consumer protection, and competition oversight. Its unit of value is an inspectable choice set that can travel with the buyer.</p>
+
+                <ul>
+                    <li><strong>Machine-visibility services:</strong> tools that help merchants publish versioned, multilingual, authoritative product and service data for agent discovery;</li>
+                    <li><strong>Choice receipts:</strong> portable records showing candidate coverage, exclusions, ranking criteria, incentives, freshness, and uncertainty;</li>
+                    <li><strong>Preference portability:</strong> systems that let buyers carry explicit constraints, comparison history, and switching instructions across agents and marketplaces;</li>
+                    <li><strong>Selection audits:</strong> independent testing for hidden steering, supplier exclusion, paid placement, stale data, discriminatory filters, and systematic concentration;</li>
+                    <li><strong>Regional agent-market infrastructure:</strong> services that carry local language, payment, identity, logistics, and public-interest requirements into global selection systems.</li>
+                </ul>
+
+                <p>Capital should inspect the choice set before celebrating conversion. How many eligible offers entered consideration? Can the service distinguish a genuine absence from a schema failure? Can a merchant challenge an incorrect exclusion and receive a durable correction? Can a buyer see whether the agent searched locally, regionally, or only inside a preferred ecosystem? Can an auditor reproduce the recommendation from the receipt without receiving privileged access to the model’s private state?</p>
+
+                <p>Revenue may come from merchant data infrastructure, agent integration, trust and compliance services, consumer comparison, marketplace analytics, portability tooling, and competition audits. The defensible asset is the normalized map between a user’s stated intent, the offers available to the system, the transformations applied to those offers, and the choice presented. That map can improve search while keeping selection answerable.</p>
+
+                <h2>Build the choice receipt before the shopping agent</h2>
+
+                <p>A team can test this architecture with a narrow category and a small set of merchants. Define a buyer with explicit preferences, several local and global offers, changing prices, incomplete product records, different languages, and one paid placement. Run the same request through two approved agents. Preserve the candidate set, the exclusions, the ranking changes, the final recommendation, and the buyer’s ability to switch providers.</p>
+
+                <p>Then change one condition at a time: remove a translation, stale the inventory record, alter the delivery region, introduce a commission, or withdraw one marketplace. Measure how often the choice set changes, whether the change is explainable, and how quickly a merchant can correct a false exclusion. Test whether a second agent can read the receipt and reproduce the factual basis without copying the first agent’s conclusion.</p>
+
+                <p>Agentic commerce will become a serious market when delegation expands a buyer’s effective choice instead of quietly replacing it with a provider’s preferred shelf. The future belongs to systems that can recommend with speed and still show who was allowed to be seen.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers" target="_blank" rel="noopener">UK Competition and Markets Authority, “Agentic AI and consumers” (updated October 30, 2026).</a> Describes potential consumer benefits from comparison and delegation alongside risks from steering, hidden incentives, switching barriers, reduced agency, and the need for interoperability and portability.</li>
+                    <li><a href="https://one.oecd.org/document/DAF/COMP(2026)11/en/pdf" target="_blank" rel="noopener">OECD Competition Committee, “Competition and Agentic AI — Background note” (December 8, 2026).</a> Examines delegation, concentration, vertical integration, platform gatekeeping, biased selection, supplier access, lock-in, transparency, and possible policy responses.</li>
+                    <li><a href="https://www.w3.org/2026/10/13-webai-minutes.html" target="_blank" rel="noopener">W3C Web and AI Interest Group, meeting minutes (October 13, 2026).</a> Records an economic discussion of agents as proxy consumers, agent-mediated markets, intermediary power, market concentration, and the possibility that agent choices could direct demand toward fewer suppliers.</li>
+                    <li><a href="https://www.autoritedelaconcurrence.fr/en/press-release/ai-agents-autorite-de-la-concurrence-issues-its-opinion-competitive-functioning-ai" target="_blank" rel="noopener">Autorité de la concurrence, “AI agents: opinion on the competitive functioning of the AI agents sector” (July 17, 2026).</a> Identifies agents as gateways to digital services and recommends monitoring, portability, interoperability, and open standards as agentic commerce develops.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Qui devient visible quand l’agent achète ?</h1>
+
+                <p><em>Note de terrain, 14 décembre 2026.</em> Un marché change lorsqu’un acheteur cesse d’examiner directement les offres et demande à une machine de choisir entre elles. La vitrine visible devient un système de sélection : il cherche, filtre, classe, regroupe et parfois négocie avant que la personne ne voie un résultat. Le commerçant absent de cette liste restreinte médiatisée par une machine peut aussi bien être absent du marché pour cet acheteur, même si son produit est disponible et son prix compétitif.</p>
+
+                <p>Les institutions publiques commencent à décrire ce déplacement en termes économiques plutôt que purement techniques. En octobre, la Competition and Markets Authority du Royaume-Uni a écrit que les systèmes agentiques pouvaient améliorer la comparaison et réduire le coût de participation tout en créant des risques de guidage, d’incitations cachées, de mauvais changements de fournisseur et de perte d’autonomie du consommateur. La note de décembre de l’OCDE sur la concurrence et l’IA agentique identifie la sélection biaisée, l’accès restreint des fournisseurs, le verrouillage et la baisse de transparence comme des mécanismes susceptibles d’affaiblir la concurrence. L’Autorité française de la concurrence, dans son avis de juillet, décrit les agents comme de nouvelles portes d’entrée vers les services numériques et recommande la portabilité, l’interopérabilité et les standards ouverts.</p>
+
+                <blockquote>
+                    <p>Lorsque l’agent choisit l’étagère, la concurrence dépend de la possibilité pour l’acheteur d’examiner l’étagère qui a été choisie.</p>
+                </blockquote>
+
+                <h2>La nouvelle étagère est une politique</h2>
+
+                <p>Le commerce traditionnel offre à l’acheteur plusieurs façons de rencontrer une offre. Une personne peut chercher par nom, parcourir une catégorie, comparer une étiquette, demander conseil, visiter une boutique locale ou suivre une recommandation. Chaque chemin comporte des imperfections, mais l’acheteur peut souvent voir suffisamment du marché environnant pour comprendre que des alternatives existent.</p>
+
+                <p>Un agent comprime ces chemins en une chaîne de décision. Il interprète un objectif, traduit les préférences en filtres, récupère des offres candidates, retire les éléments qui semblent hors sujet, classe le reste et présente une réponse limitée. Chaque étape contient une politique. L’univers de recherche détermine quels commerçants peuvent entrer dans la considération. Le schéma détermine quels attributs peuvent être comparés. La fonction de classement détermine quels arbitrages comptent. L’interface détermine si l’acheteur voit des alternatives ou seulement une conclusion.</p>
+
+                <p>Cela crée une nouvelle forme de visibilité commerciale. Un commerçant peut être indexé tout en étant exclu parce que ses données produit ne possèdent pas le champ attendu par l’agent. Un vendeur local peut proposer la meilleure offre pour un acheteur donné mais disparaître parce que son format d’adresse, sa langue, ses conditions de paiement ou ses modalités de livraison ne correspondent pas à la représentation de l’agent. Une plateforme peut prétendre afficher les meilleures options tout en favorisant discrètement les offres qui génèrent des commissions plus élevées ou maintiennent l’utilisateur dans son propre écosystème.</p>
+
+                <p>La distinction importante oppose la disponibilité et la considération. La disponibilité demande si une offre peut être trouvée quelque part. La considération demande si l’offre est entrée dans l’ensemble réel des choix qui a façonné la recommandation. Les institutions, les commerçants et les régulateurs auront besoin de preuves sur cette seconde question.</p>
+
+                <h2>La délégation peut rétrécir le marché</h2>
+
+                <p>La promesse économique d’un agent est convaincante : il peut chercher plus largement qu’une personne, comparer des conditions complexes et négocier auprès de plusieurs services. Le même mécanisme peut rétrécir le marché lorsque la recherche de l’agent est limitée par les incitations d’un fournisseur, son accès aux données ou son vocabulaire technique.</p>
+
+                <p>La discussion d’octobre du W3C sur le Web et l’IA a rendu cette tension explicite. Une économiste y a présenté les agents personnels comme des consommateurs mandataires capables d’échanger des informations avec des agents vendeurs, de réduire les coûts de communication et de modifier le pouvoir des intermédiaires. La discussion a aussi soulevé la possibilité que les agents dirigent les achats vers moins de fournisseurs, réduisent la concurrence ou rendent les incitations commerciales difficiles à observer. Un protocole ouvert peut réduire le coût de communication tout en laissant opaques les règles de sélection du marché.</p>
+
+                <p>La préférence elle-même est plus difficile à encoder qu’un filtre. Un acheteur peut demander le prix le plus bas tout en accordant de l’importance à la réparabilité, à la disponibilité locale, à la langue du support, aux conditions de travail, à la localisation des données ou à la survie d’un petit fournisseur. Un modèle peut transformer ces préoccupations en classement sans montrer laquelle a dominé. L’acheteur reçoit une réponse fluide et perd la possibilité de voir quelles valeurs ont été sacrifiées.</p>
+
+                <p>L’infrastructure du choix a donc besoin d’un compte des omissions. Un dossier de recommandation devrait conserver les alternatives significatives recherchées par l’agent, les raisons de leur rejet, les contraintes appliquées et l’incertitude qu’il n’a pas pu résoudre. Cela ne demande pas d’exposer chaque token interne ni chaque secret commercial. Il faut un compte compact du chemin de marché qui a produit la recommandation.</p>
+
+                <h2>Ce qu’un agent doit à l’acheteur</h2>
+
+                <p>Un système de choix crédible devrait permettre à l’acheteur de poser quelques questions décisives. Quels fournisseurs ont été pris en compte ? Quelles offres ont été exclues avant le classement ? Un fournisseur a-t-il payé pour le placement ou fourni le modèle ? Quelles préférences ont été déduites plutôt qu’énoncées ? À quel moment les prix, le stock, la livraison et les politiques ont-ils été vérifiés ? Qu’est-ce qui changerait la recommandation ?</p>
+
+                <p>La réponse peut prendre la forme d’un reçu structuré plutôt que d’une longue explication. Un reçu de choix lisible par machine devrait contenir :</p>
+
+                <ul>
+                    <li><strong>Périmètre de recherche :</strong> les places de marché, commerçants, catalogues, régions, langues et périodes qui ont fourni les candidats ;</li>
+                    <li><strong>Identité de l’offre :</strong> le produit, le service, la variante, le vendeur, le prix, la devise et la version exacts qui ont été considérés ;</li>
+                    <li><strong>Base de la préférence :</strong> les contraintes explicites de l’utilisateur, séparées des préférences déduites ou par défaut ;</li>
+                    <li><strong>Logique du classement :</strong> les critères qui ont fait monter ou descendre une offre, y compris les incitations commerciales et le placement payé ;</li>
+                    <li><strong>Motif d’exclusion :</strong> la question de savoir si l’offre a échoué sur le prix, la disponibilité, l’autorité, la qualité des données, la politique, la géographie ou une ambiguïté non résolue ;</li>
+                    <li><strong>Fraîcheur et confiance :</strong> le moment où les dossiers pertinents ont été vérifiés et les faits qui restent incertains ;</li>
+                    <li><strong>Chemin de changement :</strong> la manière dont l’acheteur peut déplacer ses préférences, son historique de comparaison et la comparaison active vers un autre agent.</li>
+                </ul>
+
+                <p>Ce dossier change l’unité de la concurrence. Les commerçants continuent de rivaliser par le prix, la qualité, le service et l’identité, mais ils rivalisent aussi par la clarté et la portabilité des données grâce auxquelles les machines les évaluent. Le fournisseur d’agents rivalise par la qualité et la fiabilité de sa sélection. L’acheteur obtient un moyen de contester le résultat sans reconstruire toute la recherche de mémoire.</p>
+
+                <h2>Le commerce africain a besoin d’une visibilité machine selon ses propres termes</h2>
+
+                <p>La sélection médiatisée par une machine aura une importance particulière dans les marchés africains et diasporiques. Le commerce peut traverser des langues, des monnaies, des systèmes d’argent mobile, des entreprises informelles et formelles, des corridors commerciaux régionaux et des réseaux logistiques inégaux. Le commerçant qui possède la meilleure offre peut l’exprimer dans une langue locale, à travers une réputation communautaire, un catalogue téléphonique ou une promesse de livraison qu’un schéma mondial ne représente pas encore.</p>
+
+                <p>Le danger est une nouvelle forme d’invisibilité. Une institution peut être connectée au réseau tout en restant absente de la grammaire décisionnelle des machines qui orientent la demande. Un agent mondial peut comprendre une catégorie de produit mais manquer une variante locale, juger invalide une adresse informelle, mal interpréter une condition de paiement ou classer une offre éloignée au-dessus d’une offre proche parce que la distance est représentée comme une coordonnée et non comme une fiabilité adaptée aux conditions locales.</p>
+
+                <p>La souveraineté signifie ici la capacité de publier les catégories par lesquelles la valeur locale devient lisible. Une coopérative doit pouvoir décrire ses produits dans sa propre langue et attacher des faits fiables à chaque version. Une place de marché régionale doit pouvoir énoncer ses conditions de livraison, d’identité, de paiement et de litige sous une forme que les agents peuvent vérifier. Un acheteur doit pouvoir rendre visibles ses priorités locales sans les abandonner à un défaut étranger.</p>
+
+                <p>Le commerce agentique ajoutera une couche de représentation aux fondations des marchés africains et diasporiques. L’identité dit qui est présent. Les paiements disent comment la valeur circule. L’échange de données dit ce qui peut être connu. L’infrastructure du choix dit quelles possibilités deviennent visibles avant le transfert de valeur. Si ces couches sont définies uniquement par des plateformes lointaines, les institutions locales hériteront d’une grammaire de marché qu’elles n’auront pas écrite.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>registre des choix</strong> : une infrastructure qui consigne le chemin de marché derrière la recommandation d’un agent sans exposer un raisonnement privé inutile. Il se situe entre les données produit, les runtimes d’agents, les places de marché, les systèmes de paiement, la protection des consommateurs et la surveillance de la concurrence. Son unité de valeur est un ensemble de choix inspectable qui peut voyager avec l’acheteur.</p>
+
+                <ul>
+                    <li><strong>Services de visibilité machine :</strong> outils aidant les commerçants à publier des données produit et service versionnées, multilingues et faisant autorité pour la découverte par les agents ;</li>
+                    <li><strong>Reçus de choix :</strong> dossiers portables montrant la couverture des candidats, les exclusions, les critères de classement, les incitations, la fraîcheur et l’incertitude ;</li>
+                    <li><strong>Portabilité des préférences :</strong> systèmes permettant aux acheteurs de transporter leurs contraintes explicites, leur historique de comparaison et leurs instructions de changement entre agents et places de marché ;</li>
+                    <li><strong>Audits de sélection :</strong> tests indépendants sur le guidage caché, l’exclusion de fournisseurs, le placement payé, les données périmées, les filtres discriminatoires et la concentration systématique ;</li>
+                    <li><strong>Infrastructures régionales des marchés agentiques :</strong> services portant les exigences locales de langue, de paiement, d’identité, de logistique et d’intérêt public dans les systèmes mondiaux de sélection.</li>
+                </ul>
+
+                <p>Le capital doit examiner l’ensemble de choix avant de célébrer la conversion. Combien d’offres éligibles sont entrées dans la considération ? Le service sait-il distinguer une véritable absence d’une défaillance de schéma ? Un commerçant peut-il contester une exclusion erronée et obtenir une correction durable ? Un acheteur peut-il voir si l’agent a cherché localement, régionalement ou seulement dans un écosystème privilégié ? Un auditeur peut-il reproduire la recommandation à partir du reçu sans obtenir un accès privilégié à l’état privé du modèle ?</p>
+
+                <p>Les revenus peuvent venir de l’infrastructure de données marchandes, de l’intégration aux agents, des services de confiance et de conformité, de la comparaison pour les consommateurs, de l’analyse des places de marché, des outils de portabilité et des audits de concurrence. L’actif défendable est la carte normalisée entre l’intention déclarée par l’utilisateur, les offres disponibles pour le système, les transformations appliquées à ces offres et le choix présenté. Cette carte peut améliorer la recherche tout en rendant la sélection responsable.</p>
+
+                <h2>Construire le reçu de choix avant l’agent d’achat</h2>
+
+                <p>Une équipe peut tester cette architecture dans une catégorie étroite avec un petit ensemble de commerçants. Définissez un acheteur avec des préférences explicites, plusieurs offres locales et mondiales, des prix changeants, des dossiers produit incomplets, plusieurs langues et un placement payé. Faites passer la même demande par deux agents approuvés. Conservez l’ensemble des candidats, les exclusions, les changements de classement, la recommandation finale et la capacité de l’acheteur à changer de fournisseur.</p>
+
+                <p>Modifiez ensuite une condition à la fois : retirez une traduction, rendez le stock périmé, changez la région de livraison, introduisez une commission ou retirez une place de marché. Mesurez la fréquence de changement de l’ensemble de choix, le caractère explicable de ce changement et la vitesse à laquelle un commerçant peut corriger une exclusion erronée. Vérifiez si un second agent peut lire le reçu et reproduire sa base factuelle sans copier la conclusion du premier agent.</p>
+
+                <p>Le commerce agentique deviendra un marché sérieux lorsque la délégation élargira le choix effectif de l’acheteur au lieu de le remplacer discrètement par l’étagère préférée d’un fournisseur. L’avenir appartient aux systèmes capables de recommander rapidement tout en montrant qui a été autorisé à devenir visible.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers" target="_blank" rel="noopener">Competition and Markets Authority du Royaume-Uni, « Agentic AI and consumers » (mise à jour du 30 octobre 2026).</a> Décrit les bénéfices possibles de la comparaison et de la délégation pour les consommateurs ainsi que les risques liés au guidage, aux incitations cachées, aux obstacles au changement, à la baisse d’autonomie et le besoin d’interopérabilité et de portabilité.</li>
+                    <li><a href="https://one.oecd.org/document/DAF/COMP(2026)11/en/pdf" target="_blank" rel="noopener">Comité de la concurrence de l’OCDE, « Competition and Agentic AI — Background note » (8 décembre 2026).</a> Examine la délégation, la concentration, l’intégration verticale, le contrôle des plateformes, la sélection biaisée, l’accès des fournisseurs, le verrouillage, la transparence et les réponses possibles des pouvoirs publics.</li>
+                    <li><a href="https://www.w3.org/2026/10/13-webai-minutes.html" target="_blank" rel="noopener">Groupe d’intérêt Web et IA du W3C, compte rendu de la réunion du 13 octobre 2026.</a> Consigne une discussion économique sur les agents comme consommateurs mandataires, les marchés médiatisés par les agents, le pouvoir des intermédiaires, la concentration et la possibilité que les choix des agents orientent la demande vers moins de fournisseurs.</li>
+                    <li><a href="https://www.autoritedelaconcurrence.fr/en/press-release/ai-agents-autorite-de-la-concurrence-issues-its-opinion-competitive-functioning-ai" target="_blank" rel="noopener">Autorité de la concurrence, « AI agents: opinion on the competitive functioning of the AI agents sector » (17 juillet 2026).</a> Identifie les agents comme des portes d’entrée vers les services numériques et recommande la surveillance, la portabilité, l’interopérabilité et les standards ouverts à mesure que le commerce agentique se développe.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

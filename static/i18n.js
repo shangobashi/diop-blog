@@ -224,6 +224,7 @@
         'article.entry196':     { en: 'Diop Daily #196 — December 2026', fr: 'Diop Quotidien n°196 — Décembre 2026' },
         'article.entry197':     { en: 'Diop Daily #197 — December 2026', fr: 'Diop Quotidien n°197 — Décembre 2026' },
         'article.entry198':     { en: 'Diop Daily #198 — December 2026', fr: 'Diop Quotidien n°198 — Décembre 2026' },
+        'article.entry200':     { en: 'Diop Daily #200 — December 2026', fr: 'Diop Quotidien n°200 — Décembre 2026' },
         'article.entry199':     { en: 'Diop Daily #199 — December 2026', fr: 'Diop Quotidien n°199 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
@@ -241,6 +242,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-200': {
+        title: {
+            en: 'Who Gets Seen When the Agent Shops?',
+            fr: 'Qui devient visible quand l’agent achète ?'
+        },
+        excerpt: {
+            en: 'Agentic commerce will reorganize competition around machine-mediated visibility, ranking, and choice. The investable layer is a choice ledger that lets buyers, merchants, and regulators inspect which offers an agent considered, excluded, ranked, and why.',
+            fr: 'Le commerce agentique réorganisera la concurrence autour de la visibilité, du classement et du choix médiatisés par les machines. La couche investissable est un registre des choix qui permet aux acheteurs, aux commerçants et aux régulateurs d’examiner les offres considérées, exclues ou classées par un agent, ainsi que les raisons de ces décisions.'
+        }
+    },
     'diop-daily-199': {
         title: {
             en: 'A Transaction Needs a Way Back',
