@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Handoff Has an Accent — Diop Research</title>
+    <meta name="description" content="Multi-agent systems increasingly cross languages, runtimes, and institutional vocabularies. The investable layer is a semantic handoff plane that carries intent, authority, uncertainty, and local meaning across agent boundaries."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry201">Diop Daily #201 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 15, 2026</time>
+                    <span>·</span>
+                    <span data-rt="10">10 min read</span>
+                    <span>·</span>
+                    <span>semantic handoffs · multilingual systems · agent infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Handoff Has an Accent</h1>
+
+                <p><em>Field note, December 15, 2026.</em> A multi-agent system can speak a shared protocol and still misunderstand the institution on the other side. The loss often enters at the handoff: a legal term becomes a general category, a local obligation becomes a convenience preference, a warning becomes a neutral description, or a permission is translated without its limits. The message arrives. Its meaning has changed.</p>
+
+                <p>Recent public work shows the agent stack moving toward more explicit coordination. Google’s December release of ADK for Kotlin 2.0 adds graph-based workflows, typed nodes, retries, resumability, and human review checkpoints. Google’s cross-language A2A example connects a Python extraction agent to a Go validation agent through Agent Cards, typed message parts, task states, and a manual-review path. NIST’s October design tenets for agent identity add the authority dimension: agents should be distinctly identified, linked to the initiating principal, restricted through attenuated delegation, and granted short-lived, revocable access.</p>
+
+                <blockquote>
+                    <p>A protocol can carry a message across a boundary; a handoff must carry the conditions that make the message true.</p>
+                </blockquote>
+
+                <h2>Translation is a control problem</h2>
+
+                <p>Software teams often treat translation as a presentation task. A string moves from one language to another, a user reads the result, and the system continues. Agentic workflows make the deeper problem visible because the translated object is frequently an instruction, a classification, a policy, or a decision about what may happen next.</p>
+
+                <p>Consider a simple case. One agent receives a document in French, extracts an obligation, and passes the result to a validation service written by another team. The first system may render <em>doit être conservé</em> as “must be retained.” The second system needs to know whether retention means storage, legal preservation, or physical custody; which object is covered; when the obligation begins; who is responsible; and what evidence counts as compliance. A fluent sentence can conceal an incomplete contract.</p>
+
+                <p>The same risk appears without a change of language. Teams use different definitions for “approved,” “urgent,” “public,” “verified,” or “complete.” A graph can route a case correctly according to its node labels while the institutions operating those nodes attach different obligations to the labels. The system has achieved syntactic interoperability and lost institutional interoperability.</p>
+
+                <p>A safe handoff therefore needs a semantic envelope around the payload. The envelope should distinguish the words that describe an object from the authority that makes the description actionable. It should carry the origin of a claim, its scope, its confidence, its expiry, and the conditions under which a receiving agent may reinterpret it.</p>
+
+                <h2>The graph needs a memory of meaning</h2>
+
+                <p>Graph-based workflows are valuable because they place some control outside the model’s improvisation. A typed node can accept a defined input, apply deterministic logic, call an agent, pause for review, or send a result to a known next step. A workflow graph makes the route inspectable.</p>
+
+                <p>The graph still requires a record of what each edge means. A transition from extraction to validation changes responsibility as data moves. The receiving node may be allowed to check a claim but not rewrite the source document. It may convert a phrase into a structured field but must preserve the original wording. It may request a human review when a term has several valid interpretations.</p>
+
+                <p>That record should travel with the case rather than remain in the private logs of the sending service. A downstream operator needs to distinguish an uncertainty inherited from the source from an uncertainty introduced by translation. A reviewer needs to know whether a model selected a term, a deterministic mapping selected it, or a person approved it. A later correction should update the active interpretation while leaving the earlier handoff available for audit. These details turn a chain of agent calls into a chain of accountable decisions.</p>
+
+                <p>The handoff record should make those rules explicit:</p>
+
+                <ul>
+                    <li><strong>Source meaning:</strong> the original text, signal, measurement, or event from which the claim was derived;</li>
+                    <li><strong>Semantic interpretation:</strong> the structured meaning assigned by the sending agent, with the vocabulary or ontology used;</li>
+                    <li><strong>Authority and scope:</strong> who authorized the interpretation and which decisions the receiver may make from it;</li>
+                    <li><strong>Uncertainty:</strong> ambiguity, missing context, translation confidence, conflicting records, and unresolved alternatives;</li>
+                    <li><strong>Time boundary:</strong> the period during which the claim, permission, or classification remains valid;</li>
+                    <li><strong>Correction path:</strong> the actor and evidence required to amend the interpretation without erasing the original event.</li>
+                </ul>
+
+                <p>This is a small addition to a message and a large addition to institutional memory. Without it, each receiving agent must reconstruct context from the payload and its own assumptions. That reconstruction may produce a plausible answer while silently changing the burden of proof, the responsible party, or the available remedy.</p>
+
+                <p>The receiving system should be able to say, “I can use this claim for classification, but I cannot use it to authorize payment,” or, “I can continue with the translated summary, but a person must inspect the original clause.” Such bounded statements are evidence of a working boundary. They make refusal, escalation, and correction part of the interface rather than signs of an unexpected failure.</p>
+
+                <h2>Language is part of authority</h2>
+
+                <p>When an institution’s language is treated as a decorative layer, its categories are usually defined elsewhere. A translation system may be able to produce an equivalent sentence while failing to preserve the distinction that governs action. This matters for public administration, contracts, health information, commerce, education, and any workflow in which a classification changes a person’s rights or an organization’s obligations.</p>
+
+                <p>NIST’s identity guidance gives a useful boundary condition. The agent that acts must be distinguishable from the human or service account behind it. Delegated authority must narrow as it moves downstream. Authorization should be short-lived, dynamic, and revocable. Those rules apply to meaning as well as credentials. If an agent changes the scope of a translated instruction, the receiver needs evidence of who made the change and under what authority.</p>
+
+                <p>This is especially important across African and diasporic systems. A regional institution may operate across French, English, Arabic, Portuguese, Wolof, Amharic, Hausa, Yoruba, Kiswahili, or a local legal and commercial vocabulary that does not map neatly onto a global schema. The issue is not that one language lacks technical capability. The issue is that the machine may treat a locally precise category as an inconvenient variation of a category designed elsewhere.</p>
+
+                <p>Sovereignty means retaining the power to define the concepts by which an institution can be recognized and governed. A cooperative should be able to state what counts as a member, a delivery promise, a dispute, or a verified record in terms that its own operators can inspect. A public service should be able to carry a local administrative category into a wider agent protocol without surrendering the category’s history. A language becomes infrastructure when its distinctions survive the systems that route decisions.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>semantic handoff plane</strong>: infrastructure that carries intent, authority, uncertainty, provenance, and local vocabulary between agents, tools, and institutions. It sits above message transport and below workflow outcomes. Its unit of value is a handoff that another approved system can interpret, challenge, resume, and correct without guessing what the first system meant.</p>
+
+                <ul>
+                    <li><strong>Semantic contract registries:</strong> versioned vocabularies that bind terms to definitions, jurisdictions, evidence requirements, and allowed transformations;</li>
+                    <li><strong>Multilingual agent adapters:</strong> services that preserve domain distinctions across languages while exposing the original wording and interpretation path;</li>
+                    <li><strong>Authority-carrying messages:</strong> envelopes that bind a claim or instruction to an initiating principal, a scope, an expiry, and a revocation route;</li>
+                    <li><strong>Handoff test suites:</strong> evaluations that compare meaning, permissions, uncertainty, and correction behaviour across models, languages, and runtimes;</li>
+                    <li><strong>Regional semantic operators:</strong> institutions that maintain local ontologies, terminology, translation evidence, and human review capacity for public and commercial systems.</li>
+                </ul>
+
+                <p>Capital should inspect the boundary rather than count the number of connected agents. Can a receiving system show the original expression and the structured interpretation side by side? Can it identify the vocabulary version used at the time? Can it reject a handoff when a permission has expired or a term is outside its jurisdiction? Can a local operator correct a translation while preserving the previous interpretation and the reason for the change? Can a second runtime reproduce the same decision boundary without importing the first vendor’s hidden assumptions?</p>
+
+                <p>Revenue can come from compliance infrastructure, localization, workflow integration, model evaluation, public-sector deployment, language data stewardship, and agent security. The defensible asset is the evidence linking expression to meaning and meaning to authority. That evidence makes multilingual systems testable. It also gives smaller institutions a way to participate in interoperable markets without accepting every foreign category as a neutral technical default.</p>
+
+                <h2>Test the meaning at the edge</h2>
+
+                <p>A serious team can test this architecture with a narrow workflow that crosses two languages and two runtimes. Choose a domain term whose interpretation changes the next action. Give one agent the source record, a vocabulary version, and a bounded authority. Send the handoff to a second agent implemented in another language or framework. Require the receiver to expose its interpretation, uncertainty, permitted actions, and correction route before it proceeds.</p>
+
+                <p>Then vary one condition at a time: translate the source into a regional language, remove a contextual sentence, change the vocabulary version, let the authorization expire, introduce a conflicting record, or route the case to human review. Measure semantic agreement, authority preservation, false certainty, time to correction, and the amount of original evidence retained. A system that passes the happy path while losing the governing distinction has failed at the boundary that matters.</p>
+
+                <p>The agentic future will be built from handoffs. Its reliability will depend on whether those handoffs carry the history of meaning across technical and linguistic borders. Every institution should be able to hear its own categories when the machine speaks on its behalf.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener">Google Developers Blog, “Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM” (December 9, 2026).</a> Describes typed graph nodes, deterministic routing, retries, resumability, streaming, and human approval checkpoints for production agent workflows.</li>
+                    <li><a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener">NIST, “Design Tenets for Agent Identity Management Systems” (October 27, 2026).</a> Sets out distinct agent identification, linked delegation with attenuation, least or zero standing privilege, and short-lived dynamic authorization as design tenets.</li>
+                    <li><a href="https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/" target="_blank" rel="noopener">Google Developers Blog, “Build Cross-Language Multi-Agent Team with Google’s Agent Development Kit and A2A” (June 22, 2026).</a> Demonstrates Python and Go agents coordinating through Agent Cards, typed message parts, task states, shared session state, and a manual-review fallback.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le transfert a un accent</h1>
+
+                <p><em>Note de terrain, 15 décembre 2026.</em> Un système multi-agents peut parler un protocole partagé tout en comprenant mal l’institution qui se trouve de l’autre côté. La perte apparaît souvent au moment du transfert : un terme juridique devient une catégorie générale, une obligation locale devient une simple préférence, un avertissement devient une description neutre ou une permission est traduite sans ses limites. Le message arrive. Son sens a changé.</p>
+
+                <p>Les travaux publics récents montrent que la pile agentique s’oriente vers une coordination plus explicite. La version ADK for Kotlin 2.0 publiée par Google en décembre ajoute des workflows fondés sur des graphes, des nœuds typés, des reprises après erreur, la reprise d’exécution et des points de contrôle humains. L’exemple multi-langage de Google avec A2A relie un agent d’extraction en Python à un agent de validation en Go au moyen de fiches d’agents, de parties de messages typées, d’états de tâches et d’un chemin de revue manuelle. Les principes de conception publiés par le NIST en octobre ajoutent la dimension de l’autorité : les agents doivent être identifiés séparément, reliés au principal qui a lancé l’action, limités par une délégation qui se resserre et dotés d’un accès bref et révocable.</p>
+
+                <blockquote>
+                    <p>Un protocole peut porter un message au-delà d’une frontière ; un transfert doit porter les conditions qui rendent ce message vrai.</p>
+                </blockquote>
+
+                <h2>La traduction est un problème de contrôle</h2>
+
+                <p>Les équipes logicielles traitent souvent la traduction comme une tâche de présentation. Une chaîne passe d’une langue à une autre, une personne lit le résultat et le système continue. Les workflows agentiques rendent visible un problème plus profond, car l’objet traduit est souvent une instruction, une classification, une politique ou une décision sur ce qui peut se produire ensuite.</p>
+
+                <p>Imaginons un cas simple. Un agent reçoit un document en français, en extrait une obligation et transmet le résultat à un service de validation écrit par une autre équipe. Le premier système peut rendre <em>doit être conservé</em> par « must be retained ». Le second système doit savoir si cette conservation désigne le stockage, la préservation juridique ou la garde physique ; quel objet est concerné ; quand l’obligation commence ; qui en est responsable ; et quelles preuves établissent la conformité. Une phrase fluide peut dissimuler un contrat incomplet.</p>
+
+                <p>Le même risque existe sans changement de langue. Les équipes utilisent des définitions différentes pour « approuvé », « urgent », « public », « vérifié » ou « terminé ». Un graphe peut acheminer correctement un dossier selon ses étiquettes de nœuds alors que les institutions associent des obligations différentes à ces étiquettes. Le système a atteint une interopérabilité syntaxique et perdu une interopérabilité institutionnelle.</p>
+
+                <p>Un transfert sûr a donc besoin d’une enveloppe sémantique autour de la charge utile. Cette enveloppe doit distinguer les mots qui décrivent un objet de l’autorité qui rend cette description actionnable. Elle doit porter l’origine d’une affirmation, son périmètre, sa confiance, son expiration et les conditions dans lesquelles l’agent destinataire peut la réinterpréter.</p>
+
+                <h2>Le graphe a besoin d’une mémoire du sens</h2>
+
+                <p>Les workflows fondés sur des graphes sont utiles parce qu’ils placent une partie du contrôle en dehors de l’improvisation du modèle. Un nœud typé peut accepter une entrée définie, appliquer une logique déterministe, appeler un agent, demander une revue, ou envoyer un résultat à l’étape suivante. Un graphe de workflow rend le parcours inspectable.</p>
+
+                <p>Le graphe a encore besoin d’un registre de ce que signifie chaque arête. Une transition de l’extraction vers la validation change la responsabilité au moment où les données avancent. Le nœud destinataire peut être autorisé à vérifier une affirmation sans réécrire le document source. Il peut convertir une phrase en champ structuré tout en conservant la formulation originale. Il peut demander une revue humaine lorsqu’un terme possède plusieurs interprétations valides.</p>
+
+                <p>Ce dossier doit voyager avec le cas au lieu de rester dans les journaux privés du service émetteur. Un opérateur en aval doit pouvoir distinguer une incertitude héritée de la source d’une incertitude introduite par la traduction. Un réviseur doit savoir si un modèle a choisi un terme, si une correspondance déterministe l’a choisi ou si une personne l’a approuvé. Une correction ultérieure doit mettre à jour l’interprétation active tout en laissant l’ancien transfert disponible pour l’audit. Ces détails transforment une suite d’appels d’agents en une suite de décisions responsables.</p>
+
+                <p>Le dossier du transfert devrait rendre ces règles explicites :</p>
+
+                <ul>
+                    <li><strong>Sens de la source :</strong> le texte, le signal, la mesure ou l’événement original dont l’affirmation est issue ;</li>
+                    <li><strong>Interprétation sémantique :</strong> le sens structuré attribué par l’agent émetteur, avec le vocabulaire ou l’ontologie utilisés ;</li>
+                    <li><strong>Autorité et périmètre :</strong> l’entité qui a autorisé l’interprétation et les décisions que le récepteur peut prendre à partir d’elle ;</li>
+                    <li><strong>Incertitude :</strong> ambiguïté, contexte manquant, confiance de traduction, dossiers contradictoires et alternatives non résolues ;</li>
+                    <li><strong>Limite temporelle :</strong> la période pendant laquelle l’affirmation, la permission ou la classification reste valide ;</li>
+                    <li><strong>Chemin de correction :</strong> l’acteur et les preuves nécessaires pour modifier l’interprétation sans effacer l’événement initial.</li>
+                </ul>
+
+                <p>C’est une petite addition à un message et une grande addition à la mémoire institutionnelle. Sans elle, chaque agent destinataire doit reconstruire le contexte à partir de la charge utile et de ses propres hypothèses. Cette reconstruction peut produire une réponse plausible tout en modifiant silencieusement la charge de la preuve, la partie responsable ou le recours disponible.</p>
+
+                <p>Le système destinataire doit pouvoir dire : « Je peux utiliser cette affirmation pour une classification, mais pas pour autoriser un paiement », ou : « Je peux poursuivre avec le résumé traduit, mais une personne doit examiner la clause originale. » Ces limites explicites sont la preuve d’une frontière fonctionnelle. Elles font du refus, de l’escalade et de la correction des éléments de l’interface, plutôt que les signes d’un échec inattendu.</p>
+
+                <h2>La langue fait partie de l’autorité</h2>
+
+                <p>Lorsqu’une langue institutionnelle est traitée comme une couche décorative, ses catégories sont généralement définies ailleurs. Un système de traduction peut produire une phrase équivalente tout en échouant à préserver la distinction qui gouverne l’action. Cela concerne l’administration publique, les contrats, les informations de santé, le commerce, l’éducation et tout workflow dans lequel une classification modifie les droits d’une personne ou les obligations d’une organisation.</p>
+
+                <p>Les recommandations du NIST sur l’identité fournissent ici une condition utile. L’agent qui agit doit être distinguable de l’être humain ou du compte de service qui se trouve derrière lui. L’autorité déléguée doit se réduire lorsqu’elle descend vers d’autres agents. L’autorisation doit être brève, dynamique et révocable. Ces règles concernent le sens autant que les identifiants. Si un agent modifie le périmètre d’une instruction traduite, le récepteur a besoin de preuves indiquant qui a effectué le changement et sous quelle autorité.</p>
+
+                <p>Cela compte particulièrement pour les systèmes africains et diasporiques. Une institution régionale peut fonctionner en français, en anglais, en arabe, en portugais, en wolof, en amharique, en haoussa, en yoruba, en kiswahili ou avec un vocabulaire juridique et commercial local qui ne se projette pas proprement dans un schéma mondial. Le problème n’est pas qu’une langue manque de capacité technique. Le problème est que la machine peut traiter une catégorie locale précise comme une variation gênante d’une catégorie conçue ailleurs.</p>
+
+                <p>La souveraineté signifie conserver le pouvoir de définir les concepts par lesquels une institution peut être reconnue et gouvernée. Une coopérative doit pouvoir énoncer ce qui constitue un membre, une promesse de livraison, un litige ou un dossier vérifié dans des termes que ses propres opérateurs peuvent contrôler. Un service public doit pouvoir porter une catégorie administrative locale dans un protocole agentique plus large sans abandonner son histoire. Une langue devient une infrastructure lorsque ses distinctions survivent aux systèmes qui acheminent les décisions.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>plan de transfert sémantique</strong> : une infrastructure qui porte l’intention, l’autorité, l’incertitude, la provenance et le vocabulaire local entre agents, outils et institutions. Il se situe au-dessus du transport des messages et en dessous des résultats du workflow. Son unité de valeur est un transfert qu’un autre système approuvé peut interpréter, contester, reprendre et corriger sans deviner ce que le premier système voulait dire.</p>
+
+                <ul>
+                    <li><strong>Registres de contrats sémantiques :</strong> vocabulaires versionnés qui relient les termes à des définitions, des juridictions, des exigences de preuve et des transformations autorisées ;</li>
+                    <li><strong>Adaptateurs agentiques multilingues :</strong> services qui préservent les distinctions de domaine entre les langues tout en exposant la formulation originale et le chemin d’interprétation ;</li>
+                    <li><strong>Messages porteurs d’autorité :</strong> enveloppes qui relient une affirmation ou une instruction à un principal initiateur, un périmètre, une expiration et une voie de révocation ;</li>
+                    <li><strong>Suites de tests des transferts :</strong> évaluations comparant le sens, les permissions, l’incertitude et le comportement de correction entre modèles, langues et runtimes ;</li>
+                    <li><strong>Opérateurs sémantiques régionaux :</strong> institutions qui entretiennent les ontologies locales, la terminologie, les preuves de traduction et la capacité de revue humaine pour les systèmes publics et commerciaux.</li>
+                </ul>
+
+                <p>Le capital doit examiner la frontière plutôt que compter les agents connectés. Un système destinataire peut-il montrer côte à côte l’expression originale et l’interprétation structurée ? Peut-il identifier la version du vocabulaire utilisée à ce moment-là ? Peut-il refuser un transfert lorsqu’une permission a expiré ou qu’un terme sort de sa juridiction ? Un opérateur local peut-il corriger une traduction en conservant l’interprétation précédente et la raison du changement ? Un second runtime peut-il reproduire la même frontière de décision sans importer les hypothèses cachées du premier fournisseur ?</p>
+
+                <p>Les revenus peuvent venir de l’infrastructure de conformité, de la localisation, de l’intégration des workflows, de l’évaluation des modèles, du déploiement public, de la gestion des données linguistiques et de la sécurité des agents. L’actif défendable est la preuve qui relie l’expression au sens, puis le sens à l’autorité. Cette preuve rend les systèmes multilingues testables. Elle donne aussi aux petites institutions un moyen de participer à des marchés interopérables sans accepter chaque catégorie étrangère comme un défaut technique neutre.</p>
+
+                <h2>Tester le sens à la frontière</h2>
+
+                <p>Une équipe sérieuse peut tester cette architecture avec un workflow étroit qui traverse deux langues et deux runtimes. Choisissez un terme de domaine dont l’interprétation modifie l’action suivante. Donnez au premier agent le dossier source, la version du vocabulaire et une autorité délimitée. Envoyez le transfert à un second agent implémenté dans une autre langue ou un autre framework. Exigez que le récepteur expose son interprétation, son incertitude, ses actions autorisées et son chemin de correction avant d’agir.</p>
+
+                <p>Faites ensuite varier une condition à la fois : traduisez la source dans une langue régionale, retirez une phrase de contexte, changez la version du vocabulaire, laissez l’autorisation expirer, introduisez un dossier contradictoire ou dirigez le cas vers une revue humaine. Mesurez l’accord sémantique, la préservation de l’autorité, la fausse certitude, le temps de correction et la quantité de preuve originale conservée. Un système qui réussit le parcours nominal tout en perdant la distinction qui gouverne l’action a échoué à la frontière qui compte.</p>
+
+                <p>L’avenir agentique sera construit à partir de transferts. Sa fiabilité dépendra de la capacité de ces transferts à porter l’histoire du sens à travers les frontières techniques et linguistiques. Chaque institution devrait pouvoir entendre ses propres catégories lorsque la machine parle en son nom.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener">Google Developers Blog, « Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM » (9 décembre 2026).</a> Décrit les nœuds typés, le routage déterministe, les reprises, la résumabilité, le streaming et les points d’approbation humaine des workflows agentiques de production.</li>
+                    <li><a href="https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems" target="_blank" rel="noopener">NIST, « Design Tenets for Agent Identity Management Systems » (27 octobre 2026).</a> Énonce l’identification distincte des agents, la délégation liée et atténuée, le privilège nul ou minimal et l’autorisation dynamique de courte durée comme principes de conception.</li>
+                    <li><a href="https://developers.googleblog.com/build-cross-language-multi-agent-team-with-google-agent-development-kit-and-a2a/" target="_blank" rel="noopener">Google Developers Blog, « Build Cross-Language Multi-Agent Team with Google’s Agent Development Kit and A2A » (22 juin 2026).</a> Montre la coordination d’agents Python et Go au moyen de fiches d’agents, de parties de messages typées, d’états de tâches, d’un état de session partagé et d’un recours à la revue manuelle.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

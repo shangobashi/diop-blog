@@ -225,6 +225,7 @@
         'article.entry197':     { en: 'Diop Daily #197 — December 2026', fr: 'Diop Quotidien n°197 — Décembre 2026' },
         'article.entry198':     { en: 'Diop Daily #198 — December 2026', fr: 'Diop Quotidien n°198 — Décembre 2026' },
         'article.entry200':     { en: 'Diop Daily #200 — December 2026', fr: 'Diop Quotidien n°200 — Décembre 2026' },
+        'article.entry201':     { en: 'Diop Daily #201 — December 2026', fr: 'Diop Quotidien n°201 — Décembre 2026' },
         'article.entry199':     { en: 'Diop Daily #199 — December 2026', fr: 'Diop Quotidien n°199 — Décembre 2026' },
         'article.entry194':     { en: 'Diop Daily #194 — December 2026', fr: 'Diop Quotidien n°194 — Décembre 2026' },
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
@@ -242,6 +243,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-201': {
+        title: {
+            en: 'The Handoff Has an Accent',
+            fr: 'Le transfert a un accent'
+        },
+        excerpt: {
+            en: 'Multi-agent systems increasingly cross languages, runtimes, and institutional vocabularies. The investable layer is a semantic handoff plane that carries intent, authority, uncertainty, and local meaning across agent boundaries.',
+            fr: 'Les systèmes multi-agents traversent de plus en plus les langues, les runtimes et les vocabulaires institutionnels. La couche investissable est un plan de transfert sémantique qui porte l’intention, l’autorité, l’incertitude et le sens local entre les frontières des agents.'
+        }
+    },
     'diop-daily-200': {
         title: {
             en: 'Who Gets Seen When the Agent Shops?',
