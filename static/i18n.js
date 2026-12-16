@@ -231,6 +231,7 @@
         'article.entry189':     { en: 'Diop Daily #189 — December 2026', fr: 'Diop Quotidien n°189 — Décembre 2026' },
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
+        'article.entry202':     { en: 'Diop Daily #202 — December 2026', fr: 'Diop Quotidien n°202 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -243,6 +244,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-202': {
+        title: {
+            en: 'Who Corrects the Dataset?',
+            fr: 'Qui corrige le jeu de données ?'
+        },
+        excerpt: {
+            en: 'AI agents inherit the quality, ownership, language, and omissions of the data beneath them. The investable layer is a data stewardship plane that gives every important dataset a purpose, custodian, correction path, and evaluation record.',
+            fr: 'Les agents IA héritent de la qualité, de la propriété, de la langue et des omissions des données qui les fondent. La couche investissable est un plan de gestion des données qui donne à chaque jeu de données important une finalité, un responsable, une voie de correction et un dossier d’évaluation.'
+        }
+    },
     'diop-daily-201': {
         title: {
             en: 'The Handoff Has an Accent',

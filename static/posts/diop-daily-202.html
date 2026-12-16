@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Who Corrects the Dataset? — Diop Research</title>
+    <meta name="description" content="AI agents inherit the quality, ownership, language, and omissions of the data beneath them. The investable layer is a data stewardship plane that gives every important dataset a purpose, custodian, correction path, and evaluation record."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry202">Diop Daily #202 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 16, 2026</time>
+                    <span>·</span>
+                    <span data-rt="10">10 min read</span>
+                    <span>·</span>
+                    <span>data stewardship · evaluation · African sovereignty</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">Who Corrects the Dataset?</h1>
+
+                <p><em>Field note, December 16, 2026.</em> An autonomous system can make a careful decision from a dataset that should never have been trusted. The failure begins before the prompt, before the tool call, and before the model chooses a response. It begins when an institution treats data as a finished input instead of a living record with an owner, a purpose, a language, a history, and a route for correction.</p>
+
+                <p>Current public work is making this hidden layer visible. UNESCO, Smart Africa, and Datawise Africa reported in December that African AI-ready data requires governance, quality standards, interoperability, stewardship, and long-term investment, with local priorities, contexts, and languages represented. Google’s December guidance on agent evaluation argues that general checks are insufficient for domain work: useful metrics must evolve from real sessions, be calibrated against human labels, and be registered as shared, read-only resources. The W3C’s October Web and AI discussions connect agentic systems to consent, accessibility, identity, trust anchors, and multilingual information retrieval. Britain’s National Cyber Security Centre adds an operational requirement: agent activity should be observable, attributable, and recorded in logs that can be trusted during an investigation.</p>
+
+                <blockquote>
+                    <p>The question beneath an intelligent system is simple: when the record is wrong, who has the authority and evidence to correct it?</p>
+                </blockquote>
+
+                <h2>Data carries a decision before the agent sees it</h2>
+
+                <p>A dataset arrives in an agent workflow carrying decisions made by many hands. Someone chose which fields to collect. Someone selected a definition. Someone removed a record as irrelevant. Someone translated a category, set a retention period, or decided that a missing value could be filled from a default. By the time a model retrieves a row, the institution has already expressed a theory of what is worth seeing.</p>
+
+                <p>This is why data quality is a political and operational property. A health registry can contain accurate values while using a category that excludes the people it should serve. A public-service corpus can be large while mixing several jurisdictions under one label. A commerce catalogue can list products while omitting the language, payment condition, repair option, or delivery constraint that determines whether an offer is usable. A model will inherit these boundaries unless the system makes them visible and testable.</p>
+
+                <p>UNESCO’s Africa discussion is valuable because it places data readiness inside an institutional ecosystem. What matters is whether data is documented, governed, accessible under legitimate conditions, interoperable across systems, and maintained for a purpose that communities can inspect. That framing changes the buyer’s question. Instead of asking whether a model can answer from a corpus, ask whether the corpus can explain why the model was allowed to answer from it.</p>
+
+                <h2>A steward is part of the system</h2>
+
+                <p>Most organizations can name a data owner in a policy document. Fewer can show what that owner can do on a Tuesday afternoon when an agent returns a harmful classification. Stewardship becomes real when a responsible actor can inspect the source, identify the affected scope, approve a correction, preserve the previous version, notify dependent systems, and measure whether the change improved the result.</p>
+
+                <p>A working stewardship record should travel with every important dataset or collection:</p>
+
+                <ul>
+                    <li><strong>Purpose:</strong> the institutional task the data is allowed to support and the decisions it must not make;</li>
+                    <li><strong>Custody:</strong> the accountable organization, named role, jurisdiction, and escalation route;</li>
+                    <li><strong>Provenance:</strong> where each material field came from, when it was collected, how it was transformed, and which version is active;</li>
+                    <li><strong>Language and context:</strong> the terms, local meanings, translation decisions, and populations represented or absent;</li>
+                    <li><strong>Quality rules:</strong> freshness, completeness, validity, conflict handling, uncertainty, and thresholds for human review;</li>
+                    <li><strong>Permission:</strong> the legal, contractual, or community basis for access, reuse, export, and deletion;</li>
+                    <li><strong>Correction:</strong> who may amend a record, what evidence is required, how prior states remain visible, and which downstream systems must be retested.</li>
+                </ul>
+
+                <p>This record forms an executable boundary around machine action, with a role that extends beyond compliance. An agent should be able to learn that a field is valid for retrieval but unsuitable for eligibility decisions, that a translation has been machine-generated and requires review, or that a record is current only inside one jurisdiction. The system’s intelligence includes its ability to stop when the data’s authority ends.</p>
+
+                <h2>Evaluation belongs close to the data</h2>
+
+                <p>Evaluation is often placed at the end of the model pipeline. A benchmark is run, a score is recorded, and a release decision follows. Domain work requires a closer loop. The evaluator must know which records matter, which mistakes carry unequal consequences, which languages change the interpretation, and which correction a subject-matter expert would accept.</p>
+
+                <p>Google’s recent evaluation guidance gives this principle a practical form. Teams should begin with an initial specification, use simulated and live sessions to discover failure patterns, choose the simplest grader that fits each check, calibrate automated judges against human labels, and count missed failures separately from false alarms. Shared metrics should be pinned and read-only so a later optimization loop cannot quietly rewrite the standard it is supposed to satisfy.</p>
+
+                <p>The implication is important: an evaluation set is part of the institution’s data asset. It contains examples of what the organization considers correct, dangerous, incomplete, culturally misaligned, or worthy of escalation. A local-language test set is therefore more than a translation benchmark. It is a record of distinctions that the institution refuses to lose when an external model or provider changes.</p>
+
+                <p>W3C’s discussion of multilingual retrieval points in the same direction. A system that answers in one language while retrieving an authoritative source in another should mark the relationship, expose the source, and preserve the difference between a translated answer and a translated record. The distinction matters when a person challenges the answer. Correction requires access to the path by which language became a decision.</p>
+
+                <h2>Correction is a sovereignty mechanism</h2>
+
+                <p>Data governance becomes intellectually serious when communities can correct the categories through which machines describe them. African institutions often work across national borders, colonial administrative vocabularies, local languages, informal records, mobile systems, and imported platforms. A global schema may provide useful interoperability while still failing to represent a local obligation, kinship relation, address, occupation, agricultural condition, or commercial practice.</p>
+
+                <p>Ownership of a model does not resolve this problem. A model can be hosted locally and still reproduce a vocabulary that local institutions cannot edit. A dataset can be stored in a national data centre and still lack a steward who can answer why a category exists or whose evidence can change it. Sovereignty appears when an institution can define its own acceptance tests, retain its own correction history, and carry its data and evaluation record to another approved runtime.</p>
+
+                <p>This is a Pan-African infrastructure question because the useful unit may be larger than one state and smaller than a global platform. A language consortium can maintain terminology and evaluation cases across borders. A health network can define which patient data may travel and which interpretations require local review. A cooperative can publish a product vocabulary that reflects its members rather than waiting for a distant marketplace to make them legible. Federation becomes practical when records, rules, and correction paths can interoperate without surrendering their owners.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>data stewardship plane</strong>: infrastructure that binds a dataset to its purpose, custodian, provenance, language context, quality rules, permissions, evaluation set, and correction route. It sits between data production, model training, retrieval, agent evaluation, and institutional decision-making. Its unit of value is a trusted correction that improves machine action while preserving the record of what changed and why.</p>
+
+                <ul>
+                    <li><strong>Stewardship registries:</strong> versioned records of owners, purposes, jurisdictions, permissions, retention, and downstream dependencies for datasets used by agents;</li>
+                    <li><strong>Correction operations:</strong> workflows for reporting, reviewing, amending, reverting, and propagating data changes across retrieval indexes, model evaluations, and live applications;</li>
+                    <li><strong>Domain evaluation libraries:</strong> expert-labelled, multilingual test sets with fixed metrics, severity weights, provenance, and controlled update procedures;</li>
+                    <li><strong>Data-quality and provenance services:</strong> tools that detect stale, conflicting, undocumented, or context-poor records before they become machine-mediated decisions;</li>
+                    <li><strong>Regional data cooperatives:</strong> institutions that maintain local-language and sector-specific data assets while exposing governed interfaces to wider agent networks.</li>
+                </ul>
+
+                <p>Capital should inspect the correction loop before counting dataset volume. Who receives a report that a record is wrong? How quickly can the steward identify every decision that depended on it? Can a correction be approved without erasing the earlier state? Are evaluation cases updated by domain experts or by an opaque optimization process? Can an institution export the record, metrics, and permissions when a provider changes? Which languages have their own acceptance tests, and who is paid to maintain them?</p>
+
+                <p>Revenue can come from regulated data operations, public-sector modernization, model evaluation, enterprise retrieval, localization, compliance, and infrastructure for data cooperatives. The defensible asset is the relationship between a record and its responsible correction. That relationship compounds because every resolved error improves the dataset, the evaluation set, the operating procedure, and the institution’s ability to choose among models.</p>
+
+                <h2>Build the correction loop before scaling the agent</h2>
+
+                <p>A serious team can begin with one consequential dataset and one narrow workflow. Name the steward. Write the permitted purpose in plain language. Record the source, version, language conditions, quality thresholds, and evidence needed for amendment. Create a test set that includes ordinary cases, missing context, conflicting records, translation ambiguity, stale information, and a clear escalation condition.</p>
+
+                <p>Then exercise the loop. Submit a correction from an operator. Trace every dependent retrieval and evaluation case. Ask the agent to act while the correction is pending. Revoke a permission. Export the record to a second runtime. Restore the earlier version and compare the resulting decision. Measure correction latency, affected-case coverage, false persistence, expert agreement, language-specific error rates, and the amount of history preserved.</p>
+
+                <p>The next generation of agent systems will be judged by the quality of the records they can inherit and repair. Intelligence becomes institutional when a community can see what the machine knows, challenge how it knows it, and change the conditions under which it acts. The decisive question is therefore not whether the dataset is large. It is whether someone can answer for it.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa" target="_blank" rel="noopener">UNESCO, Smart Africa, and Datawise Africa, “UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa” (December 4, 2026).</a> Describes the need for governance, quality standards, interoperability, stewardship, sustainable investment, African languages, and locally governed data ecosystems.</li>
+                    <li><a href="https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/" target="_blank" rel="noopener">Google Developers Blog, “Tuning evaluation metrics to your agent’s domain” (December 14, 2026).</a> Explains domain-tuned metrics, real-session failure discovery, human calibration, separate accounting for missed failures and false alarms, and read-only shared metric definitions.</li>
+                    <li><a href="https://www.w3.org/2026/10/29-webai-minutes.html" target="_blank" rel="noopener">World Wide Web Consortium, “Web &amp; AI IG — TPAC 2026” (October 29, 2026).</a> Records discussion of consent, accessibility, identity, trust anchors, multilingual retrieval, source citation, and human direction as agents become actors on the Web.</li>
+                    <li><a href="https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai" target="_blank" rel="noopener">UK National Cyber Security Centre, “Managing the cyber risk of agentic AI” (August 2026).</a> Recommends sandboxing, active oversight, observability, attribution, protected logs, and emergency shutdown for autonomous systems.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Qui corrige le jeu de données ?</h1>
+
+                <p><em>Note de terrain, 16 décembre 2026.</em> Un système autonome peut prendre une décision prudente à partir d’un jeu de données qui ne méritait jamais la confiance. L’échec commence avant le prompt, avant l’appel d’outil et avant que le modèle ne choisisse une réponse. Il commence lorsqu’une institution traite les données comme une entrée achevée au lieu d’un dossier vivant, doté d’un responsable, d’une finalité, d’une langue, d’une histoire et d’une voie de correction.</p>
+
+                <p>Les travaux publics actuels rendent cette couche cachée visible. En décembre, l’UNESCO, Smart Africa et Datawise Africa ont indiqué que les données prêtes pour l’IA en Afrique exigent une gouvernance, des normes de qualité, l’interopérabilité, une gestion responsable et un investissement de long terme, avec une représentation des priorités, des contextes et des langues locales. Les recommandations de Google publiées en décembre sur l’évaluation des agents soutiennent que les contrôles généraux sont insuffisants pour les domaines spécialisés : les métriques utiles doivent évoluer à partir de sessions réelles, être calibrées avec des annotations humaines et être enregistrées comme ressources partagées en lecture seule. Les discussions du W3C sur le Web et l’IA en octobre relient les systèmes agentiques au consentement, à l’accessibilité, à l’identité, aux ancres de confiance et à la recherche d’information multilingue. Le National Cyber Security Centre britannique ajoute une exigence opérationnelle : l’activité d’un agent doit être observable, attribuable et conservée dans des journaux auxquels on peut se fier pendant une enquête.</p>
+
+                <blockquote>
+                    <p>La question sous-jacente à tout système intelligent est simple : lorsque le dossier est faux, qui possède l’autorité et les preuves nécessaires pour le corriger ?</p>
+                </blockquote>
+
+                <h2>Les données portent une décision avant de rencontrer l’agent</h2>
+
+                <p>Un jeu de données arrive dans un workflow agentique en portant les décisions de nombreuses personnes. Quelqu’un a choisi les champs à collecter. Quelqu’un a retenu une définition. Quelqu’un a écarté un dossier jugé hors sujet. Quelqu’un a traduit une catégorie, fixé une durée de conservation ou décidé qu’une valeur manquante pouvait être remplie par défaut. Avant même qu’un modèle ne récupère une ligne, l’institution a déjà exprimé une théorie de ce qui mérite d’être vu.</p>
+
+                <p>C’est pourquoi la qualité des données est une propriété politique et opérationnelle. Un registre de santé peut contenir des valeurs exactes tout en utilisant une catégorie qui exclut les personnes qu’il devrait servir. Un corpus de service public peut être vaste tout en mélangeant plusieurs juridictions sous une même étiquette. Un catalogue commercial peut répertorier des produits tout en omettant la langue, la condition de paiement, la possibilité de réparation ou la contrainte de livraison qui déterminent l’utilité d’une offre. Un modèle héritera de ces frontières si le système ne les rend pas visibles et testables.</p>
+
+                <p>La discussion africaine de l’UNESCO est utile parce qu’elle place la préparation des données dans un écosystème institutionnel. Ce qui compte est la documentation, la gouvernance, l’accès dans des conditions légitimes, l’interopérabilité entre systèmes et la maintenance d’une finalité que les communautés peuvent examiner. Ce cadre modifie la question posée à l’acheteur. Au lieu de demander si un modèle peut répondre à partir d’un corpus, il faut demander si le corpus peut expliquer pourquoi le modèle a été autorisé à l’utiliser.</p>
+
+                <h2>Un responsable fait partie du système</h2>
+
+                <p>La plupart des organisations peuvent nommer un propriétaire des données dans un document de politique. Beaucoup moins peuvent montrer ce que cette personne peut faire un mardi après-midi lorsqu’un agent produit une classification dangereuse. La gestion devient réelle lorsqu’un responsable peut examiner la source, déterminer le périmètre touché, approuver une correction, conserver la version précédente, avertir les systèmes dépendants et mesurer si le changement a amélioré le résultat.</p>
+
+                <p>Un dossier de gestion fonctionnel devrait accompagner chaque jeu de données ou collection importante :</p>
+
+                <ul>
+                    <li><strong>Finalité :</strong> la tâche institutionnelle que les données peuvent soutenir et les décisions qu’elles ne doivent pas prendre ;</li>
+                    <li><strong>Garde :</strong> l’organisation responsable, le rôle nommé, la juridiction et la voie d’escalade ;</li>
+                    <li><strong>Provenance :</strong> l’origine de chaque champ important, sa date de collecte, ses transformations et la version active ;</li>
+                    <li><strong>Langue et contexte :</strong> les termes, les sens locaux, les choix de traduction et les populations représentées ou absentes ;</li>
+                    <li><strong>Règles de qualité :</strong> fraîcheur, complétude, validité, traitement des conflits, incertitude et seuils de revue humaine ;</li>
+                    <li><strong>Permission :</strong> la base juridique, contractuelle ou communautaire de l’accès, de la réutilisation, de l’export et de la suppression ;</li>
+                    <li><strong>Correction :</strong> les personnes autorisées à modifier un dossier, les preuves nécessaires, la visibilité des états antérieurs et les systèmes en aval qui doivent être retestés.</li>
+                </ul>
+
+                <p>Ce dossier forme une frontière exécutable autour de l’action machine, avec une fonction qui dépasse la conformité. Un agent doit pouvoir apprendre qu’un champ convient à la recherche mais pas à une décision d’éligibilité, qu’une traduction a été produite par une machine et demande une revue, ou qu’un dossier reste actuel dans une seule juridiction. L’intelligence du système comprend sa capacité à s’arrêter lorsque l’autorité des données s’arrête.</p>
+
+                <h2>L’évaluation doit rester proche des données</h2>
+
+                <p>L’évaluation est souvent placée à la fin de la chaîne du modèle. On exécute un benchmark, on inscrit un score et on décide d’une mise en production. Le travail de domaine exige une boucle plus proche. L’évaluateur doit savoir quels dossiers comptent, quelles erreurs ont des conséquences inégales, quelles langues modifient l’interprétation et quelle correction un spécialiste accepterait.</p>
+
+                <p>Les recommandations récentes de Google donnent à ce principe une forme pratique. Les équipes doivent commencer par une spécification initiale, utiliser des sessions simulées et réelles pour découvrir les défaillances, choisir le correcteur le plus simple qui convient à chaque contrôle, calibrer les juges automatiques avec des annotations humaines et compter séparément les échecs manqués et les fausses alertes. Les métriques partagées doivent être figées et accessibles en lecture seule afin qu’une boucle d’optimisation ultérieure ne puisse pas réécrire discrètement la norme qu’elle est censée respecter.</p>
+
+                <p>La conséquence est importante : un jeu d’évaluation fait partie de l’actif de données de l’institution. Il contient des exemples de ce que l’organisation considère comme correct, dangereux, incomplet, culturellement mal ajusté ou digne d’une escalade. Un jeu de test dans une langue locale est donc davantage qu’un benchmark de traduction. Il conserve des distinctions que l’institution refuse de perdre lorsqu’un modèle ou un fournisseur externe change.</p>
+
+                <p>La discussion du W3C sur la recherche multilingue va dans le même sens. Un système qui répond dans une langue tout en récupérant une source faisant autorité dans une autre devrait signaler cette relation, exposer la source et préserver la différence entre une réponse traduite et un dossier traduit. Cette différence compte lorsqu’une personne conteste la réponse. La correction exige l’accès au chemin par lequel la langue est devenue une décision.</p>
+
+                <h2>La correction est un mécanisme de souveraineté</h2>
+
+                <p>La gouvernance des données devient intellectuellement sérieuse lorsque les communautés peuvent corriger les catégories par lesquelles les machines les décrivent. Les institutions africaines travaillent souvent entre frontières nationales, vocabulaires administratifs coloniaux, langues locales, dossiers informels, systèmes mobiles et plateformes importées. Un schéma mondial peut offrir une interopérabilité utile tout en échouant à représenter une obligation locale, une relation de parenté, une adresse, une profession, une condition agricole ou une pratique commerciale.</p>
+
+                <p>La propriété d’un modèle ne résout pas ce problème. Un modèle peut être hébergé localement tout en reproduisant un vocabulaire que les institutions locales ne peuvent pas modifier. Un jeu de données peut être stocké dans un centre national tout en étant dépourvu d’un responsable capable d’expliquer l’existence d’une catégorie ou de préciser quelles preuves peuvent la changer. La souveraineté apparaît lorsqu’une institution peut définir ses propres tests d’acceptation, conserver sa propre histoire des corrections et transporter ses données et son dossier d’évaluation vers un autre runtime approuvé.</p>
+
+                <p>Il s’agit d’une question d’infrastructure panafricaine parce que l’unité utile peut dépasser un État tout en restant plus petite qu’une plateforme mondiale. Un consortium linguistique peut entretenir une terminologie et des cas d’évaluation entre plusieurs pays. Un réseau de santé peut définir quelles données de patients peuvent circuler et quelles interprétations exigent une revue locale. Une coopérative peut publier un vocabulaire de produits qui représente ses membres au lieu d’attendre qu’une place de marché lointaine les rende lisibles. La fédération devient pratique lorsque les dossiers, les règles et les voies de correction interopèrent sans abandonner leurs responsables.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>plan de gestion des données</strong> : une infrastructure qui relie un jeu de données à sa finalité, son responsable, sa provenance, son contexte linguistique, ses règles de qualité, ses permissions, son jeu d’évaluation et sa voie de correction. Il se situe entre la production des données, l’entraînement des modèles, la recherche documentaire, l’évaluation des agents et la décision institutionnelle. Son unité de valeur est une correction fiable qui améliore l’action machine tout en conservant la trace de ce qui a changé et pourquoi.</p>
+
+                <ul>
+                    <li><strong>Registres de gestion :</strong> dossiers versionnés des responsables, finalités, juridictions, permissions, durées de conservation et dépendances pour les données utilisées par les agents ;</li>
+                    <li><strong>Opérations de correction :</strong> workflows de signalement, d’examen, de modification, de retour en arrière et de propagation des changements à travers les index, les évaluations et les applications actives ;</li>
+                    <li><strong>Bibliothèques d’évaluation de domaine :</strong> jeux de test multilingues annotés par des spécialistes, avec métriques fixes, niveaux de gravité, provenance et procédures d’actualisation contrôlées ;</li>
+                    <li><strong>Services de qualité et de provenance :</strong> outils détectant les dossiers périmés, contradictoires, non documentés ou pauvres en contexte avant qu’ils ne deviennent des décisions médiatisées par une machine ;</li>
+                    <li><strong>Coopératives régionales de données :</strong> institutions qui entretiennent des actifs de données locaux et sectoriels tout en exposant des interfaces gouvernées à des réseaux d’agents plus larges.</li>
+                </ul>
+
+                <p>Le capital doit examiner la boucle de correction avant de compter le volume de données. Qui reçoit le signalement d’un dossier faux ? Avec quelle rapidité le responsable peut-il identifier chaque décision qui en dépendait ? Une correction peut-elle être approuvée sans effacer l’état précédent ? Les cas d’évaluation sont-ils actualisés par des spécialistes ou par un processus d’optimisation opaque ? L’institution peut-elle exporter le dossier, les métriques et les permissions lorsqu’un fournisseur change ? Quelles langues possèdent leurs propres tests d’acceptation et qui est rémunéré pour les maintenir ?</p>
+
+                <p>Les revenus peuvent venir des opérations de données réglementées, de la modernisation du secteur public, de l’évaluation des modèles, de la recherche documentaire d’entreprise, de la localisation, de la conformité et de l’infrastructure pour les coopératives de données. L’actif défendable est la relation entre un dossier et sa correction responsable. Cette relation se renforce parce que chaque erreur résolue améliore le jeu de données, le jeu d’évaluation, la procédure opérationnelle et la capacité de l’institution à choisir entre plusieurs modèles.</p>
+
+                <h2>Construire la boucle de correction avant de faire grandir l’agent</h2>
+
+                <p>Une équipe sérieuse peut commencer avec un jeu de données important pour une décision et un workflow étroit. Nommez le responsable. Écrivez la finalité autorisée en termes simples. Enregistrez la source, la version, les conditions linguistiques, les seuils de qualité et les preuves nécessaires à la modification. Créez un jeu de test comprenant des cas ordinaires, un contexte manquant, des dossiers contradictoires, une ambiguïté de traduction, une information périmée et une condition claire d’escalade.</p>
+
+                <p>Exercez ensuite la boucle. Soumettez une correction depuis un opérateur. Suivez chaque recherche et chaque cas d’évaluation dépendant du dossier. Demandez à l’agent d’agir pendant que la correction est en attente. Révoquez une permission. Exportez le dossier vers un second runtime. Restaurez la version précédente et comparez la décision produite. Mesurez le délai de correction, la couverture des cas touchés, la persistance des erreurs, l’accord des spécialistes, les taux d’erreur propres à chaque langue et la quantité d’histoire conservée.</p>
+
+                <p>Les prochaines générations de systèmes agentiques seront jugées par la qualité des dossiers qu’elles peuvent hériter et réparer. L’intelligence devient institutionnelle lorsqu’une communauté peut voir ce que la machine sait, contester la manière dont elle le sait et modifier les conditions dans lesquelles elle agit. La question décisive ne porte donc pas sur la taille du jeu de données. Elle porte sur la personne qui peut en répondre.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa" target="_blank" rel="noopener">UNESCO, Smart Africa et Datawise Africa, « UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa » (4 décembre 2026).</a> Décrit le besoin de gouvernance, de normes de qualité, d’interopérabilité, de gestion responsable, d’investissement durable, de langues africaines et d’écosystèmes de données gouvernés localement.</li>
+                    <li><a href="https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/" target="_blank" rel="noopener">Google Developers Blog, « Tuning evaluation metrics to your agent’s domain » (14 décembre 2026).</a> Explique les métriques adaptées au domaine, la découverte des échecs à partir de sessions réelles, le calibrage humain, le compte séparé des échecs manqués et des fausses alertes, ainsi que les définitions de métriques partagées en lecture seule.</li>
+                    <li><a href="https://www.w3.org/2026/10/29-webai-minutes.html" target="_blank" rel="noopener">World Wide Web Consortium, « Web &amp; AI IG — TPAC 2026 » (29 octobre 2026).</a> Consigne les discussions sur le consentement, l’accessibilité, l’identité, les ancres de confiance, la recherche multilingue, la citation des sources et la direction humaine lorsque les agents deviennent des acteurs du Web.</li>
+                    <li><a href="https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai" target="_blank" rel="noopener">National Cyber Security Centre du Royaume-Uni, « Managing the cyber risk of agentic AI » (août 2026).</a> Recommande le cloisonnement, la supervision active, l’observabilité, l’attribution, la protection des journaux et l’arrêt d’urgence des systèmes autonomes.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
