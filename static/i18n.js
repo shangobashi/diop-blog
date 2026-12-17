@@ -232,6 +232,7 @@
         'article.entry186':     { en: 'Diop Daily #186 — November 2026', fr: 'Diop Quotidien n°186 — Novembre 2026' },
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
         'article.entry202':     { en: 'Diop Daily #202 — December 2026', fr: 'Diop Quotidien n°202 — Décembre 2026' },
+        'article.entry203':     { en: 'Diop Daily #203 — December 2026', fr: 'Diop Quotidien n°203 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -244,6 +245,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-203': {
+        title: {
+            en: 'A Culture Has a Right to Refuse the Dataset',
+            fr: 'Une culture a le droit de refuser le jeu de données'
+        },
+        excerpt: {
+            en: 'AI systems increasingly learn from cultural work whose creators and communities may not control how it is ingested, transformed, or monetized. The investable layer is cultural permission infrastructure for consent, attribution, local restrictions, remuneration, and refusal.',
+            fr: 'Les systèmes d’IA apprennent de plus en plus à partir d’œuvres culturelles dont les créateurs et les communautés ne contrôlent pas toujours l’ingestion, la transformation ou la monétisation. La couche investissable est une infrastructure de permission culturelle pour le consentement, l’attribution, les restrictions locales, la rémunération et le refus.'
+        }
+    },
     'diop-daily-202': {
         title: {
             en: 'Who Corrects the Dataset?',

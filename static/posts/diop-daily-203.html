@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Culture Has a Right to Refuse the Dataset — Diop Research</title>
+    <meta name="description" content="AI systems increasingly learn from cultural work whose creators and communities may not control how it is ingested, transformed, or monetized. The investable layer is cultural permission infrastructure for consent, attribution, local restrictions, remuneration, and refusal."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry203">Diop Daily #203 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 17, 2026</time>
+                    <span>·</span>
+                    <span data-rt="10">10 min read</span>
+                    <span>·</span>
+                    <span>cultural rights · AI governance · African sovereignty</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Culture Has a Right to Refuse the Dataset</h1>
+
+                <p><em>Field note, December 17, 2026.</em> A model can learn from a song, a photograph, a manuscript, a performance, a language archive, or a community’s recorded memory without understanding the obligations attached to that material. The file may be accessible. The use may still be unauthorized, uncompensated, or culturally damaging.</p>
+
+                <p>This is the next hard question in machine-assisted creative work: who can permit a cultural object to enter a dataset, under which conditions, for how long, and with what right to withdraw or renegotiate the use? Provenance can tell us where an object came from. A permission system must also tell us whether the object was allowed to travel, who spoke for it, what obligations followed it, and where the route ends.</p>
+
+                <p>Current public signals make the question concrete. UNESCO joined the four-year CULTURAI project in November to develop knowledge, tools, and partnerships for responsible AI in cultural and creative sectors. The European Data Protection Supervisor’s TechSonar report for 2026–2027 treats digital provenance as the origin and subsequent history of content, linking it to authenticity, intellectual property, and creator compensation. The Coalition for Content Provenance and Authenticity’s implementation guide describes signed records for AI disclosure, ingredients, human oversight, localized modifications, and lifecycle actions. The European Commission’s AI Act page, updated in November, identifies content disclosure, dataset quality, logging, documentation, and human oversight as operational parts of trustworthy AI obligations.</p>
+
+                <blockquote>
+                    <p>A culture is not a raw material simply because a machine can copy it.</p>
+                </blockquote>
+
+                <h2>A public file is not public permission</h2>
+
+                <p>Digital availability creates a dangerous shortcut. A recording can sit on an open website, a manuscript can appear in a library catalogue, and a photograph can circulate through social media. Each fact may support access for a particular purpose. None of them settles whether a model may ingest the work, reproduce its style, extract its language, imitate a performer, or use the result to compete with the people who made it.</p>
+
+                <p>Creative work carries several relationships at once. The person who made a recording may have one claim. A performer, translator, photographer, publisher, archive, or label may hold another. A community may have restrictions over a ceremony, name, story, design, or language form that copyright alone does not describe. A public institution may have a duty to preserve material while limiting commercial reuse. A dataset assembler may possess a copy without possessing the authority to grant every downstream use.</p>
+
+                <p>AI systems compress these distinctions into machine-readable inputs. The compression is efficient, but it can erase the difference between access and authorization. A model then learns from a collection whose legal, social, and cultural conditions have been flattened before training begins. The resulting output may look innovative while carrying an invisible transfer of value from a community to a platform.</p>
+
+                <h2>Consent has more than one voice</h2>
+
+                <p>A serious permission record must represent the people and institutions connected to the work. Individual consent matters, but it cannot always speak for a group, a living tradition, or an archive with obligations to future generations. The system needs a way to distinguish the right to create, the right to preserve, the right to license, the right to transform, and the right to refuse.</p>
+
+                <p>A cultural permission record should make several conditions explicit:</p>
+
+                <ul>
+                    <li><strong>Origin and representation:</strong> who created, performed, translated, collected, commissioned, or cared for the material, including community and institutional relationships;</li>
+                    <li><strong>Permitted purpose:</strong> whether the object may support preservation, research, education, search, training, generation, public display, or commercial use;</li>
+                    <li><strong>Scope and duration:</strong> the languages, territories, audiences, model classes, derivative uses, and time period covered by the permission;</li>
+                    <li><strong>Attribution and remuneration:</strong> how creators and communities are named, compensated, or included in decisions about downstream value;</li>
+                    <li><strong>Restrictions:</strong> sacred, private, age-sensitive, gendered, seasonal, ceremonial, geographic, or community-defined limits on copying and transformation;</li>
+                    <li><strong>Withdrawal and remedy:</strong> who may pause a use, request removal, correct a description, challenge an output, or seek a remedy when the system crosses the agreed boundary.</li>
+                </ul>
+
+                <p>These fields do not solve the politics of representation. They make the politics visible enough to govern. They also allow institutions to say that a work is available for one form of learning and unavailable for another. A community archive may permit language preservation while refusing synthetic impersonation. A photographer may permit editorial analysis while excluding model training. A performer may license a voice for one production and prohibit indefinite replication.</p>
+
+                <h2>Provenance is evidence, not permission</h2>
+
+                <p>Content Credentials offer a useful technical foundation because they bind signed information to an asset. C2PA describes records that can identify the source type of content, disclose AI involvement, preserve generation ingredients, localize modifications, and record actions such as creation or editing. The European Data Protection Supervisor explains how such manifests can carry creator, device, software, time, and transformation information through a chain of distribution.</p>
+
+                <p>This history is valuable, but it has a boundary. A cryptographic signature can show that a record was issued and that a file has changed since the record was created. It cannot decide whether the issuer represented every rights holder, whether a community’s restriction was understood, whether remuneration was fair, or whether the output should exist. Provenance answers a question about history. Permission answers a question about authority.</p>
+
+                <p>The distinction should shape the architecture. A model-training pipeline should be able to verify the provenance of an input and query its permission state before ingestion. A generation service should preserve the conditions that apply to the ingredients it uses. A distribution platform should check whether a derivative may be published in a new territory or language. A rights holder should be able to see the uses connected to the record and trigger a review without depending on the model provider’s goodwill.</p>
+
+                <p>The European Commission’s description of AI Act obligations points toward this operational direction. Dataset quality, logging, documentation, human oversight, and content disclosure are separate responsibilities that work together. Cultural permission adds another necessary distinction: an institution may know what a system did while still needing to determine whether it was allowed to do it.</p>
+
+                <h2>African archives need refusal as infrastructure</h2>
+
+                <p>African cultural and linguistic material has often entered external systems through an asymmetry of collection. Researchers, broadcasters, platforms, publishers, and technology firms may hold the means of digitization and distribution while the communities represented in the material lack control over description, access, and reuse. Generative AI can repeat that pattern at higher speed if the archive is treated as an unowned reservoir.</p>
+
+                <p>Refusal is therefore a productive infrastructure requirement. It gives a language institution the ability to restrict a vocabulary from synthetic imitation. It gives an archive the ability to separate preservation from commercial training. It gives a cultural group the ability to define which knowledge can be public, which requires a custodian, and which should remain outside a machine-mediated market. Such controls do not reject technology. They establish the conditions under which technology can be legitimate.</p>
+
+                <p>Pan-African infrastructure should support federated authority rather than force every community into one global policy. A regional language network can maintain its own consent vocabulary and delegate limited uses to approved partners. A museum can publish a machine-readable record of cultural restrictions while retaining the source in its own custody. A creative cooperative can negotiate licensing and remuneration collectively, then expose only the permissions needed by a model or distributor. Shared protocols become useful when they carry local decisions without replacing them.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>cultural permission rail</strong>: infrastructure that connects cultural works to consent, attribution, restrictions, remuneration, provenance, usage monitoring, withdrawal, and remedy across datasets, models, platforms, and markets. It sits between content provenance and AI execution. Its unit of value is an authorized use that remains inspectable when the work is copied, transformed, translated, or monetized.</p>
+
+                <ul>
+                    <li><strong>Consent registries:</strong> systems that record the actors, communities, purposes, territories, languages, duration, and conditions attached to cultural material;</li>
+                    <li><strong>Rights-aware dataset gateways:</strong> ingestion controls that verify provenance and permission before material enters training, retrieval, evaluation, or generation workflows;</li>
+                    <li><strong>Usage and derivative monitors:</strong> services that connect source records to model uses, generated outputs, public releases, and commercial distribution;</li>
+                    <li><strong>Remuneration and collective licensing rails:</strong> mechanisms that allocate payments, attribution, and negotiation rights across creators, archives, and communities;</li>
+                    <li><strong>Refusal and remedy systems:</strong> workflows for pausing a use, correcting a description, withdrawing an authorization, challenging an output, and tracing the affected derivatives.</li>
+                </ul>
+
+                <p>Capital should inspect the permission path before celebrating the size of a cultural dataset. Can the operator identify who authorized each material category? Can a community express a restriction without translating it into a foreign legal template? Can the system distinguish a preservation use from a commercial training use? Can a withdrawal reach the relevant indexes, model processes, derivatives, and published surfaces? Can a creator see how attribution and payment were calculated? Can the institution export its permission history when a vendor changes?</p>
+
+                <p>Revenue can arise in rights management, cultural archives, publishing, media, model governance, licensing, language infrastructure, public cultural institutions, and regional creative markets. The defensible asset is the relationship between a work and the authority governing its use. That relationship becomes more valuable as the same material crosses more systems. A permission rail reduces legal uncertainty, makes ethical commitments executable, and gives communities a basis for negotiating with platforms from a position stronger than simple visibility.</p>
+
+                <h2>Test the right to say no</h2>
+
+                <p>A serious team can begin with one cultural collection and one narrow use. Define the source, the creator and community relationships, the preservation purpose, the permitted model operation, the excluded uses, the review authority, and the remedy. Register the permission in a form a machine can check and a person can challenge. Then run the material through ingestion, retrieval, translation, generation, and publication as separate stages.</p>
+
+                <p>Exercise the boundaries. Change a research license into a commercial request. Move the material into another language. Ask for synthetic imitation. Withdraw one permission. Correct the name of a contributor. Remove a source from the approved collection. Inspect whether every dependent system receives the change and whether the institution can show what happened without exposing private community information.</p>
+
+                <p>Measure permission coverage, attribution accuracy, remuneration latency, restriction violations, withdrawal propagation, review time, language-specific errors, and the proportion of uses that can be explained to the people whose work made the system possible. A machine that can generate from culture but cannot accept a governed refusal is not an intelligent cultural partner. It is an extraction engine with a fluent interface.</p>
+
+                <p>The future of African creative and linguistic infrastructure will depend on who controls the conditions of machine learning. A culture enters the technological future with dignity when its works can be shared under terms it can define, withheld when necessary, and compensated when value is created. The right to refuse is the beginning of the right to negotiate.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-joins-eu-funded-culturai-project-advance-responsible-ai-cultural-and-creative-sectors" target="_blank" rel="noopener">UNESCO, “UNESCO joins EU-funded CULTURAI project to advance responsible AI in the cultural and creative sectors” (November 10, 2026).</a> Describes UNESCO’s participation in a four-year Horizon Europe project developing knowledge, tools, and partnerships for responsible AI in cultural and creative work.</li>
+                    <li><a href="https://www.edps.europa.eu/our-work/our-role-technology-monitoring/techsonar/digital-content-provenance-and-authenticity_en" target="_blank" rel="noopener">European Data Protection Supervisor, “Digital content provenance and authenticity,” TechSonar Report 2026–2027.</a> Defines digital provenance as the origin and subsequent history of content and connects content credentials to authenticity, intellectual property, creator compensation, and verification.</li>
+                    <li><a href="https://c2pa.org/a-new-implementation-guide-for-content-credentials/" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, “A New Implementation Guide for Content Credentials” (July 31, 2026).</a> Describes signed manifests for AI disclosure, human oversight, generation ingredients, localized modifications, lifecycle actions, and organizational deployment.</li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">European Commission, “AI Act” (last update November 27, 2026).</a> Describes operational obligations and policy directions involving content disclosure, dataset quality, logging, documentation, human oversight, cybersecurity, and accuracy.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Une culture a le droit de refuser le jeu de données</h1>
+
+                <p><em>Note de terrain, 17 décembre 2026.</em> Un modèle peut apprendre d’une chanson, d’une photographie, d’un manuscrit, d’une performance, d’une archive linguistique ou d’une mémoire enregistrée par une communauté sans comprendre les obligations attachées à ce matériau. Le fichier peut être accessible. L’usage peut rester non autorisé, non rémunéré ou culturellement dommageable.</p>
+
+                <p>Voici la question difficile du travail créatif assisté par machine : qui peut autoriser l’entrée d’un objet culturel dans un jeu de données, à quelles conditions, pour combien de temps et avec quel droit de retrait ou de renégociation ? La provenance peut indiquer l’origine d’un objet. Un système de permissions doit aussi indiquer si l’objet pouvait voyager, qui parlait en son nom, quelles obligations l’accompagnaient et où son parcours devait s’arrêter.</p>
+
+                <p>Les signaux publics actuels rendent la question concrète. En novembre, l’UNESCO a rejoint le projet de quatre ans CULTURAI afin de développer des connaissances, des outils et des partenariats pour une IA responsable dans les secteurs culturels et créatifs. Le rapport TechSonar 2026–2027 du Contrôleur européen de la protection des données traite la provenance numérique comme l’origine et l’histoire ultérieure d’un contenu, en la reliant à l’authenticité, à la propriété intellectuelle et à la rémunération des créateurs. Le guide de mise en œuvre du Coalition for Content Provenance and Authenticity décrit des dossiers signés pour la divulgation de l’usage de l’IA, les ingrédients, la supervision humaine, les modifications localisées et les actions du cycle de vie. La page de la Commission européenne consacrée à l’AI Act, mise à jour en novembre, identifie la divulgation des contenus, la qualité des jeux de données, la journalisation, la documentation et la supervision humaine comme des éléments opérationnels d’une IA digne de confiance.</p>
+
+                <blockquote>
+                    <p>Une culture ne devient pas une matière première simplement parce qu’une machine peut la copier.</p>
+                </blockquote>
+
+                <h2>Un fichier public n’est pas une permission publique</h2>
+
+                <p>La disponibilité numérique crée un raccourci dangereux. Un enregistrement peut se trouver sur un site ouvert, un manuscrit peut apparaître dans le catalogue d’une bibliothèque et une photographie peut circuler sur les réseaux sociaux. Chaque fait peut soutenir un accès pour une finalité précise. Aucun ne règle à lui seul la question de savoir si un modèle peut ingérer l’œuvre, reproduire son style, extraire sa langue, imiter un interprète ou utiliser le résultat pour concurrencer les personnes qui l’ont créée.</p>
+
+                <p>Une œuvre créative porte plusieurs relations simultanément. La personne qui a réalisé un enregistrement peut détenir un droit. Un interprète, un traducteur, un photographe, un éditeur, une archive ou un label peut en détenir un autre. Une communauté peut imposer des restrictions sur une cérémonie, un nom, une histoire, un motif ou une forme linguistique que le droit d’auteur ne décrit pas entièrement. Une institution publique peut devoir préserver un matériau tout en limitant sa réutilisation commerciale. L’assembleur d’un jeu de données peut posséder une copie sans posséder l’autorité d’accorder tous les usages en aval.</p>
+
+                <p>Les systèmes d’IA compriment ces distinctions en entrées lisibles par machine. La compression est efficace, mais elle peut effacer la différence entre accès et autorisation. Le modèle apprend alors d’une collection dont les conditions juridiques, sociales et culturelles ont été aplaties avant même l’entraînement. La production qui en résulte peut sembler innovante tout en portant un transfert invisible de valeur, d’une communauté vers une plateforme.</p>
+
+                <h2>Le consentement a plusieurs voix</h2>
+
+                <p>Un dossier de permission sérieux doit représenter les personnes et les institutions liées à l’œuvre. Le consentement individuel compte, mais il ne peut pas toujours parler au nom d’un groupe, d’une tradition vivante ou d’une archive responsable des générations futures. Le système doit distinguer le droit de créer, le droit de préserver, le droit d’accorder une licence, le droit de transformer et le droit de refuser.</p>
+
+                <p>Un dossier de permission culturelle devrait rendre explicites plusieurs conditions :</p>
+
+                <ul>
+                    <li><strong>Origine et représentation :</strong> les personnes qui ont créé, interprété, traduit, collecté, commandé ou conservé le matériau, ainsi que les relations communautaires et institutionnelles ;</li>
+                    <li><strong>Finalité autorisée :</strong> la question de savoir si l’objet peut soutenir la préservation, la recherche, l’éducation, la recherche documentaire, l’entraînement, la génération, l’exposition publique ou un usage commercial ;</li>
+                    <li><strong>Périmètre et durée :</strong> langues, territoires, publics, classes de modèles, usages dérivés et période couverts par la permission ;</li>
+                    <li><strong>Attribution et rémunération :</strong> la manière dont les créateurs et les communautés sont nommés, rémunérés ou inclus dans les décisions relatives à la valeur produite en aval ;</li>
+                    <li><strong>Restrictions :</strong> limites sacrées, privées, liées à l’âge, au genre, aux saisons, aux cérémonies, à la géographie ou définies par la communauté sur la copie et la transformation ;</li>
+                    <li><strong>Retrait et recours :</strong> les personnes qui peuvent suspendre un usage, demander une suppression, corriger une description, contester une production ou obtenir un recours lorsque le système dépasse la limite convenue.</li>
+                </ul>
+
+                <p>Ces champs ne résolvent pas la politique de la représentation. Ils la rendent assez visible pour être gouvernée. Ils permettent aussi aux institutions de dire qu’une œuvre peut servir une forme d’apprentissage tout en restant indisponible pour une autre. Une archive communautaire peut autoriser la préservation linguistique tout en refusant l’imitation synthétique. Un photographe peut autoriser l’analyse éditoriale tout en excluant l’entraînement d’un modèle. Un interprète peut concéder une voix pour une production et interdire sa réplication indéfinie.</p>
+
+                <h2>La provenance est une preuve, pas une permission</h2>
+
+                <p>Les Content Credentials constituent une base technique utile parce qu’ils attachent des informations signées à un actif. La C2PA décrit des dossiers capables d’identifier le type de source d’un contenu, de divulguer l’intervention de l’IA, de préserver les ingrédients de génération, de localiser les modifications et d’enregistrer des actions comme la création ou l’édition. Le Contrôleur européen explique que ces manifestes peuvent porter les informations sur le créateur, l’appareil, le logiciel, le moment et les transformations à travers une chaîne de distribution.</p>
+
+                <p>Cette histoire a de la valeur, mais elle a une limite. Une signature cryptographique peut montrer qu’un dossier a été émis et qu’un fichier a changé depuis sa création. Elle ne peut pas décider si l’émetteur représentait chaque titulaire de droits, si une restriction communautaire a été comprise, si la rémunération était équitable ou si la production devait exister. La provenance répond à une question sur l’histoire. La permission répond à une question sur l’autorité.</p>
+
+                <p>Cette distinction doit guider l’architecture. Une chaîne d’entraînement doit pouvoir vérifier la provenance d’une entrée et consulter son état de permission avant l’ingestion. Un service de génération doit conserver les conditions attachées aux ingrédients qu’il utilise. Une plateforme de distribution doit vérifier si un dérivé peut être publié dans un nouveau territoire ou une nouvelle langue. Un titulaire de droits doit pouvoir voir les usages liés au dossier et déclencher une revue sans dépendre de la bonne volonté du fournisseur du modèle.</p>
+
+                <p>La description des obligations de l’AI Act par la Commission européenne va dans cette direction opérationnelle. La qualité des jeux de données, la journalisation, la documentation, la supervision humaine et la divulgation des contenus sont des responsabilités distinctes qui doivent fonctionner ensemble. La permission culturelle ajoute une distinction nécessaire : une institution peut savoir ce qu’un système a fait tout en devant encore déterminer s’il était autorisé à le faire.</p>
+
+                <h2>Les archives africaines ont besoin du refus comme infrastructure</h2>
+
+                <p>Les matériaux culturels et linguistiques africains sont souvent entrés dans des systèmes extérieurs selon une asymétrie de collecte. Des chercheurs, diffuseurs, plateformes, éditeurs et entreprises technologiques peuvent posséder les moyens de numérisation et de diffusion tandis que les communautés représentées dans ces matériaux ne contrôlent ni la description, ni l’accès, ni la réutilisation. L’IA générative peut répéter ce modèle à plus grande vitesse si l’archive est traitée comme un réservoir sans propriétaire.</p>
+
+                <p>Le refus est donc une exigence productive de l’infrastructure. Il donne à une institution linguistique la possibilité de limiter un vocabulaire à l’imitation synthétique. Il permet à une archive de séparer la préservation de l’entraînement commercial. Il permet à un groupe culturel de définir quelles connaissances peuvent être publiques, lesquelles exigent un gardien et lesquelles doivent rester hors d’un marché médiatisé par une machine. Ces contrôles ne rejettent pas la technologie. Ils établissent les conditions de sa légitimité.</p>
+
+                <p>L’infrastructure panafricaine devrait soutenir une autorité fédérée au lieu de contraindre chaque communauté à adopter une politique mondiale. Un réseau linguistique régional peut maintenir son propre vocabulaire de consentement et déléguer des usages limités à des partenaires approuvés. Un musée peut publier un dossier lisible par machine sur les restrictions culturelles tout en gardant la source sous sa propre garde. Une coopérative créative peut négocier collectivement les licences et les rémunérations, puis n’exposer à un modèle ou à un distributeur que les permissions nécessaires. Les protocoles partagés deviennent utiles lorsqu’ils transportent les décisions locales sans les remplacer.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>rail de permission culturelle</strong> : une infrastructure qui relie les œuvres culturelles au consentement, à l’attribution, aux restrictions, à la rémunération, à la provenance, au suivi des usages, au retrait et au recours dans les jeux de données, les modèles, les plateformes et les marchés. Il se situe entre la provenance des contenus et l’exécution de l’IA. Son unité de valeur est un usage autorisé qui reste inspectable lorsque l’œuvre est copiée, transformée, traduite ou monétisée.</p>
+
+                <ul>
+                    <li><strong>Registres de consentement :</strong> systèmes qui enregistrent les acteurs, communautés, finalités, territoires, langues, durées et conditions attachés à un matériau culturel ;</li>
+                    <li><strong>Passerelles de jeux de données sensibles aux droits :</strong> contrôles d’ingestion vérifiant la provenance et la permission avant l’entraînement, la recherche, l’évaluation ou la génération ;</li>
+                    <li><strong>Suivi des usages et des dérivés :</strong> services reliant les dossiers sources aux usages des modèles, aux productions générées, aux publications publiques et à la distribution commerciale ;</li>
+                    <li><strong>Rails de rémunération et de licences collectives :</strong> mécanismes répartissant paiements, attribution et droits de négociation entre créateurs, archives et communautés ;</li>
+                    <li><strong>Systèmes de refus et de recours :</strong> workflows permettant de suspendre un usage, corriger une description, retirer une autorisation, contester une production et suivre les dérivés concernés.</li>
+                </ul>
+
+                <p>Le capital doit examiner le chemin de permission avant de célébrer la taille d’un jeu de données culturel. L’opérateur peut-il identifier la personne ou la communauté qui a autorisé chaque catégorie importante ? Une communauté peut-elle exprimer une restriction sans la traduire dans un modèle juridique étranger ? Le système distingue-t-il une préservation d’un entraînement commercial ? Un retrait peut-il atteindre les index, les processus de modèle, les dérivés et les surfaces publiées concernés ? Un créateur peut-il voir comment l’attribution et le paiement ont été calculés ? L’institution peut-elle exporter son historique de permissions lorsque le fournisseur change ?</p>
+
+                <p>Les revenus peuvent venir de la gestion des droits, des archives culturelles, de l’édition, des médias, de la gouvernance des modèles, des licences, de l’infrastructure linguistique, des institutions culturelles publiques et des marchés créatifs régionaux. L’actif défendable est la relation entre une œuvre et l’autorité qui gouverne son usage. Cette relation gagne en valeur lorsque le même matériau traverse davantage de systèmes. Un rail de permission réduit l’incertitude juridique, rend les engagements éthiques exécutables et donne aux communautés une base pour négocier avec les plateformes depuis une position plus solide que la simple visibilité.</p>
+
+                <h2>Tester le droit de dire non</h2>
+
+                <p>Une équipe sérieuse peut commencer avec une collection culturelle et un usage étroit. Définissez la source, les relations entre créateurs et communauté, la finalité de préservation, l’opération de modèle autorisée, les usages exclus, l’autorité de revue et le recours. Inscrivez la permission dans une forme qu’une machine peut vérifier et qu’une personne peut contester. Faites ensuite passer le matériau par l’ingestion, la recherche, la traduction, la génération et la publication comme des étapes distinctes.</p>
+
+                <p>Exercez les frontières. Transformez une licence de recherche en demande commerciale. Déplacez le matériau dans une autre langue. Demandez une imitation synthétique. Retirez une permission. Corrigez le nom d’un contributeur. Supprimez une source de la collection approuvée. Vérifiez si chaque système dépendant reçoit le changement et si l’institution peut montrer ce qui s’est produit sans exposer des informations communautaires privées.</p>
+
+                <p>Mesurez la couverture des permissions, l’exactitude de l’attribution, le délai de rémunération, les violations de restrictions, la propagation des retraits, le temps de revue, les erreurs propres à chaque langue et la proportion d’usages qui peuvent être expliqués aux personnes dont le travail a rendu le système possible. Une machine qui peut produire à partir d’une culture mais qui ne peut pas accepter un refus gouverné n’est pas un partenaire culturel intelligent. C’est un moteur d’extraction doté d’une interface fluide.</p>
+
+                <p>L’avenir des infrastructures créatives et linguistiques africaines dépendra de ceux qui contrôlent les conditions de l’apprentissage machine. Une culture entre dans l’avenir technologique avec dignité lorsque ses œuvres peuvent être partagées selon des termes qu’elle définit, retenues lorsque cela est nécessaire et rémunérées lorsqu’une valeur est créée. Le droit de refuser est le commencement du droit de négocier.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-joins-eu-funded-culturai-project-advance-responsible-ai-cultural-and-creative-sectors" target="_blank" rel="noopener">UNESCO, « UNESCO joins EU-funded CULTURAI project to advance responsible AI in the cultural and creative sectors » (10 novembre 2026).</a> Décrit la participation de l’UNESCO à un projet Horizon Europe de quatre ans consacré aux connaissances, aux outils et aux partenariats pour une IA responsable dans le travail culturel et créatif.</li>
+                    <li><a href="https://www.edps.europa.eu/our-work/our-role-technology-monitoring/techsonar/digital-content-provenance-and-authenticity_en" target="_blank" rel="noopener">Contrôleur européen de la protection des données, « Digital content provenance and authenticity », rapport TechSonar 2026–2027.</a> Définit la provenance numérique comme l’origine et l’histoire ultérieure d’un contenu et relie les justificatifs de contenu à l’authenticité, à la propriété intellectuelle, à la rémunération des créateurs et à la vérification.</li>
+                    <li><a href="https://c2pa.org/a-new-implementation-guide-for-content-credentials/" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, « A New Implementation Guide for Content Credentials » (31 juillet 2026).</a> Décrit les manifestes signés pour la divulgation de l’usage de l’IA, la supervision humaine, les ingrédients de génération, les modifications localisées, les actions du cycle de vie et le déploiement institutionnel.</li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">Commission européenne, « AI Act » (dernière mise à jour du 27 novembre 2026).</a> Décrit les obligations et orientations opérationnelles relatives à la divulgation des contenus, à la qualité des jeux de données, à la journalisation, à la documentation, à la supervision humaine, à la cybersécurité et à l’exactitude.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
