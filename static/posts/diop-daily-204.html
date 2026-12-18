@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Agent Should Keep Its Fossils — Diop Research</title>
+    <meta name="description" content="Self-evolving agents will change their own harnesses, rules, and tools. The investable layer is an evolution ledger that preserves rejected changes, evidence, authority, rollback, and the institutional memory of how a machine became better."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry204">Diop Daily #204 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 18, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>self-evolving agents · verification · institutional memory</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Agent Should Keep Its Fossils</h1>
+
+                <p><em>Field note, December 18, 2026.</em> A self-evolving agent will eventually change the machinery that makes it useful. It may revise a tool, alter a routing rule, add a memory structure, rewrite a skill, or change the order in which it asks for approval. The improvement may be real. The institution still needs to see the abandoned versions, the evidence behind the change, and the authority that allowed the new behaviour to exist.</p>
+
+                <p>Google’s December 18 research on self-evolving AI gives this problem an operational shape. Its reference architecture separates the runtime agent from a governed loop that proposes edits, grades candidates offline, applies safety checks, and promotes only verified gains. The same article describes trajectory traces, read-only metrics, rollback, staged rollout, and multi-objective scoring across task quality, latency, cost, step count, and safety violations. In October, Google described a related architecture in which synthesized patches are signed, policy-checked, and held behind human approval before permanent changes reach the system.</p>
+
+                <blockquote>
+                    <p>An agent may improve by forgetting a bad habit, but the institution must remember that the habit existed.</p>
+                </blockquote>
+
+                <h2>Learning and mutation are different events</h2>
+
+                <p>Every useful system learns from experience. A person changes a procedure after seeing a failure. A team updates a checklist after a near miss. A model-assisted workflow stores a correction and uses it in a later case. These forms of learning can remain legible because the underlying procedure stays comparatively stable.</p>
+
+                <p>Mutation changes the procedure itself. A self-evolving harness can add a new tool, change a prompt boundary, alter a supervisor’s routing logic, adjust a guardrail, or promote a new memory rule. The system that evaluates the candidate is related to the system that produced it, but the two are no longer identical. That creates a recursive governance problem: the machine is helping decide which future version of the machine should be trusted.</p>
+
+                <p>The distinction matters in institutions that carry obligations across time. A public service must explain why a case was routed one way last month and another way today. A language system must show whether an unfamiliar expression entered its active vocabulary through a verified correction or through an unreviewed optimization. A commercial agent must establish which policy authorised a purchase when its decision procedure has changed between quote and settlement. A research system must preserve the conditions under which an old result was produced before a new harness changes the experiment.</p>
+
+                <p>Version numbers are necessary, but they are thin. An institution needs the causal story of a change:</p>
+
+                <ul>
+                    <li><strong>Trigger:</strong> the failure, cost, latency, user report, security signal, or new requirement that caused a change to be proposed;</li>
+                    <li><strong>Candidate:</strong> the exact skill, tool, memory rule, prompt boundary, graph edge, or policy mutation under review;</li>
+                    <li><strong>Evidence:</strong> the traces, fixtures, human labels, counterfactuals, and holdout cases used to judge the candidate;</li>
+                    <li><strong>Authority:</strong> the person, role, policy, or dual-control procedure allowed to promote, pause, or reject it;</li>
+                    <li><strong>Consequences:</strong> the workloads, languages, permissions, costs, and downstream records that changed after promotion;</li>
+                    <li><strong>Reversal:</strong> the tested route back to the prior state, including the memories and dependent services that must be restored.</li>
+                </ul>
+
+                <p>This is the fossil record of an agent. It does not preserve every token or expose every private input. It preserves enough structure for an institution to reconstruct why a machine changed and what the change was permitted to touch.</p>
+
+                <h2>The ledger must include rejected futures</h2>
+
+                <p>Most software records the version that shipped. A governed evolution loop must also record candidates that failed. A rejected mutation contains information about the institution’s boundary. It may have improved speed while increasing false refusals. It may have raised answer accuracy while weakening attribution. It may have reduced cost by routing local-language cases to a model that erased a necessary distinction. It may have passed average evaluation while failing a small group of high-consequence cases.</p>
+
+                <p>Google’s self-evolution work points toward this wider accounting. Offline replay, holdout sets, step-level traces, and multi-objective evaluation let teams inspect where a candidate improved and where it introduced new risk. The rejected candidate becomes a negative example for the next proposal. Its failure rationale can stop the system from rediscovering the same attractive mistake under a new name.</p>
+
+                <p>The ledger therefore needs two forms of memory. Immutable traces preserve what happened during an evaluation or production run. An append-only decision record preserves the reason a candidate was accepted, rejected, rolled back, or placed under observation. A mutable active configuration tells the runtime what to do now. Confusing these layers creates a dangerous archive: the current rule is visible, while the path that produced it has disappeared.</p>
+
+                <p>NIST’s December release of a draft Super Intelligence Risk Management Framework 2.0 makes the institutional context explicit. The draft is open for public comment until February 8, 2027, and NIST describes the framework as a voluntary method for building trustworthiness into the design, development, use, and evaluation of advanced systems. The relevant lesson for self-evolution is procedural: a system that changes its own operating logic needs a risk-management record that can be inspected independently of the system’s present confidence.</p>
+
+                <h2>African institutions should own the fossils</h2>
+
+                <p>Self-evolution is often presented as a way to reduce the labour required to maintain complex systems. That is a legitimate engineering aim. It becomes politically consequential when the system learns from local language, public administration, cultural material, commerce, or scientific work and then carries those lessons into a new model or provider.</p>
+
+                <p>If the evolution record remains inside a foreign platform, local institutions may receive an improved service without receiving the history of what was learned. They cannot inspect which local cases shaped the change, which errors were judged acceptable, which terms were removed, or which authority signed the promotion. They inherit the behaviour while losing the institutional memory that would let them contest it.</p>
+
+                <p>Sovereignty requires a portable evolution record. A language consortium should be able to retain its evaluation fixtures, rejected translations, terminology decisions, and approval roles even when the underlying model changes. A public institution should be able to export the policy diffs, trace summaries, and rollback points connected to its services. A creative cooperative should be able to show how a restriction entered the active system and whether later optimization weakened it. The record should travel with the institution’s judgment, not remain a private side effect of a vendor’s training loop.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is an <strong>evolution ledger</strong>: infrastructure that records, evaluates, authorizes, promotes, observes, and reverses changes to an agent’s harness. It sits between operational traces and production deployment. Its unit of value is an improvement that can be explained, independently tested, locally approved, safely promoted, and undone without destroying the history that made the improvement possible.</p>
+
+                <ul>
+                    <li><strong>Mutation registries:</strong> versioned inventories of skills, tools, memory rules, prompts, graph edges, guardrails, and their dependencies;</li>
+                    <li><strong>Offline replay and holdout systems:</strong> sandboxes that compare candidates with baselines across ordinary, adversarial, multilingual, and high-consequence cases;</li>
+                    <li><strong>Promotion controls:</strong> signed approvals, dual custody, staged rollout, policy checks, and automatic pauses when a candidate crosses a risk threshold;</li>
+                    <li><strong>Decision and rejection ledgers:</strong> append-only records of evidence, authority, disagreement, rollback, and the reasons a proposed improvement was refused;</li>
+                    <li><strong>Portable institutional archives:</strong> exports that preserve traces, fixtures, policies, terminology, and recovery points across models, runtimes, and providers.</li>
+                </ul>
+
+                <p>Capital should inspect the improvement history rather than celebrate a self-improvement claim. Can the operator show the baseline and the candidate on the same fixtures? Are the metrics protected from the loop that optimizes against them? Can a local authority reject a mutation without losing the service? Does the system preserve the cases that a candidate failed? Can a new provider reconstruct the approved boundary from the exported record? How long does rollback take, and which memories or permissions are restored with it?</p>
+
+                <p>The European Commission’s AI Act page places logging, documentation, human oversight, robustness, cybersecurity, and post-market monitoring inside the obligations attached to high-risk systems. An evolution ledger gives those words an engineering surface. It does not make a system compliant by itself, and it cannot resolve every political question. It makes change visible enough for an institution to govern, a regulator to inspect, and a successor team to inherit.</p>
+
+                <h2>Test the fossil before trusting the future</h2>
+
+                <p>Begin with one narrow capability that the agent is allowed to improve. Freeze a baseline. Collect ordinary cases, edge cases, local-language examples, refusal cases, and cases where the cost of a wrong action is high. Let the evolution loop propose a bounded change. Evaluate it against a protected holdout set and an independent reviewer. Record the evidence, the authority, the rejected alternatives, the rollout stage, and the recovery route.</p>
+
+                <p>Then attack the record. Remove the candidate’s preferred tool. Change the model. Revoke a permission. Restore the earlier harness. Ask a second operator to reconstruct why the candidate was promoted. If the institution cannot reproduce the decision boundary from its own archive, the system has improved without becoming more sovereign.</p>
+
+                <p>A capable agent will change. That is the point of giving it a learning loop. The institutional achievement is to make every important change leave a fossil: a durable trace of the evidence, authority, failure, and choice that produced the next version. A machine may evolve quickly; a people’s right to understand and govern that evolution must remain slower, deeper, and intact.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/" target="_blank" rel="noopener">Google Developers Blog, “Self evolving AI in practice: Six emerging enterprise patterns” (December 18, 2026).</a> Describes governed self-evolution across harnesses, security, operations, marketing, sales, and knowledge graphs, including offline evaluation, trajectory traces, multi-objective scoring, staged rollout, and rollback.</li>
+                    <li><a href="https://developers.googleblog.com/architecting-governed-self-evolving-ai-agents-on-gemini-agent-platform/" target="_blank" rel="noopener">Google Developers Blog, “Architecting Governed, Self-Evolving AI Agents on Google Cloud” (October 22, 2026).</a> Describes signed operational changes, policy controls, cryptographic verification, causal self-critique, memory, and human sign-off for permanent changes.</li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Risk Management Framework” (updated December 9, 2026).</a> Announces the draft Super Intelligence Risk Management Framework 2.0 and public comment period, framing trustworthiness as a concern across design, development, use, and evaluation.</li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">European Commission, “AI Act” (last update November 27, 2026).</a> Describes logging, documentation, human oversight, robustness, cybersecurity, accuracy, and post-market monitoring among the obligations associated with high-risk AI systems.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’agent doit conserver ses fossiles</h1>
+
+                <p><em>Note de terrain, 18 décembre 2026.</em> Un agent capable de s’améliorer finira par modifier la machinerie qui le rend utile. Il peut réviser un outil, changer une règle de routage, ajouter une structure de mémoire, réécrire une compétence ou modifier l’ordre dans lequel il demande une approbation. L’amélioration peut être réelle. L’institution doit tout de même voir les versions abandonnées, les preuves du changement et l’autorité qui a permis au nouveau comportement d’exister.</p>
+
+                <p>Les recherches publiées par Google le 18 décembre sur l’IA capable de s’améliorer donnent une forme opérationnelle à ce problème. Leur architecture de référence sépare l’agent d’exécution d’une boucle gouvernée qui propose des modifications, évalue les candidats hors ligne, applique des contrôles de sécurité et ne promeut que les gains vérifiés. Le même article décrit des traces de trajectoire, des métriques en lecture seule, le retour arrière, le déploiement progressif et une évaluation multi-objectifs de la qualité, de la latence, du coût, du nombre d’étapes et des violations de sécurité. En octobre, Google a décrit une architecture proche dans laquelle les correctifs produits sont signés, contrôlés par des politiques et retenus derrière une approbation humaine avant que les changements permanents n’atteignent le système.</p>
+
+                <blockquote>
+                    <p>Un agent peut s’améliorer en oubliant une mauvaise habitude, mais l’institution doit se souvenir que cette habitude a existé.</p>
+                </blockquote>
+
+                <h2>Apprentissage et mutation sont deux événements différents</h2>
+
+                <p>Tout système utile apprend de l’expérience. Une personne modifie une procédure après avoir constaté un échec. Une équipe met à jour une liste de contrôle après un incident évité de peu. Un workflow assisté par un modèle conserve une correction et l’utilise dans un cas ultérieur. Ces formes d’apprentissage restent lisibles parce que la procédure sous-jacente demeure relativement stable.</p>
+
+                <p>La mutation modifie la procédure elle-même. Un runtime capable d’évoluer peut ajouter un outil, changer la frontière d’une instruction, modifier la logique de routage d’un superviseur, ajuster une protection ou promouvoir une nouvelle règle de mémoire. Le système qui évalue le candidat est lié au système qui l’a produit, mais les deux ne sont plus identiques. Une question de gouvernance récursive apparaît alors : la machine participe à la décision sur la future version de la machine à laquelle on accordera sa confiance.</p>
+
+                <p>Cette distinction compte pour les institutions qui portent des obligations dans le temps. Un service public doit expliquer pourquoi un dossier a été orienté d’une manière le mois dernier et d’une autre manière aujourd’hui. Un système linguistique doit montrer si une expression inconnue est entrée dans son vocabulaire actif par une correction vérifiée ou par une optimisation non examinée. Un agent commercial doit établir quelle politique autorisait un achat lorsque sa procédure de décision a changé entre le devis et le règlement. Un système de recherche doit conserver les conditions dans lesquelles un ancien résultat a été produit avant qu’un nouveau harnais ne modifie l’expérience.</p>
+
+                <p>Les numéros de version sont nécessaires, mais ils restent minces. Une institution a besoin de l’histoire causale d’un changement :</p>
+
+                <ul>
+                    <li><strong>Déclencheur :</strong> l’échec, le coût, la latence, le signal de sécurité, le retour d’un utilisateur ou la nouvelle exigence qui a provoqué la proposition ;</li>
+                    <li><strong>Candidat :</strong> la compétence, l’outil, la règle de mémoire, la frontière d’instruction, l’arête de graphe ou la mutation de politique soumis à l’examen ;</li>
+                    <li><strong>Preuves :</strong> les traces, les cas de test, les annotations humaines, les contrefactuels et les cas de réserve utilisés pour juger le candidat ;</li>
+                    <li><strong>Autorité :</strong> la personne, le rôle, la politique ou la procédure à double contrôle habilitée à le promouvoir, le suspendre ou le refuser ;</li>
+                    <li><strong>Conséquences :</strong> les charges, les langues, les permissions, les coûts et les dossiers en aval modifiés après la promotion ;</li>
+                    <li><strong>Réversibilité :</strong> le chemin testé vers l’état précédent, y compris les mémoires et les services dépendants à restaurer.</li>
+                </ul>
+
+                <p>Voici le registre fossile d’un agent. Il ne conserve pas chaque token et n’expose pas chaque donnée privée. Il conserve assez de structure pour qu’une institution reconstruise la raison d’un changement et le périmètre que ce changement pouvait toucher.</p>
+
+                <h2>Le registre doit inclure les futurs refusés</h2>
+
+                <p>La plupart des logiciels enregistrent la version livrée. Une boucle d’évolution gouvernée doit aussi enregistrer les candidats qui ont échoué. Une mutation refusée contient une information sur la frontière de l’institution. Elle peut avoir amélioré la vitesse tout en augmentant les refus erronés. Elle peut avoir augmenté la précision des réponses tout en affaiblissant l’attribution. Elle peut avoir réduit le coût en envoyant les cas dans une langue locale vers un modèle qui efface une distinction nécessaire. Elle peut avoir réussi l’évaluation moyenne tout en échouant sur un petit groupe de cas aux conséquences graves.</p>
+
+                <p>Les travaux de Google sur l’évolution autonome indiquent une comptabilité plus large. Le rejeu hors ligne, les jeux de réserve, les traces étape par étape et l’évaluation multi-objectifs permettent d’examiner les améliorations et les nouveaux risques d’un candidat. Le candidat rejeté devient un exemple négatif pour la proposition suivante. La raison de son échec peut empêcher le système de redécouvrir la même erreur séduisante sous un autre nom.</p>
+
+                <p>Le registre a donc besoin de deux formes de mémoire. Les traces immuables préservent ce qui s’est produit pendant une évaluation ou une exécution de production. Un registre de décision append-only conserve la raison pour laquelle un candidat a été accepté, refusé, restauré ou placé sous observation. Une configuration active et modifiable indique au runtime ce qu’il doit faire maintenant. Confondre ces couches produit une archive dangereuse : la règle actuelle est visible, tandis que le chemin qui l’a produite a disparu.</p>
+
+                <p>La publication par le NIST, en décembre, d’un projet de Super Intelligence Risk Management Framework 2.0 rend le contexte institutionnel explicite. Le projet est ouvert aux commentaires publics jusqu’au 8 février 2027, et le NIST décrit le cadre comme une méthode volontaire pour intégrer la fiabilité dans la conception, le développement, l’utilisation et l’évaluation des systèmes avancés. La leçon pertinente pour l’auto-évolution est procédurale : un système qui modifie sa propre logique d’exploitation a besoin d’un registre de gestion des risques examinable indépendamment de la confiance actuelle du système.</p>
+
+                <h2>Les institutions africaines doivent posséder les fossiles</h2>
+
+                <p>L’auto-évolution est souvent présentée comme un moyen de réduire le travail nécessaire à la maintenance de systèmes complexes. C’est un objectif d’ingénierie légitime. Il devient politiquement important lorsque le système apprend de langues locales, de l’administration publique, de matériaux culturels, du commerce ou de travaux scientifiques, puis transporte ces leçons vers un autre modèle ou fournisseur.</p>
+
+                <p>Si le registre d’évolution reste dans une plateforme étrangère, les institutions locales peuvent recevoir un service amélioré sans recevoir l’histoire de ce qui a été appris. Elles ne peuvent pas examiner les cas locaux qui ont orienté le changement, les erreurs jugées acceptables, les termes supprimés ou l’autorité qui a signé la promotion. Elles héritent du comportement tout en perdant la mémoire institutionnelle qui leur permettrait de le contester.</p>
+
+                <p>La souveraineté exige un registre d’évolution portable. Un consortium linguistique doit pouvoir conserver ses cas d’évaluation, ses traductions rejetées, ses décisions terminologiques et ses rôles d’approbation lorsque le modèle sous-jacent change. Une institution publique doit pouvoir exporter les différences de politique, les résumés de traces et les points de restauration liés à ses services. Une coopérative créative doit pouvoir montrer comment une restriction est entrée dans le système actif et si une optimisation ultérieure l’a affaiblie. Le registre doit voyager avec le jugement de l’institution au lieu de rester un effet secondaire privé de la boucle d’entraînement d’un fournisseur.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>registre d’évolution</strong> : une infrastructure qui enregistre, évalue, autorise, promeut, observe et inverse les changements apportés au harnais d’un agent. Il se situe entre les traces opérationnelles et le déploiement en production. Son unité de valeur est une amélioration explicable, testée indépendamment, approuvée localement, promue avec prudence et annulable sans détruire l’histoire qui l’a rendue possible.</p>
+
+                <ul>
+                    <li><strong>Registres des mutations :</strong> inventaires versionnés des compétences, outils, règles de mémoire, instructions, arêtes de graphe, protections et dépendances ;</li>
+                    <li><strong>Systèmes de rejeu hors ligne et de réserve :</strong> bacs à sable comparant les candidats aux références sur des cas ordinaires, adversariaux, multilingues et à conséquences élevées ;</li>
+                    <li><strong>Contrôles de promotion :</strong> approbations signées, double garde, déploiement progressif, contrôles de politique et suspensions automatiques lorsqu’un seuil de risque est franchi ;</li>
+                    <li><strong>Registres de décision et de refus :</strong> dossiers append-only des preuves, de l’autorité, du désaccord, du retour arrière et des raisons pour lesquelles une amélioration proposée a été refusée ;</li>
+                    <li><strong>Archives institutionnelles portables :</strong> exports préservant les traces, les cas de test, les politiques, la terminologie et les points de reprise entre modèles, runtimes et fournisseurs.</li>
+                </ul>
+
+                <p>Le capital doit examiner l’histoire des améliorations au lieu de célébrer une promesse d’auto-amélioration. L’opérateur peut-il montrer la référence et le candidat sur les mêmes cas ? Les métriques sont-elles protégées contre la boucle qui les optimise ? Une autorité locale peut-elle refuser une mutation sans perdre le service ? Le système conserve-t-il les cas auxquels le candidat a échoué ? Un nouveau fournisseur peut-il reconstruire la frontière approuvée à partir du registre exporté ? Combien de temps faut-il pour revenir en arrière, et quelles mémoires ou permissions sont restaurées avec cette opération ?</p>
+
+                <p>La page de la Commission européenne consacrée à l’AI Act place la journalisation, la documentation, la supervision humaine, la robustesse, la cybersécurité, l’exactitude et la surveillance après mise sur le marché parmi les obligations liées aux systèmes à haut risque. Un registre d’évolution donne à ces termes une surface d’ingénierie. Il ne rend pas à lui seul un système conforme et ne résout pas toutes les questions politiques. Il rend le changement assez visible pour être gouverné par une institution, examiné par un régulateur et transmis à une équipe héritière.</p>
+
+                <h2>Tester le fossile avant de faire confiance à l’avenir</h2>
+
+                <p>Commencez par une capacité étroite que l’agent est autorisé à améliorer. Figez une référence. Réunissez des cas ordinaires, des cas limites, des exemples dans les langues locales, des refus et des situations où le coût d’une mauvaise action est élevé. Laissez la boucle d’évolution proposer une modification délimitée. Évaluez-la sur un jeu de réserve protégé et avec un réviseur indépendant. Inscrivez les preuves, l’autorité, les alternatives rejetées, l’étape de déploiement et le chemin de reprise.</p>
+
+                <p>Attaquez ensuite le registre. Retirez l’outil préféré du candidat. Changez de modèle. Révoquez une permission. Restaurez le harnais précédent. Demandez à un second opérateur de reconstruire la raison de la promotion. Si l’institution ne peut pas reproduire sa frontière de décision à partir de sa propre archive, le système s’est amélioré sans devenir plus souverain.</p>
+
+                <p>Un agent capable changera. C’est la raison de lui donner une boucle d’apprentissage. La réussite institutionnelle consiste à faire en sorte que chaque changement important laisse un fossile : une trace durable des preuves, de l’autorité, de l’échec et du choix qui ont produit la version suivante. Une machine peut évoluer rapidement ; le droit d’un peuple de comprendre et de gouverner cette évolution doit rester plus lent, plus profond et intact.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/" target="_blank" rel="noopener">Google Developers Blog, « Self evolving AI in practice: Six emerging enterprise patterns » (18 décembre 2026).</a> Décrit l’auto-évolution gouvernée dans les harnais, la sécurité, les opérations, le marketing, les ventes et les graphes de connaissances, avec évaluation hors ligne, traces de trajectoire, scores multi-objectifs, déploiement progressif et retour arrière.</li>
+                    <li><a href="https://developers.googleblog.com/architecting-governed-self-evolving-ai-agents-on-gemini-agent-platform/" target="_blank" rel="noopener">Google Developers Blog, « Architecting Governed, Self-Evolving AI Agents on Google Cloud » (22 octobre 2026).</a> Décrit les changements opérationnels signés, les contrôles de politique, la vérification cryptographique, l’auto-critique causale, la mémoire et l’approbation humaine des changements permanents.</li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Risk Management Framework » (mise à jour du 9 décembre 2026).</a> Annonce le projet de Super Intelligence Risk Management Framework 2.0 et la période de commentaires publics, en présentant la fiabilité comme une question de conception, de développement, d’utilisation et d’évaluation.</li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">Commission européenne, « AI Act » (dernière mise à jour du 27 novembre 2026).</a> Décrit la journalisation, la documentation, la supervision humaine, la robustesse, la cybersécurité, l’exactitude et la surveillance après mise sur le marché parmi les obligations associées aux systèmes d’IA à haut risque.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

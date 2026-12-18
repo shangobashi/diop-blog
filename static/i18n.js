@@ -233,6 +233,7 @@
         'article.entry182':     { en: 'Diop Daily #182 — November 2026', fr: 'Diop Quotidien n°182 — Novembre 2026' },
         'article.entry202':     { en: 'Diop Daily #202 — December 2026', fr: 'Diop Quotidien n°202 — Décembre 2026' },
         'article.entry203':     { en: 'Diop Daily #203 — December 2026', fr: 'Diop Quotidien n°203 — Décembre 2026' },
+        'article.entry204':     { en: 'Diop Daily #204 — December 2026', fr: 'Diop Quotidien n°204 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -245,6 +246,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-204': {
+        title: {
+            en: 'The Agent Should Keep Its Fossils',
+            fr: 'L’agent doit conserver ses fossiles'
+        },
+        excerpt: {
+            en: 'Self-evolving agents will change their own harnesses, rules, and tools, but institutions still need to see the rejected versions and evidence behind each promotion. The investable layer is an evolution ledger that preserves authority, rollback, and the memory of how a machine became better.',
+            fr: 'Les agents capables de s’améliorer modifieront leurs propres harnais, règles et outils, mais les institutions doivent encore voir les versions rejetées et les preuves de chaque promotion. La couche investissable est un registre d’évolution qui préserve l’autorité, le retour arrière et la mémoire de la manière dont une machine est devenue meilleure.'
+        }
+    },
     'diop-daily-203': {
         title: {
             en: 'A Culture Has a Right to Refuse the Dataset',

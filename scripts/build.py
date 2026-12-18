@@ -106,8 +106,13 @@ def verify_post_integrity(posts):
     # Similarity is a guardrail, not a literary censor: 0.80 catches cloned
     # entries while allowing adjacent research topics to share vocabulary.
     for i, left in enumerate(posts):
+        left_words = left['english_body'].split()[:2500]
         for right in posts[i + 1:]:
-            ratio = SequenceMatcher(None, left['english_body'][:12000], right['english_body'][:12000]).ratio()
+            right_words = right['english_body'].split()[:2500]
+            # Compare normalized word sequences rather than raw HTML text. This
+            # preserves the 0.80 clone guard while keeping archive-scale builds
+            # bounded as the journal grows.
+            ratio = SequenceMatcher(None, left_words, right_words).ratio()
             if ratio >= 0.80:
                 failures.append(f"near-duplicate English body ({ratio:.3f}): {left['id']} vs {right['id']}")
 
