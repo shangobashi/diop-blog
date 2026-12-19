@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Offline Agent Has a Jurisdiction — Diop Research</title>
+    <meta name="description" content="On-device agent APIs are turning phones and laptops into local execution boundaries. The investable layer is a device agency runtime that binds models to permissions, local memory, offline recovery, and accountable cloud handoff."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry205">Diop Daily #205 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 19, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>on-device agents · local authority · mobile infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Offline Agent Has a Jurisdiction</h1>
+
+                <p><em>Field note, December 19, 2026.</em> A phone used to be a terminal for remote services. It is becoming a place where a model can remember a session, inspect local records, call application functions, and complete an action while the network is absent. That change gives the device a jurisdiction: a bounded territory of data, tools, permissions, memory, and consequences that a remote model cannot automatically inherit.</p>
+
+                <p>The public signals are now concrete. Android’s November developer guidance describes an intelligence system in which agents can orchestrate functions across apps, while its ML Kit Agent API documents multi-turn on-device sessions, typed tools, local context, guardrails, and explicit session eviction. Google’s December work on MedGemma 2 shows an offline, tool-enabled health workflow grounded in local reference documents, including a deployment path for phones, laptops, and browsers. Google’s December 17 LiteRT release describes faster local inference on desktops and laptops, with lower energy use on some neural-processing-unit paths and no requirement to send every request to the cloud.</p>
+
+                <blockquote>
+                    <p>An offline agent is still acting for someone. The absence of a network does not remove the need for authority; it makes the boundary visible.</p>
+                </blockquote>
+
+                <h2>The device is becoming an execution boundary</h2>
+
+                <p>Cloud systems made it natural to think of an agent as a remote service with a user attached. The device-first pattern reverses the order. The model may live beside the photographs, messages, documents, sensors, local database, and application functions that give an action its meaning. A request can be planned, executed, and reviewed without leaving the physical or legal perimeter of the device.</p>
+
+                <p>Android’s AppFunctions and ML Kit materials show how this boundary is being assembled. An application can expose self-describing functions for an agent to discover and invoke. An on-device runner can maintain a session, call typed tools, stream events, and keep conversation history in local memory. The platform can also distinguish a local integration from a remote MCP path when the workflow depends on end-to-end encryption, sensitive data, device sensors, local execution, or the absence of a server endpoint.</p>
+
+                <p>This is more than a privacy feature. It changes what the system can know about the action. A local calendar function may see a private schedule without exporting it. A cooperative inventory app may expose stock and payment conditions only to an authorized device session. A health workflow may retrieve a document supplied by a clinic and cite it while offline. A translation tool may preserve a local-language exchange through a connectivity interruption instead of turning every sentence into a request to a distant service.</p>
+
+                <p>The device is therefore a small jurisdiction. It has a population of records, a set of recognized authorities, a territory in which data may remain, a law of permitted actions, and a procedure for what happens when the boundary is exceeded.</p>
+
+                <h2>Offline changes the meaning of permission</h2>
+
+                <p>A cloud permission check can consult a central policy at the moment of action. An offline agent may have to act on a credential, policy snapshot, capability token, or cached rule whose freshness is limited. The system needs to know whether the permission is still valid, what can be done without a network, and which actions must wait for a fresh confirmation.</p>
+
+                <p>This creates a practical distinction between local execution and local authority. A model can run locally while the app still grants it too much power. A function can be declared with a careful name while its implementation touches more data than the description suggests. A session can remain private while preserving a memory that the user expected to disappear. A device can continue to act through an outage while no one can reconstruct which policy version authorized the action.</p>
+
+                <p>A responsible device agency layer must carry at least these fields:</p>
+
+                <ul>
+                    <li><strong>Principal:</strong> the person, household, organization, or service for whom the agent is acting;</li>
+                    <li><strong>Local capability:</strong> the exact app function, sensor, record class, or device operation available to the session;</li>
+                    <li><strong>Permission window:</strong> the time, connectivity state, transaction limit, and policy version under which the capability may be used;</li>
+                    <li><strong>Memory scope:</strong> what the session may retain, where it is stored, how long it survives, and who can delete it;</li>
+                    <li><strong>Cloud boundary:</strong> the conditions under which data, a plan, or a result may leave the device and what must remain local;</li>
+                    <li><strong>Recovery path:</strong> the record, queue, human review, or refusal state that handles a failed or incomplete action.</li>
+                </ul>
+
+                <p>These are operational questions, not decorative privacy language. Consider a phone that is asked to reorder medicine while offline. It may have an old address, an expired authorization, a cached price, and a local model that can produce a plausible confirmation. The safe action may be to prepare a draft, preserve the evidence, and wait for a fresh settlement path. The device needs a way to distinguish preparation from commitment.</p>
+
+                <h2>Local memory is useful because it can be bounded</h2>
+
+                <p>The Android ML Kit Agent API describes session history kept in memory, isolated by session identifier, with explicit deletion and cleanup methods. That detail matters. Local memory can lower latency and preserve continuity, but it can also become a silent accumulation of sensitive context. A device agency runtime should treat memory as a governed resource rather than as an invisible convenience.</p>
+
+                <p>Session memory needs a lifecycle. It should state when a conversation begins, which functions it can reach, what facts entered the active context, when a session is suspended, and what deletion means for cached embeddings, tool results, drafts, and logs. A local agent should be able to forget without losing the institutional record that a high-consequence action was proposed and refused. The distinction between user memory and accountability evidence must remain explicit.</p>
+
+                <p>Google’s MedGemma 2 example offers a useful pattern for local knowledge. The model can ground an answer in reference documents indexed on-device, so an institution can update the documents and re-index them without retraining the model. The important asset is not simply the model file. It is the relationship between the local corpus, the retrieval index, the citation, the permitted use, and the moment at which the answer was produced.</p>
+
+                <h2>African mobile infrastructure needs the boundary</h2>
+
+                <p>In many African environments, the mobile device is a more durable point of access than a continuous broadband connection. Power interruptions, expensive data, uneven coverage, shared devices, multiple languages, and locally administered services all shape whether an agent can be trusted. An architecture that assumes the cloud is always reachable imports a dependency that users experience as a failed public service.</p>
+
+                <p>Device agency can support a different form of sovereignty. A community health worker can carry approved guidance and local retrieval material into a low-connectivity setting. A language tool can preserve a conversation long enough to finish a translation or create a reviewable draft. A cooperative can expose inventory, member records, or payment preparation through functions whose authority stays within its own application. A school can provide exercises and feedback on devices that do not send every learner’s response to an external platform.</p>
+
+                <p>Local execution alone does not create sovereignty. The device must be locally governable. Institutions need the ability to define which tools exist, whose language names them, which records they touch, which model may call them, and how a person can correct an action. They also need portable exports: the session policy, local documents, evaluation cases, terminology, and audit evidence should remain recoverable when a phone is replaced, a model is updated, or a platform changes its terms.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>device agency runtime</strong>: infrastructure that binds an on-device model to local functions, permissions, memory, offline policies, cloud boundaries, and recovery evidence. It sits between the operating system and the agent application. Its unit of value is a local action that remains useful during disconnection and remains answerable after reconnection.</p>
+
+                <ul>
+                    <li><strong>Capability brokers:</strong> registries that expose app functions to agents with typed inputs, local ownership, permission scope, and refusal states;</li>
+                    <li><strong>Offline policy engines:</strong> systems that decide which actions may proceed with a cached authority, which require a fresh network check, and which must become drafts;</li>
+                    <li><strong>Local memory managers:</strong> session stores that separate temporary context, durable user memory, retrieval indexes, and accountability records with explicit deletion rules;</li>
+                    <li><strong>Hybrid handoff controls:</strong> routers that decide what can leave the device, what must be redacted, and how a cloud result returns with provenance and a changed-state record;</li>
+                    <li><strong>Device evaluation and repair:</strong> tests for battery, latency, language, tool safety, stale permissions, interrupted transactions, and recovery across real hardware conditions.</li>
+                </ul>
+
+                <p>Capital should inspect the boundary rather than count the number of local model downloads. Can the operator show which function was exposed, to which principal, under which policy version? What happens when the credential is stale? Can a user delete a session without erasing the evidence required to resolve a dispute? Does a cloud fallback preserve the local language and data restrictions? Can the organization migrate its device policies and evaluation record to another runtime?</p>
+
+                <p>The strongest products will serve institutions that cannot treat disconnection as an exceptional event: clinics, schools, field operations, cooperatives, local-language services, logistics networks, cultural archives, and households with sensitive records. Their revenue may come from device management, regulated workflows, app-function infrastructure, offline evaluation, policy distribution, and support for hybrid deployments. The defensible asset is the governed relationship between a device, a person, a local capability, and the authority to act.</p>
+
+                <h2>Test the jurisdiction before trusting the agent</h2>
+
+                <p>Start with one device, one local function, and one action whose consequence is easy to understand. Define the principal, the permitted records, the memory lifetime, the offline window, the cloud boundary, and the recovery route. Test the happy path while connected, then remove the network, change the time, revoke the permission, rotate the device, delete the session, and interrupt the action halfway through.</p>
+
+                <p>Ask a second operator to reconstruct the result from the local record. Ask the user what the agent was allowed to remember. Ask the institution whether the action can be corrected without depending on the original model provider. Measure stale-permission refusals, offline completion rate, recovery latency, local-language error, memory deletion coverage, cloud-boundary violations, and the proportion of actions that return with evidence a person can inspect.</p>
+
+                <p>The offline agent is not a miniature cloud. It is a situated actor with a territory, a memory, and a mandate. The institutions that build durable intelligence will define those limits before they celebrate autonomy. A device becomes sovereign infrastructure when it can act locally, refuse precisely, recover honestly, and return its decisions to the people whose lives gave the action meaning.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developer.android.com/blog/posts/android-intelligence-system-in-app-agents-ads" target="_blank" rel="noopener">Android Developers, “What’s new in intelligent apps at the Android Developer Summit” (November 5, 2026).</a> Describes Android’s intelligence system, AppFunctions, local Android MCP, on-device Agentic APIs, session orchestration, guardrails, and hybrid local/cloud workflows.</li>
+                    <li><a href="https://developer.android.com/ai/gemini-nano/mlkit-agent-api" target="_blank" rel="noopener">Android Developers, “Build agentic workflows with Gemini Nano.”</a> Documents on-device multi-turn agents, typed tools, local context, session identifiers, memory deletion, lifecycle management, and explicit failure states.</li>
+                    <li><a href="https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/" target="_blank" rel="noopener">Google Developers Blog, “Bringing Health AI to the Edge with MedGemma 2” (December 8, 2026).</a> Describes offline, tool-enabled health workflows, local reference retrieval with citations, quantized deployment, and portability across mobile, desktop, and web. Vendor claims are treated as technical design evidence, not independent outcome data.</li>
+                    <li><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/" target="_blank" rel="noopener">Google Developers Blog, “Run Gemma 4 faster on desktop with new LiteRT accelerators” (December 17, 2026).</a> Describes local desktop inference, portable accelerator backends, offline operation, and vendor-reported speed and energy benchmarks across GPU and NPU paths.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’agent hors ligne a une juridiction</h1>
+
+                <p><em>Note de terrain, 19 décembre 2026.</em> Un téléphone était autrefois un terminal pour des services distants. Il devient un lieu où un modèle peut conserver une session, consulter des dossiers locaux, appeler des fonctions d’application et accomplir une action lorsque le réseau est absent. Cette transformation donne à l’appareil une juridiction : un territoire délimité de données, d’outils, de permissions, de mémoire et de conséquences qu’un modèle distant ne peut pas hériter automatiquement.</p>
+
+                <p>Les signaux publics sont maintenant concrets. Les recommandations publiées par Android en novembre décrivent un système d’intelligence dans lequel les agents peuvent orchestrer des fonctions entre applications, tandis que l’API Agent de ML Kit documente des sessions locales en plusieurs tours, des outils typés, un contexte conservé sur l’appareil, des garde-fous et la suppression explicite des sessions. Le travail de Google sur MedGemma 2, publié en décembre, montre un workflow de santé hors ligne et outillé, fondé sur des documents de référence locaux, avec une voie de déploiement sur téléphones, ordinateurs portables et navigateurs. La publication LiteRT du 17 décembre décrit une inférence locale plus rapide sur les ordinateurs de bureau et les portables, avec une consommation réduite sur certains parcours utilisant une unité de traitement neuronal, sans devoir envoyer chaque requête vers le cloud.</p>
+
+                <blockquote>
+                    <p>Un agent hors ligne agit toujours pour quelqu’un. L’absence de réseau ne supprime pas l’autorité nécessaire ; elle rend la frontière visible.</p>
+                </blockquote>
+
+                <h2>L’appareil devient une frontière d’exécution</h2>
+
+                <p>Les systèmes cloud ont rendu naturel le fait de considérer un agent comme un service distant auquel un utilisateur est rattaché. Le modèle orienté appareil inverse l’ordre. Le modèle peut se trouver à côté des photographies, des messages, des documents, des capteurs, de la base locale et des fonctions d’application qui donnent son sens à une action. Une requête peut être planifiée, exécutée et examinée sans quitter le périmètre physique ou juridique de l’appareil.</p>
+
+                <p>Les documents Android sur AppFunctions et ML Kit montrent comment cette frontière se construit. Une application peut exposer des fonctions auto-décrites qu’un agent découvre et invoque. Un runner local peut maintenir une session, appeler des outils typés, diffuser des événements et conserver l’historique de la conversation dans la mémoire de l’appareil. La plateforme peut aussi distinguer une intégration locale d’un chemin MCP distant lorsque le workflow dépend du chiffrement de bout en bout, de données sensibles de l’appareil, de capteurs, d’une exécution locale ou de l’absence d’endpoint serveur.</p>
+
+                <p>Il s’agit de davantage qu’une fonctionnalité de confidentialité. Cette architecture modifie ce que le système peut savoir de l’action. Une fonction de calendrier locale peut consulter un agenda privé sans l’exporter. Une application d’inventaire coopératif peut exposer le stock et les conditions de paiement uniquement à une session autorisée sur l’appareil. Un workflow de santé peut récupérer un document fourni par une clinique et le citer hors ligne. Un outil de traduction peut préserver un échange en langue locale pendant une coupure de connexion au lieu de transformer chaque phrase en requête adressée à un service distant.</p>
+
+                <p>L’appareil devient donc une petite juridiction. Il possède une population de dossiers, un ensemble d’autorités reconnues, un territoire où les données peuvent rester, une loi des actions permises et une procédure pour les cas où la frontière est dépassée.</p>
+
+                <h2>Le hors-ligne change le sens de la permission</h2>
+
+                <p>Un contrôle de permission dans le cloud peut consulter une politique centrale au moment de l’action. Un agent hors ligne doit parfois agir à partir d’un justificatif, d’un instantané de politique, d’un jeton de capacité ou d’une règle mise en cache dont la fraîcheur est limitée. Le système doit savoir si la permission reste valide, ce qui peut être accompli sans réseau et quelles actions doivent attendre une confirmation actualisée.</p>
+
+                <p>Cette situation crée une distinction pratique entre exécution locale et autorité locale. Un modèle peut fonctionner localement alors que l’application lui accorde encore trop de pouvoir. Une fonction peut porter un nom précis alors que son implémentation touche davantage de données que la description ne le laisse croire. Une session peut rester privée tout en conservant une mémoire que l’utilisateur pensait éphémère. Un appareil peut continuer à agir pendant une panne alors que personne ne peut reconstruire la version de la politique qui a autorisé l’action.</p>
+
+                <p>Une couche responsable d’agence sur l’appareil doit porter au moins les champs suivants :</p>
+
+                <ul>
+                    <li><strong>Principal :</strong> la personne, le foyer, l’organisation ou le service pour lequel l’agent agit ;</li>
+                    <li><strong>Capacité locale :</strong> la fonction d’application, le capteur, la classe de dossiers ou l’opération de l’appareil accessible à la session ;</li>
+                    <li><strong>Fenêtre de permission :</strong> le moment, l’état de la connexion, la limite de transaction et la version de politique sous lesquels la capacité peut être utilisée ;</li>
+                    <li><strong>Périmètre de mémoire :</strong> ce que la session peut conserver, le lieu de stockage, la durée de conservation et les personnes qui peuvent supprimer cette mémoire ;</li>
+                    <li><strong>Frontière cloud :</strong> les conditions dans lesquelles une donnée, un plan ou un résultat peut sortir de l’appareil, ainsi que les éléments qui doivent y rester ;</li>
+                    <li><strong>Voie de reprise :</strong> le dossier, la file, la revue humaine ou l’état de refus qui traite une action échouée ou incomplète.</li>
+                </ul>
+
+                <p>Ce sont des questions opérationnelles, et non un vocabulaire de confidentialité ajouté pour la forme. Imaginons un téléphone auquel on demande de renouveler un médicament hors ligne. Il peut disposer d’une ancienne adresse, d’une autorisation expirée, d’un prix mis en cache et d’un modèle local capable de produire une confirmation plausible. L’action sûre consiste peut-être à préparer un brouillon, conserver les preuves et attendre une voie de règlement actualisée. L’appareil doit distinguer la préparation de l’engagement.</p>
+
+                <h2>La mémoire locale est utile parce qu’elle peut être bornée</h2>
+
+                <p>L’API Agent de ML Kit décrit un historique de session conservé en mémoire, isolé par identifiant de session, avec des méthodes explicites de suppression et de nettoyage. Ce détail compte. La mémoire locale peut réduire la latence et préserver la continuité, mais elle peut aussi devenir une accumulation silencieuse de contexte sensible. Un runtime d’agence sur appareil doit traiter la mémoire comme une ressource gouvernée, et non comme une commodité invisible.</p>
+
+                <p>La mémoire de session a besoin d’un cycle de vie. Elle doit indiquer quand une conversation commence, quelles fonctions elle peut atteindre, quels faits sont entrés dans le contexte actif, quand une session est suspendue et ce que la suppression signifie pour les embeddings mis en cache, les résultats d’outils, les brouillons et les journaux. Un agent local doit pouvoir oublier sans perdre le dossier institutionnel attestant qu’une action importante a été proposée et refusée. La distinction entre mémoire de l’utilisateur et preuve de responsabilité doit rester explicite.</p>
+
+                <p>L’exemple MedGemma 2 de Google offre un modèle utile pour le savoir local. Le modèle peut ancrer une réponse dans des documents de référence indexés sur l’appareil, ce qui permet à une institution de mettre à jour les documents et de reconstruire l’index sans réentraîner le modèle. L’actif important n’est donc pas seulement le fichier de modèle. Il s’agit de la relation entre le corpus local, l’index de recherche, la citation, l’usage autorisé et le moment où la réponse a été produite.</p>
+
+                <h2>L’infrastructure mobile africaine a besoin de cette frontière</h2>
+
+                <p>Dans de nombreux environnements africains, l’appareil mobile constitue un point d’accès plus durable qu’une connexion haut débit continue. Les coupures d’électricité, le coût des données, l’irrégularité de la couverture, les appareils partagés, les langues multiples et les services administrés localement déterminent la possibilité de faire confiance à un agent. Une architecture qui suppose que le cloud est toujours accessible importe une dépendance que les utilisateurs vivent comme un service public défaillant.</p>
+
+                <p>L’agence sur appareil peut soutenir une autre forme de souveraineté. Un agent de santé communautaire peut transporter des conseils approuvés et des documents de recherche locaux vers une zone à faible connectivité. Un outil linguistique peut préserver une conversation assez longtemps pour terminer une traduction ou créer un brouillon révisable. Une coopérative peut exposer ses stocks, ses dossiers de membres ou la préparation d’un paiement à travers des fonctions dont l’autorité reste dans sa propre application. Une école peut proposer des exercices et des retours sur des appareils qui n’envoient pas chaque réponse d’élève vers une plateforme extérieure.</p>
+
+                <p>L’exécution locale ne crée pas à elle seule la souveraineté. L’appareil doit être gouvernable localement. Les institutions doivent pouvoir définir les outils disponibles, les noms qui les désignent dans leurs langues, les dossiers qu’ils touchent, le modèle qui peut les appeler et la manière dont une personne peut corriger une action. Elles ont aussi besoin d’exports portables : la politique de session, les documents locaux, les cas d’évaluation, la terminologie et les preuves d’audit doivent rester récupérables lorsqu’un téléphone est remplacé, qu’un modèle est mis à jour ou qu’une plateforme modifie ses conditions.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>runtime d’agence sur appareil</strong> : une infrastructure qui relie un modèle local aux fonctions, permissions, mémoires, politiques hors ligne, frontières cloud et preuves de reprise de l’appareil. Il se situe entre le système d’exploitation et l’application agentique. Son unité de valeur est une action locale qui reste utile pendant la déconnexion et qui demeure imputable après la reconnexion.</p>
+
+                <ul>
+                    <li><strong>Courtiers de capacités :</strong> registres exposant aux agents les fonctions des applications avec des entrées typées, un propriétaire local, un périmètre de permission et des états de refus ;</li>
+                    <li><strong>Moteurs de politique hors ligne :</strong> systèmes décidant quelles actions peuvent se poursuivre avec une autorité mise en cache, lesquelles exigent une vérification réseau et lesquelles doivent devenir des brouillons ;</li>
+                    <li><strong>Gestionnaires de mémoire locale :</strong> magasins de sessions séparant le contexte temporaire, la mémoire durable de l’utilisateur, les index de recherche et les dossiers de responsabilité, avec des règles de suppression explicites ;</li>
+                    <li><strong>Contrôles de transfert hybride :</strong> routeurs décidant ce qui peut quitter l’appareil, ce qui doit être expurgé et la manière dont un résultat cloud revient avec sa provenance et un dossier d’état modifié ;</li>
+                    <li><strong>Évaluation et réparation sur appareil :</strong> tests de batterie, de latence, de langue, de sécurité des outils, de permissions périmées, de transactions interrompues et de reprise sur du matériel réel.</li>
+                </ul>
+
+                <p>Le capital doit examiner la frontière au lieu de compter le nombre de téléchargements d’un modèle local. L’opérateur peut-il montrer quelle fonction a été exposée, à quel principal et sous quelle version de politique ? Que se passe-t-il lorsque le justificatif est périmé ? Un utilisateur peut-il supprimer une session sans effacer les preuves nécessaires au règlement d’un différend ? Un repli vers le cloud conserve-t-il la langue locale et les restrictions de données ? L’organisation peut-elle migrer ses politiques d’appareil et son dossier d’évaluation vers un autre runtime ?</p>
+
+                <p>Les produits les plus solides serviront les institutions qui ne peuvent pas traiter la déconnexion comme un événement exceptionnel : cliniques, écoles, opérations de terrain, coopératives, services en langues locales, réseaux logistiques, archives culturelles et foyers qui gardent des dossiers sensibles. Le chiffre d’affaires peut venir de la gestion des appareils, des workflows réglementés, de l’infrastructure de fonctions d’application, de l’évaluation hors ligne, de la distribution des politiques et du support des déploiements hybrides. L’actif défendable est la relation gouvernée entre un appareil, une personne, une capacité locale et l’autorité d’agir.</p>
+
+                <h2>Tester la juridiction avant de faire confiance à l’agent</h2>
+
+                <p>Commencez avec un appareil, une fonction locale et une action dont la conséquence est facile à comprendre. Définissez le principal, les dossiers permis, la durée de la mémoire, la fenêtre hors ligne, la frontière cloud et la voie de reprise. Testez le parcours normal avec une connexion, puis retirez le réseau, changez l’heure, révoquez la permission, remplacez l’appareil, supprimez la session et interrompez l’action à mi-chemin.</p>
+
+                <p>Demandez à un second opérateur de reconstruire le résultat à partir du dossier local. Demandez à l’utilisateur ce que l’agent avait le droit de mémoriser. Demandez à l’institution si l’action peut être corrigée sans dépendre du fournisseur initial du modèle. Mesurez les refus liés aux permissions périmées, le taux de réalisation hors ligne, la latence de reprise, l’erreur en langue locale, la couverture de suppression de la mémoire, les violations de la frontière cloud et la proportion d’actions qui reviennent avec des preuves qu’une personne peut examiner.</p>
+
+                <p>L’agent hors ligne n’est pas un cloud miniature. C’est un acteur situé, avec un territoire, une mémoire et un mandat. Les institutions qui construiront une intelligence durable définiront ces limites avant de célébrer l’autonomie. Un appareil devient une infrastructure souveraine lorsqu’il peut agir localement, refuser avec précision, reprendre honnêtement et rendre ses décisions aux personnes dont la vie a donné son sens à l’action.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developer.android.com/blog/posts/android-intelligence-system-in-app-agents-ads" target="_blank" rel="noopener">Android Developers, « What’s new in intelligent apps at the Android Developer Summit » (5 novembre 2026).</a> Décrit le système d’intelligence d’Android, AppFunctions, Android MCP local, les API Agent sur appareil, l’orchestration des sessions, les garde-fous et les workflows hybrides locaux et cloud.</li>
+                    <li><a href="https://developer.android.com/ai/gemini-nano/mlkit-agent-api" target="_blank" rel="noopener">Android Developers, « Build agentic workflows with Gemini Nano ».</a> Documente les agents locaux en plusieurs tours, les outils typés, le contexte sur appareil, les identifiants de session, la suppression de mémoire, le cycle de vie et les états d’échec explicites.</li>
+                    <li><a href="https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/" target="_blank" rel="noopener">Google Developers Blog, « Bringing Health AI to the Edge with MedGemma 2 » (8 décembre 2026).</a> Décrit des workflows de santé hors ligne et outillés, la recherche locale avec citations, le déploiement quantifié et la portabilité entre mobile, ordinateur et web. Les affirmations du fournisseur sont traitées comme des éléments de conception technique, non comme des données indépendantes de résultats.</li>
+                    <li><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/" target="_blank" rel="noopener">Google Developers Blog, « Run Gemma 4 faster on desktop with new LiteRT accelerators » (17 décembre 2026).</a> Décrit l’inférence locale sur ordinateur, les backends portables pour accélérateurs, le fonctionnement hors ligne et des benchmarks de vitesse et d’énergie rapportés par le fournisseur sur des parcours GPU et NPU.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

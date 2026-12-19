@@ -234,6 +234,7 @@
         'article.entry202':     { en: 'Diop Daily #202 — December 2026', fr: 'Diop Quotidien n°202 — Décembre 2026' },
         'article.entry203':     { en: 'Diop Daily #203 — December 2026', fr: 'Diop Quotidien n°203 — Décembre 2026' },
         'article.entry204':     { en: 'Diop Daily #204 — December 2026', fr: 'Diop Quotidien n°204 — Décembre 2026' },
+        'article.entry205':     { en: 'Diop Daily #205 — December 2026', fr: 'Diop Quotidien n°205 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -246,6 +247,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-205': {
+        title: {
+            en: 'The Offline Agent Has a Jurisdiction',
+            fr: 'L’agent hors ligne a une juridiction'
+        },
+        excerpt: {
+            en: 'On-device agents are turning phones and laptops into local execution boundaries where models can use private data and app functions without a continuous cloud connection. The investable layer is a device agency runtime that binds local action to permissions, memory, offline recovery, and accountable cloud handoff.',
+            fr: 'Les agents sur appareil transforment les téléphones et les ordinateurs portables en frontières d’exécution locales où les modèles peuvent utiliser des données privées et des fonctions d’application sans connexion cloud continue. La couche investissable est un runtime d’agence sur appareil qui relie l’action locale aux permissions, à la mémoire, à la reprise hors ligne et au transfert cloud responsable.'
+        }
+    },
     'diop-daily-204': {
         title: {
             en: 'The Agent Should Keep Its Fossils',
