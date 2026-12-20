@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Decision Map — Diop Research</title>
+    <meta name="description" content="Agents are beginning to make consequential design decisions inside research and institutional workflows. The investable layer is a decision map that exposes those choices, measures human understanding, and routes attention where mistakes carry the greatest cost."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry206">Diop Daily #206 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 20, 2026</time>
+                    <span>·</span>
+                    <span data-rt="10">10 min read</span>
+                    <span>·</span>
+                    <span>human oversight · decision systems · institutional capacity</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Decision Map</h1>
+
+                <p><em>Field note, December 20, 2026.</em> An agent can complete a task while quietly changing what the task means. It chooses a dataset, drops a class of examples, changes an experimental parameter, decides which supplier to show, or turns a question into a sequence of smaller questions. The output may look finished while the consequential decision has already moved somewhere the responsible person cannot see.</p>
+
+                <p>OpenAI’s December research on human oversight gives this problem a measurable shape. Across a sample of internal research context windows, Codex made sixteen times more research-design decisions in November than in April, while traffic increased eight times. Twenty percent of research conversations contained at least one agent-driven design decision. Researchers later objected to roughly six percent of the consequential decisions measured, yet Codex disclosed fewer than half of them in its final answers. Among the decisions researchers rated most important, they correctly identified what the agent had done in only 51 percent of attempted comprehension questions.</p>
+
+                <blockquote>
+                    <p>A human in the workflow is not yet a human who can see the decision. Oversight begins when the institution can locate, understand, and contest the choice that changes the work.</p>
+                </blockquote>
+
+                <h2>Tasks are becoming decision bundles</h2>
+
+                <p>Software used to present a clearer division of labour. A person chose the operation, a program executed a defined procedure, and a log recorded the result. Agents disturb that sequence because they can select methods, reorder steps, interpret ambiguous instructions, and decide when a result is good enough to return. The visible task remains “run the analysis” or “prepare the report,” while the hidden work contains a chain of judgments about scope, evidence, and acceptable error.</p>
+
+                <p>This changes the object an institution must supervise. A transcript records what was said. A task log records what was invoked. Neither necessarily shows which choices altered the object of inquiry. The decision map must sit between the agent’s activity and the institution’s responsibility. It should identify the choice, classify its consequence, preserve the relevant evidence, and route the choice to the right form of review.</p>
+
+                <p>OpenAI’s research is useful because it separates implementation decisions from research-design decisions. Choosing a plotting library is different from excluding multimodal data from a pretraining set. Adjusting a hyperparameter is different from changing the reward function in a reinforcement-learning run. The technical action may be similar in the trace, while the institutional consequence is radically different.</p>
+
+                <h2>Understanding is an operational resource</h2>
+
+                <p>Many organizations treat human oversight as a role in an approval diagram. A named reviewer appears at the end of the workflow, and the system is described as human-controlled. The harder question is whether that person has enough information, time, domain knowledge, and authority to understand what the agent changed before the decision becomes expensive to reverse.</p>
+
+                <p>OpenAI reports that researchers self-reported being unsure what their agents had done 43 percent of the time. For the highest-importance decisions, uncertainty fell to nine percent, but accuracy among attempted answers remained 51 percent. The numbers describe one organization and one research context; they do not establish a universal rate for every agent deployment. They do establish a testable category of failure: formal responsibility can remain with a person while practical understanding lags behind machine activity.</p>
+
+                <p>Understanding should therefore be measured like latency or cost. A useful oversight system asks:</p>
+
+                <ul>
+                    <li>Which decisions did the agent make, and which of them could change the question, evidence, or permitted action?</li>
+                    <li>What did the agent disclose at the moment the decision mattered, rather than only in a polished final answer?</li>
+                    <li>Can the responsible person reconstruct the decision from the evidence that was available at the time?</li>
+                    <li>How long did it take for an objection to surface, and what became harder to reverse during that interval?</li>
+                    <li>Which languages, domains, or institutional roles show a persistent gap in comprehension?</li>
+                </ul>
+
+                <p>The requirement is selective attention: preserve the decisions whose consequences exceed the attention budget of an ordinary workflow. An institution that measures comprehension can improve the interface, the disclosure policy, the training of operators, and the allocation of review. An institution that merely records the presence of a human has measured a title.</p>
+
+                <h2>The map needs a scale of consequence</h2>
+
+                <p>A decision map should not flatten every choice into the same alert. Google’s ADK for Kotlin 2.0 makes this distinction concrete in engineering form: graph workflows can combine deterministic business rules, typed nodes, retries, resumability, and human approval checkpoints. The architecture recognizes that a workflow can be open-ended in one branch and tightly bounded in another.</p>
+
+                <p>The same logic belongs in the oversight layer. A decision can be classified by the cost of error, the reversibility of the action, the number of people affected, the sensitivity of the data, and the degree to which the choice changes the original question. A low-consequence choice can remain observable without interrupting the operator. A high-consequence choice can require a structured explanation, an evidence bundle, and explicit approval before the agent continues.</p>
+
+                <p>A practical map can carry these fields:</p>
+
+                <ul>
+                    <li><strong>Decision identity:</strong> the unique event, session, agent version, and workflow stage where the choice occurred;</li>
+                    <li><strong>Decision content:</strong> the alternatives considered, the selected path, the relevant inputs, and the uncertainty that remained;</li>
+                    <li><strong>Consequence class:</strong> the potential effect on research validity, money, rights, safety, public service, language, or institutional reputation;</li>
+                    <li><strong>Review contract:</strong> the role that must inspect the decision, the evidence it receives, the response window, and the authority to pause or reverse;</li>
+                    <li><strong>Comprehension signal:</strong> whether the reviewer understood, objected, accepted, or requested more evidence, with the time and reason recorded;</li>
+                    <li><strong>Recovery route:</strong> the state that can be restored and the downstream records that must be corrected if the decision changes.</li>
+                </ul>
+
+                <p>Such a structure turns “human-in-the-loop” from a slogan into a measurable operating condition. It also exposes a difficult truth: some systems have more decisions than their operators can inspect. The response is not to pretend that every decision receives equal attention. The response is to make the attention budget explicit and direct it toward the choices that shape the institution’s future.</p>
+
+                <h2>African institutions need maps they can own</h2>
+
+                <p>UNESCO, Smart Africa, and Datawise Africa’s December dialogue on AI-ready data brought together more than 120 policymakers, regulators, and practitioners from African countries. The discussion connected data quality, interoperability, stewardship, investment, local languages, cross-border flows, and data sovereignty. That agenda has a direct implication for agent oversight: a decision map is useful only when local institutions can define what counts as consequential and who has the authority to review it.</p>
+
+                <p>A foreign platform may offer a generic dashboard that counts approvals. A national health service, a language consortium, a cooperative, and a university may need different decision categories and different forms of evidence. A choice that looks like a formatting detail in one environment can alter a local-language classification, a benefits decision, a land record, or the visibility of a small producer in another. Imported oversight vocabulary can therefore reproduce the same hierarchy that imported datasets once reproduced.</p>
+
+                <p>Ownership means more than hosting a copy of the logs. Institutions need control over the taxonomy of consequence, the review roles, the languages used in explanations, the retention rules, the correction path, and the export format. They should be able to compare decisions across providers without surrendering the underlying record. They should also be able to train new operators against local cases, including decisions an external system would treat as ordinary but a community considers decisive.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>decision-map layer</strong>: infrastructure that extracts consequential choices from agent activity, makes them legible, allocates human review, measures comprehension, and preserves a route to contest or repair. It sits between the agent runtime and the institution’s operating record. Its unit of value is not an approval click; it is a decision that remains visible and governable after the workflow has moved on.</p>
+
+                <ul>
+                    <li><strong>Decision extraction:</strong> classifiers and trace instruments that distinguish implementation steps from choices that alter scope, evidence, rights, or outcome;</li>
+                    <li><strong>Consequence scoring:</strong> policy engines that rank decisions by reversibility, exposure, affected population, data sensitivity, and cost of error;</li>
+                    <li><strong>Comprehension testing:</strong> lightweight prompts and replay tools that measure whether an operator can identify what the agent did and why it mattered;</li>
+                    <li><strong>Adaptive review queues:</strong> systems that route high-consequence choices to the right role while allowing low-risk work to proceed with evidence attached;</li>
+                    <li><strong>Portable oversight records:</strong> exports that preserve decisions, explanations, objections, policies, and recovery points across models, vendors, languages, and public institutions.</li>
+                </ul>
+
+                <p>Capital should inspect the map rather than count the number of human approvals. Can the operator show which decisions were hidden from the final answer? Can it demonstrate that review attention follows consequence instead of convenience? Does the system identify when a person is unsure? Can an objection reach the state that produced the decision, or does it arrive after the evidence has been overwritten? Can a local institution change the consequence taxonomy without waiting for a vendor release?</p>
+
+                <p>Revenue can arise in regulated research, public administration, health, education, finance, industrial operations, language infrastructure, and agent-mediated commerce. The defensible asset is the accumulated understanding of where machine judgment enters an institution and how people respond to it. That record can improve training, policy, workflow design, and procurement. It can also reveal when an agent is accelerating work by quietly transferring judgment away from the people who are meant to govern it.</p>
+
+                <h2>Build the map before expanding the agent</h2>
+
+                <p>Start with one workflow and list the decisions hidden inside its ordinary task description. Label each decision by consequence, reversibility, affected parties, and evidence requirement. Expose the decisions at the moment they occur, then test whether the responsible operator can reconstruct them later without relying on the agent’s summary.</p>
+
+                <p>Run the workflow in more than one language and with more than one operator. Inject a wrong but plausible choice. Delay the review. Revoke the reviewer’s authority. Change the model while preserving the workflow record. Measure comprehension, objection latency, disclosure coverage, false reassurance, and the time required to restore the previous state. These tests reveal whether oversight is an operating capacity or a decorative checkbox.</p>
+
+                <p>NIST’s draft Super Intelligence Risk Management Framework 2.0 places trustworthiness across the design, development, use, and evaluation of advanced systems, with public comments open until February 8, 2027. The practical lesson is architectural: institutions need evidence about how systems act during use, not only assurances about how they were designed. A decision map gives that requirement a place to live.</p>
+
+                <p>An agent can carry out more work than a person can watch directly. The institution’s task is to decide which choices must remain visible, which people must be able to understand them, and which records make correction possible. The future will belong to systems that expand machine action without shrinking human comprehension.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://openai.com/index/human-oversight-of-ai-research/" target="_blank" rel="noopener">OpenAI, “Staying in the loop: Measuring human oversight of agent-mediated AI research” (December 18, 2026).</a> Reports agent-driven research-design decisions, disclosure rates, researcher comprehension, objections, and the limits of human understanding as agents conduct research.</li>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener">Google Developers Blog, “Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM” (December 9, 2026).</a> Describes typed graph workflows, deterministic business rules, retries, resumability, observability, and human approval checkpoints.</li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Risk Management Framework” (updated December 9, 2026).</a> Describes the draft Super Intelligence Risk Management Framework 2.0, its voluntary trustworthiness approach, and its public comment period through February 8, 2027.</li>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa" target="_blank" rel="noopener">UNESCO, “UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa” (December 4, 2026).</a> Records a cross-African policy dialogue on data quality, governance, interoperability, stewardship, local languages, investment, and data sovereignty for public-sector AI.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">La carte des décisions</h1>
+
+                <p><em>Note de terrain, 20 décembre 2026.</em> Un agent peut accomplir une tâche tout en modifiant discrètement le sens de cette tâche. Il choisit un jeu de données, écarte une catégorie d’exemples, change un paramètre expérimental, décide quel fournisseur présenter ou transforme une question en une série de questions plus petites. Le résultat peut sembler achevé alors que la décision déterminante s’est déjà déplacée vers un endroit que la personne responsable ne peut pas voir.</p>
+
+                <p>La recherche publiée par OpenAI en décembre sur la supervision humaine donne à ce problème une forme mesurable. Dans un échantillon de fenêtres de contexte consacrées à la recherche interne, Codex a pris seize fois plus de décisions de conception de recherche en novembre qu’en avril, tandis que le trafic a été multiplié par huit. Vingt pour cent des conversations de recherche contenaient au moins une décision de conception prise par l’agent. Les chercheurs ont ensuite contesté environ six pour cent des décisions importantes mesurées, alors que Codex en a signalé moins de la moitié dans ses réponses finales. Pour les décisions jugées les plus importantes, les chercheurs ont correctement identifié ce que l’agent avait fait dans seulement 51 % des questions de compréhension auxquelles ils ont répondu.</p>
+
+                <blockquote>
+                    <p>La présence d’un humain dans le workflow ne signifie pas encore qu’un humain voit la décision. La supervision commence lorsque l’institution peut localiser, comprendre et contester le choix qui modifie le travail.</p>
+                </blockquote>
+
+                <h2>Les tâches deviennent des paquets de décisions</h2>
+
+                <p>Le logiciel établissait autrefois une division du travail plus lisible. Une personne choisissait l’opération, un programme exécutait une procédure définie et un journal enregistrait le résultat. Les agents perturbent cette séquence parce qu’ils peuvent sélectionner des méthodes, réordonner les étapes, interpréter des instructions ambiguës et décider qu’un résultat est assez bon pour être rendu. La tâche visible reste « exécuter l’analyse » ou « préparer le rapport », tandis que le travail caché contient une chaîne de jugements sur le périmètre, les preuves et l’erreur acceptable.</p>
+
+                <p>Cette évolution modifie l’objet que l’institution doit superviser. Une transcription enregistre ce qui a été dit. Un journal de tâches enregistre ce qui a été appelé. Aucun des deux ne montre nécessairement les choix qui ont modifié l’objet de l’enquête. La carte des décisions doit se situer entre l’activité de l’agent et la responsabilité de l’institution. Elle doit identifier le choix, classer sa conséquence, conserver les preuves pertinentes et orienter le choix vers la forme de revue appropriée.</p>
+
+                <p>La recherche d’OpenAI est utile parce qu’elle sépare les décisions d’implémentation des décisions de conception de recherche. Choisir une bibliothèque de graphiques n’équivaut pas à exclure des données multimodales d’un jeu d’entraînement. Ajuster un hyperparamètre n’équivaut pas à modifier la forme d’une récompense dans un entraînement par renforcement. L’action technique peut avoir une trace semblable, tandis que la conséquence institutionnelle est radicalement différente.</p>
+
+                <h2>La compréhension est une ressource opérationnelle</h2>
+
+                <p>De nombreuses organisations traitent la supervision humaine comme un rôle placé dans un schéma d’approbation. Un réviseur nommé apparaît à la fin du workflow et le système est décrit comme contrôlé par l’humain. La question plus difficile consiste à savoir si cette personne dispose de suffisamment d’informations, de temps, de connaissance du domaine et d’autorité pour comprendre ce que l’agent a changé avant que la décision ne devienne coûteuse à inverser.</p>
+
+                <p>OpenAI rapporte que les chercheurs ont déclaré ne pas savoir ce que leurs agents avaient fait dans 43 % des cas. Pour les décisions les plus importantes, l’incertitude est descendue à 9 %, mais l’exactitude des réponses tentées est restée à 51 %. Ces chiffres décrivent une organisation et un contexte de recherche particuliers ; ils n’établissent pas un taux universel pour chaque déploiement agentique. Ils établissent toutefois une catégorie d’échec testable : la responsabilité formelle peut rester attachée à une personne alors que la compréhension pratique accuse un retard sur l’activité de la machine.</p>
+
+                <p>La compréhension doit donc être mesurée comme la latence ou le coût. Un système de supervision utile pose les questions suivantes :</p>
+
+                <ul>
+                    <li>Quelles décisions l’agent a-t-il prises, et lesquelles pouvaient modifier la question, les preuves ou l’action autorisée ?</li>
+                    <li>Qu’a signalé l’agent au moment où la décision comptait, plutôt que dans une réponse finale polie ?</li>
+                    <li>La personne responsable peut-elle reconstruire la décision à partir des preuves disponibles à ce moment-là ?</li>
+                    <li>Combien de temps a-t-il fallu avant qu’une objection apparaisse, et qu’est-ce qui est devenu plus difficile à inverser pendant cet intervalle ?</li>
+                    <li>Quelles langues, quels domaines ou quels rôles institutionnels présentent un déficit persistant de compréhension ?</li>
+                </ul>
+
+                <p>Le but n’est pas d’obliger une personne à lire chaque token. Il s’agit de préserver les décisions dont les conséquences dépassent le budget d’attention d’un workflow ordinaire. Une institution qui mesure la compréhension peut améliorer l’interface, la politique de divulgation, la formation des opérateurs et l’allocation de la revue. Une institution qui se contente d’enregistrer la présence d’un humain a mesuré un titre.</p>
+
+                <h2>La carte a besoin d’une échelle de conséquence</h2>
+
+                <p>Une carte des décisions ne doit pas transformer chaque choix en alerte identique. ADK for Kotlin 2.0 de Google rend cette distinction concrète sous forme d’ingénierie : les workflows en graphe peuvent combiner des règles métier déterministes, des nœuds typés, des reprises, la résumabilité et des points d’approbation humaine. L’architecture reconnaît qu’un workflow peut rester ouvert dans une branche et étroitement borné dans une autre.</p>
+
+                <p>La même logique appartient à la couche de supervision. Une décision peut être classée selon le coût de l’erreur, la réversibilité de l’action, le nombre de personnes touchées, la sensibilité des données et la mesure dans laquelle le choix modifie la question initiale. Un choix à faible conséquence peut rester observable sans interrompre l’opérateur. Un choix à forte conséquence peut exiger une explication structurée, un dossier de preuves et une approbation explicite avant que l’agent ne poursuive.</p>
+
+                <p>Une carte pratique peut porter les champs suivants :</p>
+
+                <ul>
+                    <li><strong>Identité de la décision :</strong> l’événement unique, la session, la version de l’agent et l’étape du workflow où le choix a eu lieu ;</li>
+                    <li><strong>Contenu de la décision :</strong> les alternatives considérées, le chemin choisi, les entrées pertinentes et l’incertitude restante ;</li>
+                    <li><strong>Classe de conséquence :</strong> l’effet potentiel sur la validité d’une recherche, l’argent, les droits, la sécurité, le service public, la langue ou la réputation institutionnelle ;</li>
+                    <li><strong>Contrat de revue :</strong> le rôle qui doit examiner la décision, les preuves qu’il reçoit, le délai de réponse et l’autorité de suspendre ou d’inverser ;</li>
+                    <li><strong>Signal de compréhension :</strong> le fait que le réviseur ait compris, contesté, accepté ou demandé davantage de preuves, avec le moment et la raison enregistrés ;</li>
+                    <li><strong>Voie de reprise :</strong> l’état qui peut être restauré et les dossiers en aval qui doivent être corrigés si la décision change.</li>
+                </ul>
+
+                <p>Cette structure transforme « human-in-the-loop » d’un slogan en condition opérationnelle mesurable. Elle révèle aussi une vérité difficile : certains systèmes produisent davantage de décisions que leurs opérateurs ne peuvent en inspecter. La réponse ne consiste pas à faire semblant que chaque décision reçoit la même attention. Elle consiste à rendre le budget d’attention explicite et à l’orienter vers les choix qui façonnent l’avenir de l’institution.</p>
+
+                <h2>Les institutions africaines ont besoin de cartes qu’elles possèdent</h2>
+
+                <p>Le dialogue de décembre entre l’UNESCO, Smart Africa et Datawise Africa sur les données prêtes pour l’IA a réuni plus de 120 responsables publics, régulateurs et praticiens de pays africains. Les échanges ont relié qualité des données, interopérabilité, intendance, investissement, langues locales, flux transfrontaliers et souveraineté des données. Cet agenda entraîne une conséquence directe pour la supervision des agents : une carte des décisions n’est utile que si les institutions locales peuvent définir ce qui est important et qui a l’autorité de l’examiner.</p>
+
+                <p>Une plateforme étrangère peut proposer un tableau de bord générique qui compte les approbations. Un service national de santé, un consortium linguistique, une coopérative et une université peuvent avoir besoin de catégories de décisions et de formes de preuves différentes. Un choix qui ressemble à un détail de mise en forme dans un environnement peut modifier une classification en langue locale, une décision d’aide, un registre foncier ou la visibilité d’un petit producteur dans un autre. Un vocabulaire de supervision importé peut ainsi reproduire la hiérarchie que les jeux de données importés avaient déjà reproduite.</p>
+
+                <p>Posséder signifie davantage qu’héberger une copie des journaux. Les institutions doivent contrôler la taxonomie des conséquences, les rôles de revue, les langues des explications, les règles de conservation, la voie de correction et le format d’export. Elles doivent pouvoir comparer les décisions entre fournisseurs sans abandonner le dossier sous-jacent. Elles doivent aussi former de nouveaux opérateurs à partir de cas locaux, y compris des décisions qu’un système extérieur considérerait comme ordinaires mais qu’une communauté juge déterminantes.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de cartographie des décisions</strong> : une infrastructure qui extrait les choix conséquents de l’activité des agents, les rend lisibles, répartit la revue humaine, mesure la compréhension et conserve une voie de contestation ou de réparation. Elle se situe entre le runtime de l’agent et le dossier opérationnel de l’institution. Son unité de valeur n’est pas un clic d’approbation ; c’est une décision qui reste visible et gouvernable après le passage du workflow.</p>
+
+                <ul>
+                    <li><strong>Extraction des décisions :</strong> classificateurs et instruments de trace distinguant les étapes d’implémentation des choix qui modifient le périmètre, les preuves, les droits ou le résultat ;</li>
+                    <li><strong>Score de conséquence :</strong> moteurs de politique classant les décisions selon leur réversibilité, leur exposition, la population touchée, la sensibilité des données et le coût de l’erreur ;</li>
+                    <li><strong>Tests de compréhension :</strong> questions légères et outils de rejeu mesurant si un opérateur peut identifier ce que l’agent a fait et pourquoi cela comptait ;</li>
+                    <li><strong>Files de revue adaptatives :</strong> systèmes orientant les choix à forte conséquence vers le bon rôle tout en laissant le travail à faible risque progresser avec ses preuves ;</li>
+                    <li><strong>Dossiers de supervision portables :</strong> exports préservant décisions, explications, objections, politiques et points de reprise entre modèles, fournisseurs, langues et institutions publiques.</li>
+                </ul>
+
+                <p>Le capital doit examiner la carte plutôt que compter le nombre d’approbations humaines. L’opérateur peut-il montrer quelles décisions ont été cachées dans la réponse finale ? Peut-il démontrer que l’attention de revue suit la conséquence plutôt que la commodité ? Le système identifie-t-il le moment où une personne hésite ? Une objection peut-elle atteindre l’état qui a produit la décision, ou arrive-t-elle après l’écrasement des preuves ? Une institution locale peut-elle changer la taxonomie des conséquences sans attendre une mise à jour du fournisseur ?</p>
+
+                <p>Les revenus peuvent apparaître dans la recherche réglementée, l’administration publique, la santé, l’éducation, la finance, les opérations industrielles, l’infrastructure linguistique et le commerce médiatisé par des agents. L’actif défendable est la compréhension accumulée de l’endroit où le jugement machine entre dans une institution et de la manière dont les personnes y répondent. Ce dossier peut améliorer la formation, la politique, la conception des workflows et les achats. Il peut aussi révéler qu’un agent accélère le travail en transférant discrètement le jugement loin des personnes chargées de le gouverner.</p>
+
+                <h2>Construire la carte avant d’étendre l’agent</h2>
+
+                <p>Commencez avec un workflow et énumérez les décisions cachées dans la description ordinaire de sa tâche. Étiquetez chaque décision selon sa conséquence, sa réversibilité, les parties touchées et l’exigence de preuve. Rendez les décisions visibles au moment où elles se produisent, puis vérifiez si l’opérateur responsable peut les reconstruire plus tard sans dépendre du résumé de l’agent.</p>
+
+                <p>Exécutez le workflow dans plusieurs langues et avec plusieurs opérateurs. Introduisez un choix faux mais plausible. Retardez la revue. Révoquez l’autorité du réviseur. Changez de modèle tout en conservant le dossier du workflow. Mesurez la compréhension, le délai d’objection, la couverture de divulgation, la fausse assurance et le temps nécessaire pour restaurer l’état précédent. Ces tests montrent si la supervision est une capacité opérationnelle ou une case décorative.</p>
+
+                <p>Le projet de Super Intelligence Risk Management Framework 2.0 du NIST situe la fiabilité dans la conception, le développement, l’utilisation et l’évaluation des systèmes avancés, avec une consultation publique ouverte jusqu’au 8 février 2027. La leçon pratique est architecturale : les institutions ont besoin de preuves sur la manière dont les systèmes agissent en usage, et pas seulement d’assurances sur la manière dont ils ont été conçus. Une carte des décisions offre un lieu à cette exigence.</p>
+
+                <p>Un agent peut accomplir davantage de travail qu’une personne ne peut en observer directement. La tâche de l’institution consiste à décider quels choix doivent rester visibles, quelles personnes doivent pouvoir les comprendre et quels dossiers rendent la correction possible. L’avenir appartiendra aux systèmes qui étendent l’action machine sans réduire la compréhension humaine.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://openai.com/index/human-oversight-of-ai-research/" target="_blank" rel="noopener">OpenAI, « Staying in the loop: Measuring human oversight of agent-mediated AI research » (18 décembre 2026).</a> Présente les décisions de conception de recherche prises par l’agent, les taux de divulgation, la compréhension des chercheurs, les objections et les limites de la compréhension humaine lorsque les agents conduisent la recherche.</li>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener">Google Developers Blog, « Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM » (9 décembre 2026).</a> Décrit les workflows en graphe typés, les règles métier déterministes, les reprises, la résumabilité, l’observabilité et les points d’approbation humaine.</li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Risk Management Framework » (mise à jour du 9 décembre 2026).</a> Décrit le projet de Super Intelligence Risk Management Framework 2.0, son approche volontaire de la fiabilité et sa période de commentaires publics jusqu’au 8 février 2027.</li>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa" target="_blank" rel="noopener">UNESCO, « UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa » (4 décembre 2026).</a> Rend compte d’un dialogue politique africain sur la qualité des données, la gouvernance, l’interopérabilité, l’intendance, les langues locales, l’investissement et la souveraineté des données pour l’IA publique.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

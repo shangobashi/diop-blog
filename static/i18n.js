@@ -235,6 +235,7 @@
         'article.entry203':     { en: 'Diop Daily #203 — December 2026', fr: 'Diop Quotidien n°203 — Décembre 2026' },
         'article.entry204':     { en: 'Diop Daily #204 — December 2026', fr: 'Diop Quotidien n°204 — Décembre 2026' },
         'article.entry205':     { en: 'Diop Daily #205 — December 2026', fr: 'Diop Quotidien n°205 — Décembre 2026' },
+        'article.entry206':     { en: 'Diop Daily #206 — December 2026', fr: 'Diop Quotidien n°206 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -247,6 +248,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-206': {
+        title: {
+            en: 'The Decision Map',
+            fr: 'La carte des décisions'
+        },
+        excerpt: {
+            en: 'Agents are beginning to make consequential design decisions inside research and institutional workflows, often before a responsible person can see them. The investable layer is a decision map that exposes those choices, measures human understanding, and routes attention where mistakes carry the greatest cost.',
+            fr: 'Les agents commencent à prendre des décisions de conception lourdes de conséquences dans les workflows de recherche et les institutions, souvent avant qu’une personne responsable ne puisse les voir. La couche investissable est une carte des décisions qui rend ces choix visibles, mesure la compréhension humaine et dirige l’attention vers les erreurs les plus coûteuses.'
+        }
+    },
     'diop-daily-205': {
         title: {
             en: 'The Offline Agent Has a Jurisdiction',
