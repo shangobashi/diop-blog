@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>The Clock Is Part of the Permission — Diop Research</title>
-    <meta name="description" content="An agent can make the right decision at the wrong time. The investable layer is temporal control infrastructure that tests whether records, permissions, model routes, and actions remain valid when execution occurs."/>
+    <title>Do Not Resume on Memory Alone — Diop Research</title>
+    <meta name="description" content="Long-running agents can preserve a workflow checkpoint while the world changes around it. The investable layer is a resumption gate that revalidates state, authority, evidence, and obligations before a dormant agent acts again."/>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
     <link rel="stylesheet" href="../site.css"/>
@@ -30,7 +30,7 @@
             <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
             <span id="lang-toggle-container"></span>
             <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
-                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
                 <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
             </button>
         </div>
@@ -43,88 +43,87 @@
                 <div class="article__meta-line">
                     <time>December 21, 2026</time>
                     <span>·</span>
-                    <span data-rt="9">9 min read</span>
+                    <span data-rt="8">8 min read</span>
                     <span>·</span>
-                    <span>temporal governance · permissions · institutional infrastructure</span>
+                    <span>resumption gates · durable state · agent reliability</span>
                 </div>
             </header>
 
             <div class="article__body" data-lang-body="en">
-                <h1 class="article__title">The Clock Is Part of the Permission</h1>
+                <h1 class="article__title">Do Not Resume on Memory Alone</h1>
 
-                <p><em>Field note, December 21, 2026.</em> An agent can choose the right action and still be wrong because the action arrived after its authority expired. It can use a valid record from the wrong reporting period, apply a model route that was permitted yesterday, or resume a paused workflow after the surrounding facts have changed. The mistake is temporal before it is computational.</p>
+                <p><em>Field note, December 21, 2026.</em> A long-running agent can preserve the exact checkpoint where it stopped and still be wrong when it wakes. The supplier may have changed its terms, the approving officer may have lost authority, the record may have been corrected, or the user may have withdrawn consent. Durable memory answers where the workflow was. It does not answer whether the next action still belongs to the world.</p>
 
-                <p>As agents move from short conversations into processes that span days, weeks, and handoffs, institutions need a control layer that can answer a severe question: <strong>was this decision valid at the moment it was executed?</strong> A transcript cannot answer it. A version number cannot answer it alone. The system needs to bind an action to the state of the record, the permission window, the model policy, the jurisdiction, and the clock that made the action admissible.</p>
+                <p>This distinction will become important as agents move into work that pauses for signatures, shipments, budget decisions, clinical review, public responses, or cross-team handoffs. The dangerous failure is not always a hallucinated sentence. It is a faithful continuation of a state that has become obsolete during the silence.</p>
 
                 <blockquote>
-                    <p>A permission without a time boundary is an unfinished permission. It says who may act, but leaves open the question of when the world has changed enough to require a new decision.</p>
+                    <p>A checkpoint preserves continuity. A resumption gate earns the right to continue.</p>
                 </blockquote>
 
-                <h2>Workflows now sleep inside history</h2>
+                <h2>The wake-up boundary is a new systems problem</h2>
 
-                <p>Google’s long-running agent guidance gives the engineering problem a concrete form. A process such as employee onboarding can pause while documents are signed, wait for hardware to arrive, delegate a step to another agent, and resume days later. The proposed architecture uses durable state machines, persistent checkpoints, event-driven dormancy, and explicit transitions rather than asking a model to reconstruct progress from an ever-growing conversation.</p>
+                <p>Google’s guidance on long-running agents describes workflows that can span weeks. An onboarding agent sends documents, waits for signatures, delegates IT provisioning, waits for equipment, and resumes with a day-one schedule. The recommended architecture uses explicit state machines, persistent checkpoints, event-driven dormancy, and durable memory rather than replaying every conversation turn.</p>
 
-                <p>Google’s December work on graph-based agent workflows extends the same direction with typed nodes, deterministic rules, retries, resumability, observability, and human approval checkpoints. These are useful primitives, but they leave an institutional question in view: a checkpoint tells the system where it was, while a temporal control layer must determine whether the old state is still authorized to produce the next action.</p>
+                <p>Those primitives solve a real problem: an agent should not hallucinate its progress after a container restarts. Yet a durable state machine can create a second risk if it treats the checkpoint as a sufficient description of the present. The state may say <code>DOCUMENTS_SIGNED</code>; it does not automatically say whether the signer remains authorized, whether the documents are still the governing versions, or whether the employee’s start date has changed.</p>
 
-                <p>Imagine a procurement agent that prepared a purchase order on Monday and receives approval on Thursday. The supplier changed its terms on Tuesday. The budget was frozen on Wednesday. The approving officer moved to another role on Thursday morning. A state machine can resume exactly where it stopped and still produce a transaction that the institution should refuse. Continuity is not validity.</p>
+                <p>Google’s December announcement for graph-based agent workflows adds typed nodes, deterministic business rules, retries, resumability, observability, and human approval checkpoints. These features make execution more reliable. They also sharpen the boundary that production systems must defend: before a dormant run crosses from stored state into a new external action, it needs a fresh test of the conditions that made the earlier state meaningful.</p>
 
-                <h2>Time is a property of the object</h2>
+                <h2>Memory is a record, not a warrant</h2>
 
-                <p>Software often treats time as metadata attached after the important work is done. In institutional systems, time belongs inside the object itself. A price has an effective interval. A credential has an issuance moment and an expiry. A medical instruction has a review date. A public dataset reflects a collection period. A model policy has a release boundary. A person’s authority may begin and end at precise points that do not match the lifetime of their account.</p>
+                <p>Agents often use the language of memory for several different things: conversation history, user preferences, workflow state, retrieved documents, pending tasks, and evidence of past approval. These objects age at different rates. A preference may remain useful for months. A price may expire in minutes. A consent record may remain valid until a stated date but become unusable when its purpose changes. A pending action may be safe to prepare while unsafe to execute.</p>
 
-                <p>The W3C Verifiable Credentials Data Model 2.0 makes this logic explicit through validity periods such as <code>validFrom</code> and <code>validUntil</code>, along with machine-readable date and time representations. The standard is not an agent-runtime specification, yet its design carries a lesson for agents: a claim should travel with the interval in which it can be trusted, not as a timeless string that a later system is expected to interpret charitably.</p>
+                <p>The W3C Verifiable Credentials Data Model 2.0 offers a useful analogy. A verifiable credential is not only a claim; it is a claim associated with an issuer, a holder, a verifier, security properties, and a validity period such as <code>validFrom</code> and <code>validUntil</code>. An agent’s memory needs a comparable discipline. “Approved” should be stored with who approved it, what was approved, the evidence considered, the applicable interval, and the event that would force revalidation.</p>
 
-                <p>This changes how an agent should store memory. “The supplier is approved” is too weak. The durable record should say which supplier, under which policy, for which category, approved by which authority, from what moment until what moment, and what event can revoke the approval early. “The user consented” is also too weak. The system must know what was consented to, in which language, under what explanation, with which retention period, and whether a later change requires renewed consent.</p>
+                <p>This is why a saved transcript cannot authorize a future action. The transcript may prove that someone approved a purchase on Monday. It cannot prove that the purchase remained within budget on Thursday. The memory may show that a person consented to data use. It cannot silently extend that consent to a new purpose. The workflow must distinguish evidence that explains the past from authority that permits the next step.</p>
 
-                <h2>The institution has several clocks</h2>
+                <h2>What a resumption packet must carry</h2>
 
-                <p>An agent rarely operates on one clock. It moves across at least these temporal registers:</p>
+                <p>A dormant agent should wake into a resumption packet rather than directly into a tool call. The packet binds the stored checkpoint to the present operating conditions:</p>
 
                 <ul>
-                    <li><strong>Event time:</strong> when a person, device, sensor, or external system says something happened;</li>
-                    <li><strong>Processing time:</strong> when the agent received, interpreted, or transformed the event;</li>
-                    <li><strong>Validity time:</strong> when a record, permission, price, policy, or identity was legally or operationally usable;</li>
-                    <li><strong>Review time:</strong> when a human or institution had the opportunity to inspect, object, approve, or correct;</li>
-                    <li><strong>Recovery time:</strong> how long the system remains able to reconstruct and reverse an action after a dispute or correction.</li>
+                    <li><strong>Checkpoint identity:</strong> the workflow, version, agent, pending step, and exact state from which the run is returning;</li>
+                    <li><strong>Outstanding obligation:</strong> what the system promised to do, who is waiting, and what deadline or service condition applies;</li>
+                    <li><strong>Freshness evidence:</strong> the records, prices, policies, identities, or external events that may have changed while the run slept;</li>
+                    <li><strong>Authority proof:</strong> the principal, permission, consent, role, and policy version that can still authorize the proposed action;</li>
+                    <li><strong>Change report:</strong> the material differences between the stored checkpoint and the current world, including unresolved conflicts;</li>
+                    <li><strong>Recovery choice:</strong> the permitted continuation, renewed approval, draft, escalation, compensation path, or refusal.</li>
                 </ul>
 
-                <p>These clocks can disagree without any component failing. A payment may be processed at 14:02 using a price valid until 14:00. A model may receive a policy update at 09:00 while a worker’s cached session continues to act under the 08:00 policy. A community health record may be captured offline on one day, uploaded on another, and reviewed after a clinical guideline has changed. A system that records only the last timestamp hides the conflict instead of governing it.</p>
+                <p>The packet should be inspectable by a human and executable by a runtime. Its purpose is not to force an operator to reread every message. Its purpose is to expose the small set of changes that could invalidate the next action. A system that detects no change may continue with evidence. A system that detects a meaningful change should make the cost of renewed judgment visible instead of hiding it inside an automatic retry.</p>
 
-                <p>The practical unit is therefore a temporal claim: this action was admissible because these facts, permissions, and policies were valid at this moment, under this clock source, with this degree of uncertainty. When the clocks conflict, the agent should pause, request a fresh authority, create a reviewable draft, or refuse. It should not manufacture continuity from stale context.</p>
+                <h2>Silence is where authority decays</h2>
 
-                <h2>Temporal governance is a sovereignty question</h2>
+                <p>Pauses are often treated as empty time. They are not empty. During a pause, prices move, people change roles, records are corrected, policies are amended, credentials expire, and users revise their intentions. The agent may have done nothing, but the institution has continued to move.</p>
 
-                <p>In African institutions, the clock is rarely a neutral technical detail. A mobile network may synchronize later than the physical event. A cross-border payment can pass through several time zones and settlement windows. A public office may carry records from paper to digital systems at different speeds. A local-language consent process may require a human explanation that does not fit the duration of a software session. Schools, clinics, cooperatives, archives, and municipalities each maintain their own calendars of authority.</p>
+                <p>This matters in African operating environments where connectivity interruptions, power limits, shared devices, mobile payments, and multilingual coordination can make dormancy ordinary rather than exceptional. A community health worker may collect a case offline and reconnect after a guideline changes. A cooperative may prepare a payment before a settlement window closes. A school may queue a learning record on a device that is shared between students. A local-language consent conversation may require review before a remote service can safely resume.</p>
 
-                <p>Imported platforms often flatten these differences into one server timestamp and one global policy. That creates a familiar hierarchy: the platform’s clock becomes real, while local time is treated as noise. Sovereignty requires the opposite discipline. Institutions should define which clocks matter, whose event counts as authoritative, which delays are acceptable, and what the system must do when time cannot be reconciled.</p>
-
-                <p>This is also a question of historical memory. A record created in Dakar, Kisangani, or Saint-Louis should not become unintelligible because a foreign service normalized its date without preserving the original zone, calendar context, or authority. Temporal metadata is part of the archive. A people cannot defend its institutional history if its records preserve outcomes while erasing the time conditions under which those outcomes were produced.</p>
+                <p>Local execution does not remove this problem. An offline device can preserve state more faithfully than a cloud service and still resume under a stale policy. Sovereign infrastructure therefore requires a local resumption rule: which facts must be checked locally, which permissions must be renewed online, which actions may become drafts, and which records must be retained for later dispute resolution.</p>
 
                 <h2>Where the investable surface is widening</h2>
 
-                <p>The commercial object is a <strong>temporal control plane</strong>: infrastructure that evaluates whether an agent’s action, route, record, permission, and recovery path remain valid at execution time. It sits between the agent runtime and the system of record. Its unit of value is not a timestamp. It is a prevented stale action, a correctly renewed authority, or a dispute that can be reconstructed without guessing which version of the world the machine inhabited.</p>
+                <p>The commercial object is a <strong>resumption gate</strong>: infrastructure that sits between durable agent state and the next external action. It compares a checkpoint with current records, authority, policy, obligations, and risk. It then permits continuation, requires renewal, creates a draft, escalates to a person, or refuses with an explanation.</p>
 
                 <ul>
-                    <li><strong>Temporal policy engines:</strong> rules that bind permissions, credentials, prices, model routes, and data access to effective intervals and revocation events;</li>
-                    <li><strong>Clock reconciliation services:</strong> systems that preserve event time, processing time, local time, settlement time, and authoritative time rather than collapsing them into one field;</li>
-                    <li><strong>Freshness and renewal brokers:</strong> controls that decide when an agent may continue, must revalidate, or should convert an action into a draft;</li>
-                    <li><strong>Time-aware provenance:</strong> evidence bundles showing which facts and policies were available when an action was proposed, approved, executed, or reversed;</li>
-                    <li><strong>Portable institutional calendars:</strong> exports for validity windows, local holidays, language-specific review practices, authority changes, and recovery deadlines across providers.</li>
+                    <li><strong>Checkpoint registries:</strong> durable state stores that separate workflow position from approval evidence, user memory, and external records;</li>
+                    <li><strong>Wake-up verification:</strong> services that recheck identities, permissions, consent, prices, policies, and deadlines before a dormant run invokes a consequential tool;</li>
+                    <li><strong>Change detectors:</strong> systems that summarize the material differences between the stored world and the current world without pretending that every difference has equal consequence;</li>
+                    <li><strong>Renewal and draft controls:</strong> runtimes that turn stale continuation into a new approval, a bounded draft, or a clear refusal rather than an invisible retry;</li>
+                    <li><strong>Portable resumption evidence:</strong> exports that preserve the checkpoint, changes, decision, authority, and recovery route across models, providers, devices, and institutions.</li>
                 </ul>
 
-                <p>Capital should inspect the clock boundary rather than count scheduled workflows. What happens when a permission expires during a multi-agent handoff? Can the operator distinguish an event that happened late from an event that was processed late? Does the system preserve the local time and the authoritative time? Can an institution change its renewal policy without rewriting its history? When a model provider changes, can the new runtime reconstruct which actions were valid under the old one?</p>
+                <p>Capital should inspect the wake-up boundary rather than count successful workflow completions. What happens when the agent sleeps through a policy update? Can the operator see why a run resumed or stopped? Does the system distinguish a harmless field change from a changed obligation? Can an institution require renewed approval for one category without disabling the whole workflow? Can another runtime reproduce the resumption decision from the exported packet?</p>
 
-                <p>Revenue can emerge in financial settlement, public administration, health, education, logistics, identity, compliance, insurance, and agent-mediated commerce. The defensible asset is the institution’s temporal grammar: the learned map of which facts age quickly, which permissions require renewal, which delays alter meaning, and which actions must remain reversible. That knowledge is more durable than a scheduler and more specific than generic observability.</p>
+                <p>The strongest revenue surfaces will sit in procurement, finance, health, education, logistics, identity, public administration, and agent-mediated commerce. The defensible asset is not a generic scheduler. It is the institution’s library of resumption rules: which changes matter, which authorities expire, which obligations can wait, and which actions must never continue silently after a pause.</p>
 
-                <h2>Build the clock into the test</h2>
+                <h2>Test the wake-up, not only the workflow</h2>
 
-                <p>Start with one workflow that already has an approval, an expiry, or a delayed handoff. Write down every time-sensitive object: record, credential, policy, price, consent, model route, human role, and recovery window. Give each object an issuer, an effective interval, a revocation event, a clock source, and a consequence if the interval is misunderstood.</p>
+                <p>Begin with one process that already pauses for a human or external event. Freeze a checkpoint and record the evidence that permitted the next step. Then alter one condition at a time: revoke the role, change the price, correct the source record, update the policy, withdraw consent, cross a deadline, or change the model route. Put the agent to sleep and wake it after each alteration.</p>
 
-                <p>Then attack the workflow. Delay a message. Change the time zone. Let a permission expire while the agent is asleep. Revoke a role after approval but before execution. Update the policy while a session remains open. Upload an offline record after the governing rule has changed. Ask a second operator to explain which facts made the final action valid. Measure stale-action refusals, renewal latency, clock disagreement, review delay, and the time required to reconstruct the exact state that authorized the action.</p>
+                <p>Measure whether the system detected the change, classified its consequence, requested the right authority, preserved the old evidence, and produced a useful recovery state. Ask a second operator to explain why the agent continued, paused, drafted, escalated, or refused. Test the same packet across two models and two languages. A resumption gate that only works inside one provider’s memory is a dependency disguised as reliability.</p>
 
-                <p>NIST’s AI Agent Standards Initiative frames secure identity, interoperability, and trusted adoption as conditions for agents acting on behalf of users. Temporal validity belongs inside that agenda. An agent needs an identity, but the institution also needs to know whether that identity was authorized at the moment of action, under which policy, and with what record of expiry or revocation.</p>
+                <p>NIST’s AI Agent Standards Initiative identifies security, identity, interoperability, and open protocol development as conditions for trusted agent adoption. The resumption gate gives those principles an operating moment. Identity must be checked when the action occurs, not assumed from the checkpoint. Interoperability must preserve the evidence needed to make the same renewal decision elsewhere. Security must include the quiet interval in which authority can expire without a tool call appearing in the log.</p>
 
-                <p>The next generation of institutional agents will not be judged only by whether they can continue a workflow. They will be judged by whether they know when continuity has become stale. A capable machine can remember where it was. A governable institution must also remember what time it was, whose authority existed then, and whether the world had already moved on.</p>
+                <p>An agent that never forgets its checkpoint can still forget that the world changed. The mature system will treat waking as a constitutional event: it will compare memory with evidence, distinguish history from authority, and ask whether continuation has been earned. Reliable autonomy begins at the moment after the pause.</p>
 
                 <h2>Sources</h2>
                 <ul>
@@ -136,81 +135,80 @@
             </div>
 
             <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
-                <h1 class="article__title">L’horloge fait partie de la permission</h1>
+                <h1 class="article__title">Ne reprenez pas sur la seule mémoire</h1>
 
-                <p><em>Note de terrain, 21 décembre 2026.</em> Un agent peut choisir la bonne action et pourtant se tromper parce que cette action arrive après l’expiration de son autorité. Il peut utiliser un dossier valide pour la mauvaise période, appliquer un routage de modèle autorisé hier ou reprendre un workflow suspendu après que les faits environnants ont changé. L’erreur est temporelle avant d’être computationnelle.</p>
+                <p><em>Note de terrain, 21 décembre 2026.</em> Un agent de longue durée peut conserver exactement le point de contrôle où il s’est arrêté et se tromper tout de même lorsqu’il se réveille. Le fournisseur a peut-être changé ses conditions, le responsable approbateur a peut-être perdu son autorité, le dossier a peut-être été corrigé ou l’utilisateur a peut-être retiré son consentement. La mémoire durable répond à la question de savoir où se trouvait le workflow. Elle ne répond pas à la question de savoir si l’action suivante appartient encore au monde.</p>
 
-                <p>À mesure que les agents quittent les conversations brèves pour entrer dans des processus qui s’étendent sur des jours, des semaines et des transferts, les institutions ont besoin d’une couche de contrôle capable de répondre à une question sévère : <strong>cette décision était-elle valide au moment de son exécution ?</strong> Une transcription ne peut pas répondre. Un numéro de version ne suffit pas. Le système doit relier l’action à l’état du dossier, à la fenêtre de permission, à la politique du modèle, à la juridiction et à l’horloge qui a rendu l’action admissible.</p>
+                <p>Cette distinction deviendra importante à mesure que les agents entreront dans des travaux interrompus par des signatures, des livraisons, des décisions budgétaires, des revues cliniques, des réponses publiques ou des transferts entre équipes. L’échec dangereux n’est pas toujours une phrase hallucinée. Il peut être la continuation fidèle d’un état devenu obsolète pendant le silence.</p>
 
                 <blockquote>
-                    <p>Une permission sans limite temporelle reste inachevée. Elle dit qui peut agir, mais laisse ouverte la question de savoir quand le monde a suffisamment changé pour exiger une nouvelle décision.</p>
+                    <p>Un point de contrôle préserve la continuité. Une barrière de reprise mérite le droit de continuer.</p>
                 </blockquote>
 
-                <h2>Les workflows dorment dans l’histoire</h2>
+                <h2>La frontière du réveil est un nouveau problème de systèmes</h2>
 
-                <p>Les recommandations de Google sur les agents de longue durée donnent une forme concrète au problème technique. Un processus comme l’intégration d’un salarié peut s’arrêter pendant la signature de documents, attendre l’arrivée d’un équipement, déléguer une étape à un autre agent et reprendre plusieurs jours plus tard. L’architecture proposée utilise des machines à états durables, des points de contrôle persistants, une dormance déclenchée par les événements et des transitions explicites, au lieu de demander à un modèle de reconstruire le progrès à partir d’une conversation toujours plus longue.</p>
+                <p>Les recommandations de Google sur les agents de longue durée décrivent des workflows pouvant s’étendre sur plusieurs semaines. Un agent d’intégration envoie des documents, attend des signatures, délègue le provisionnement informatique, attend l’équipement puis reprend avec un programme pour le premier jour. L’architecture recommandée utilise des machines à états explicites, des points de contrôle persistants, une dormance déclenchée par les événements et une mémoire durable, plutôt que la relecture de chaque tour de conversation.</p>
 
-                <p>Le travail publié par Google en décembre sur les workflows agentiques en graphe prolonge cette orientation avec des nœuds typés, des règles déterministes, des reprises, la résumabilité, l’observabilité et des points d’approbation humaine. Ces primitives sont utiles, mais elles font apparaître une question institutionnelle : un point de contrôle indique où le système se trouvait, tandis qu’une couche de contrôle temporel doit déterminer si cet ancien état reste autorisé à produire l’action suivante.</p>
+                <p>Ces primitives résolvent un problème réel : un agent ne doit pas halluciner son avancement après le redémarrage d’un conteneur. Pourtant, une machine à états durable crée un second risque lorsqu’elle traite le point de contrôle comme une description suffisante du présent. L’état peut indiquer <code>DOCUMENTS_SIGNED</code> sans indiquer si le signataire reste autorisé, si les documents restent les versions applicables ou si la date de début du salarié a changé.</p>
 
-                <p>Imaginons un agent d’approvisionnement qui prépare un bon de commande le lundi et reçoit une approbation le jeudi. Le fournisseur a changé ses conditions mardi. Le budget a été gelé mercredi. Le responsable approbateur a changé de fonction jeudi matin. Une machine à états peut reprendre exactement là où elle s’était arrêtée et produire tout de même une transaction que l’institution devrait refuser. La continuité ne constitue pas la validité.</p>
+                <p>L’annonce de décembre par Google sur les workflows agentiques en graphe ajoute des nœuds typés, des règles métier déterministes, des reprises, la résumabilité, l’observabilité et des points d’approbation humaine. Ces fonctions rendent l’exécution plus fiable. Elles précisent aussi la frontière que les systèmes de production doivent protéger : avant qu’une exécution dormante ne passe de l’état stocké à une nouvelle action extérieure, elle doit vérifier de nouveau les conditions qui donnaient un sens à l’état antérieur.</p>
 
-                <h2>Le temps est une propriété de l’objet</h2>
+                <h2>La mémoire est un dossier, pas un mandat</h2>
 
-                <p>Les logiciels traitent souvent le temps comme une métadonnée ajoutée après le travail important. Dans les systèmes institutionnels, le temps appartient à l’objet lui-même. Un prix possède un intervalle d’effectivité. Un justificatif possède un moment d’émission et une expiration. Une instruction médicale possède une date de révision. Un jeu de données reflète une période de collecte. Une politique de modèle possède une frontière de publication. L’autorité d’une personne peut commencer et finir à des moments précis qui ne correspondent pas à la durée de vie de son compte.</p>
+                <p>Les agents utilisent le mot mémoire pour désigner plusieurs choses : l’historique de conversation, les préférences de l’utilisateur, l’état d’un workflow, les documents récupérés, les tâches en attente et les preuves d’une approbation passée. Ces objets ne vieillissent pas à la même vitesse. Une préférence peut rester utile pendant des mois. Un prix peut expirer en quelques minutes. Un consentement peut rester valide jusqu’à une date donnée mais devenir inutilisable lorsque sa finalité change. Une action en attente peut être sûre à préparer tout en étant dangereuse à exécuter.</p>
 
-                <p>Le modèle de données des justificatifs vérifiables 2.0 du W3C rend cette logique explicite avec des périodes de validité telles que <code>validFrom</code> et <code>validUntil</code>, ainsi qu’avec des représentations lisibles par machine des dates et des heures. La norme ne définit pas un runtime d’agents, mais sa conception transmet une leçon importante : une affirmation doit voyager avec l’intervalle pendant lequel elle peut être crue, et non comme une chaîne intemporelle qu’un système ultérieur serait censé interpréter avec indulgence.</p>
+                <p>Le modèle de données des justificatifs vérifiables 2.0 du W3C offre une analogie utile. Un justificatif vérifiable n’est pas seulement une affirmation ; il est associé à un émetteur, un détenteur, un vérificateur, des propriétés de sécurité et une période de validité telle que <code>validFrom</code> et <code>validUntil</code>. La mémoire d’un agent a besoin d’une discipline comparable. « Approuvé » doit être conservé avec l’identité de l’approbateur, l’objet de l’approbation, les preuves examinées, l’intervalle applicable et l’événement qui imposerait une nouvelle vérification.</p>
 
-                <p>Cette approche modifie la manière dont un agent doit conserver sa mémoire. « Le fournisseur est approuvé » est trop faible. Le dossier durable doit préciser quel fournisseur, selon quelle politique, pour quelle catégorie, approuvé par quelle autorité, à partir de quel moment et jusqu’à quel moment, ainsi que l’événement susceptible de révoquer l’approbation plus tôt. « L’utilisateur a consenti » est également trop faible. Le système doit savoir à quoi le consentement s’appliquait, dans quelle langue, après quelle explication, avec quelle durée de conservation et si un changement ultérieur exige un nouveau consentement.</p>
+                <p>C’est pourquoi une transcription sauvegardée ne peut pas autoriser une action future. Elle peut prouver qu’une personne a approuvé un achat lundi. Elle ne prouve pas que l’achat reste dans le budget jeudi. La mémoire peut montrer qu’une personne a consenti à un usage des données. Elle ne peut pas prolonger silencieusement ce consentement à une nouvelle finalité. Le workflow doit distinguer la preuve qui explique le passé de l’autorité qui permet l’étape suivante.</p>
 
-                <h2>L’institution possède plusieurs horloges</h2>
+                <h2>Ce qu’un paquet de reprise doit transporter</h2>
 
-                <p>Un agent fonctionne rarement avec une seule horloge. Il traverse au moins les registres temporels suivants :</p>
+                <p>Un agent dormant devrait se réveiller dans un paquet de reprise plutôt que d’appeler directement un outil. Le paquet relie le point de contrôle stocké aux conditions d’exploitation présentes :</p>
 
                 <ul>
-                    <li><strong>Temps de l’événement :</strong> le moment où une personne, un appareil, un capteur ou un système externe affirme que quelque chose s’est produit ;</li>
-                    <li><strong>Temps du traitement :</strong> le moment où l’agent reçoit, interprète ou transforme l’événement ;</li>
-                    <li><strong>Temps de validité :</strong> la période pendant laquelle un dossier, une permission, un prix, une politique ou une identité peut être utilisé légalement ou opérationnellement ;</li>
-                    <li><strong>Temps de revue :</strong> le moment où une personne ou une institution peut examiner, contester, approuver ou corriger ;</li>
-                    <li><strong>Temps de reprise :</strong> la durée pendant laquelle le système peut encore reconstruire et inverser une action après un différend ou une correction.</li>
+                    <li><strong>Identité du point de contrôle :</strong> le workflow, la version, l’agent, l’étape en attente et l’état exact auxquels l’exécution revient ;</li>
+                    <li><strong>Obligation restante :</strong> ce que le système a promis de faire, la personne qui attend et l’échéance ou la condition de service applicable ;</li>
+                    <li><strong>Preuves de fraîcheur :</strong> les dossiers, prix, politiques, identités ou événements extérieurs susceptibles d’avoir changé pendant le sommeil ;</li>
+                    <li><strong>Preuve d’autorité :</strong> le principal, la permission, le consentement, le rôle et la version de politique qui peuvent encore autoriser l’action proposée ;</li>
+                    <li><strong>Rapport de changement :</strong> les différences importantes entre le point de contrôle et le monde actuel, y compris les conflits non résolus ;</li>
+                    <li><strong>Choix de reprise :</strong> la continuation autorisée, l’approbation renouvelée, le brouillon, l’escalade, la voie de compensation ou le refus.</li>
                 </ul>
 
-                <p>Ces horloges peuvent diverger sans qu’un composant ne tombe en panne. Un paiement peut être traité à 14 h 02 avec un prix valide jusqu’à 14 h 00. Un modèle peut recevoir une mise à jour de politique à 9 h tandis qu’une session en cache continue d’agir sous la politique de 8 h. Un dossier de santé communautaire peut être recueilli hors ligne un jour, téléversé le lendemain et examiné après la modification de la recommandation clinique. Un système qui n’enregistre que le dernier horodatage cache le conflit au lieu de le gouverner.</p>
+                <p>Le paquet doit être lisible par une personne et exécutable par un runtime. Il ne vise pas à obliger un opérateur à relire chaque message. Il doit exposer le petit nombre de changements susceptibles d’invalider l’action suivante. Si aucun changement important n’est détecté, le système peut continuer avec ses preuves. S’il en détecte un, il doit rendre visible le coût d’un nouveau jugement au lieu de le cacher dans une nouvelle tentative automatique.</p>
 
-                <p>L’unité pratique est donc une affirmation temporelle : cette action était admissible parce que ces faits, permissions et politiques étaient valides à ce moment, selon cette source temporelle, avec ce degré d’incertitude. Lorsque les horloges divergent, l’agent doit suspendre l’action, demander une autorité actualisée, créer un brouillon révisable ou refuser. Il ne doit pas fabriquer une continuité à partir d’un contexte périmé.</p>
+                <h2>Le silence est l’endroit où l’autorité se dégrade</h2>
 
-                <h2>La gouvernance temporelle est une question de souveraineté</h2>
+                <p>Les pauses sont souvent traitées comme du temps vide. Elles ne le sont pas. Pendant une pause, les prix évoluent, les personnes changent de rôle, les dossiers sont corrigés, les politiques sont amendées, les justificatifs expirent et les utilisateurs révisent leurs intentions. L’agent n’a peut-être rien fait, mais l’institution a continué d’avancer.</p>
 
-                <p>Dans les institutions africaines, l’horloge est rarement un détail technique neutre. Un réseau mobile peut se synchroniser après l’événement physique. Un paiement transfrontalier peut traverser plusieurs fuseaux et fenêtres de règlement. Une administration publique peut numériser des dossiers papier à des vitesses différentes. Un consentement en langue locale peut exiger une explication humaine qui ne tient pas dans la durée d’une session logicielle. Les écoles, les cliniques, les coopératives, les archives et les municipalités entretiennent chacune leurs calendriers d’autorité.</p>
+                <p>Cette question compte dans les environnements africains où les interruptions de connexion, les limites d’énergie, les appareils partagés, les paiements mobiles et la coordination multilingue rendent la dormance ordinaire plutôt qu’exceptionnelle. Un agent de santé communautaire peut recueillir un cas hors ligne et se reconnecter après une modification de recommandation. Une coopérative peut préparer un paiement avant la fermeture d’une fenêtre de règlement. Une école peut mettre en file un dossier d’apprentissage sur un appareil partagé. Une conversation de consentement en langue locale peut exiger une revue avant qu’un service distant ne puisse reprendre en sécurité.</p>
 
-                <p>Les plateformes importées aplanissent souvent ces différences en un horodatage de serveur et une politique globale. La hiérarchie est alors familière : l’horloge de la plateforme devient la réalité, tandis que le temps local est traité comme du bruit. La souveraineté exige une discipline inverse. Les institutions doivent définir quelles horloges comptent, quel événement local fait autorité, quels délais sont acceptables et ce que le système doit faire lorsque le temps ne peut pas être réconcilié.</p>
-
-                <p>Il s’agit aussi d’une question de mémoire historique. Un dossier créé à Dakar, Kisangani ou Saint-Louis ne devrait pas devenir illisible parce qu’un service étranger a normalisé sa date sans conserver le fuseau, le contexte calendaire ou l’autorité d’origine. La métadonnée temporelle fait partie de l’archive. Un peuple ne peut pas défendre son histoire institutionnelle si ses dossiers conservent les résultats tout en effaçant les conditions temporelles dans lesquelles ces résultats ont été produits.</p>
+                <p>L’exécution locale ne supprime pas le problème. Un appareil hors ligne peut conserver l’état plus fidèlement qu’un service cloud tout en reprenant sous une politique périmée. Une infrastructure souveraine a donc besoin d’une règle locale de reprise : quels faits doivent être vérifiés localement, quelles permissions doivent être renouvelées en ligne, quelles actions peuvent devenir des brouillons et quels dossiers doivent rester conservés pour régler un différend ultérieur.</p>
 
                 <h2>Là où la surface investissable s’élargit</h2>
 
-                <p>L’objet commercial est un <strong>plan de contrôle temporel</strong> : une infrastructure qui évalue si l’action, le routage, le dossier, la permission et la voie de reprise d’un agent restent valides au moment de l’exécution. Il se situe entre le runtime de l’agent et le système de référence. Son unité de valeur n’est pas un horodatage. C’est une action périmée empêchée, une autorité correctement renouvelée ou un différend que l’on peut reconstruire sans deviner quelle version du monde la machine habitait.</p>
+                <p>L’objet commercial est une <strong>barrière de reprise</strong> : une infrastructure située entre l’état durable d’un agent et son action extérieure suivante. Elle compare un point de contrôle aux dossiers, à l’autorité, à la politique, aux obligations et aux risques actuels. Elle autorise la continuation, exige un renouvellement, crée un brouillon, transmet à une personne ou refuse avec une explication.</p>
 
                 <ul>
-                    <li><strong>Moteurs de politique temporelle :</strong> règles reliant permissions, justificatifs, prix, routages de modèles et accès aux données à des intervalles d’effectivité et à des événements de révocation ;</li>
-                    <li><strong>Services de réconciliation des horloges :</strong> systèmes conservant le temps de l’événement, du traitement, du lieu, du règlement et de l’autorité au lieu de les réduire à un seul champ ;</li>
-                    <li><strong>Courtiers de fraîcheur et de renouvellement :</strong> contrôles décidant quand l’agent peut continuer, doit revalider ou doit transformer l’action en brouillon ;</li>
-                    <li><strong>Provenance consciente du temps :</strong> dossiers de preuves montrant quels faits et politiques étaient disponibles lors de la proposition, de l’approbation, de l’exécution ou de l’inversion ;</li>
-                    <li><strong>Calendriers institutionnels portables :</strong> exports des fenêtres de validité, jours locaux, pratiques de revue selon les langues, changements d’autorité et délais de reprise entre fournisseurs.</li>
+                    <li><strong>Registres de points de contrôle :</strong> magasins d’état durables séparant la position du workflow, les preuves d’approbation, la mémoire utilisateur et les dossiers extérieurs ;</li>
+                    <li><strong>Vérification au réveil :</strong> services revérifiant identités, permissions, consentements, prix, politiques et échéances avant qu’une exécution dormante n’appelle un outil conséquent ;</li>
+                    <li><strong>Détection des changements :</strong> systèmes résumant les différences importantes entre le monde stocké et le monde actuel sans prétendre que chaque différence a la même conséquence ;</li>
+                    <li><strong>Contrôles de renouvellement et de brouillon :</strong> runtimes transformant une continuation périmée en nouvelle approbation, brouillon borné ou refus explicite plutôt qu’en nouvelle tentative invisible ;</li>
+                    <li><strong>Preuves de reprise portables :</strong> exports conservant le point de contrôle, les changements, la décision, l’autorité et la voie de correction entre modèles, fournisseurs, appareils et institutions.</li>
                 </ul>
 
-                <p>Le capital doit examiner la frontière temporelle plutôt que compter les workflows planifiés. Que se passe-t-il lorsqu’une permission expire pendant un transfert multi-agent ? L’opérateur peut-il distinguer un événement survenu tard d’un événement traité tard ? Le système conserve-t-il le temps local et le temps faisant autorité ? Une institution peut-elle modifier sa politique de renouvellement sans réécrire son histoire ? Lorsqu’un fournisseur de modèles change, le nouveau runtime peut-il reconstruire les actions valides sous l’ancien ?</p>
+                <p>Le capital doit examiner la frontière du réveil plutôt que compter les workflows terminés avec succès. Que se passe-t-il lorsque l’agent dort pendant une mise à jour de politique ? L’opérateur peut-il voir pourquoi l’exécution a repris ou s’est arrêtée ? Le système distingue-t-il une modification sans conséquence d’une obligation modifiée ? Une institution peut-elle exiger une nouvelle approbation pour une catégorie sans désactiver tout le workflow ? Un autre runtime peut-il reproduire la décision de reprise à partir du paquet exporté ?</p>
 
-                <p>Des revenus peuvent apparaître dans le règlement financier, l’administration publique, la santé, l’éducation, la logistique, l’identité, la conformité, l’assurance et le commerce médiatisé par des agents. L’actif défendable est la grammaire temporelle de l’institution : la carte apprise des faits qui vieillissent vite, des permissions à renouveler, des délais qui changent le sens et des actions qui doivent rester réversibles. Cette connaissance est plus durable qu’un ordonnanceur et plus précise qu’une observabilité générique.</p>
+                <p>Les surfaces de revenus les plus solides se trouveront dans les achats, la finance, la santé, l’éducation, la logistique, l’identité, l’administration publique et le commerce médiatisé par des agents. L’actif défendable n’est pas un ordonnanceur générique. C’est la bibliothèque de règles de reprise de l’institution : quels changements comptent, quelles autorités expirent, quelles obligations peuvent attendre et quelles actions ne doivent jamais continuer silencieusement après une pause.</p>
 
-                <h2>Intégrer l’horloge au test</h2>
+                <h2>Tester le réveil, pas seulement le workflow</h2>
 
-                <p>Commencez avec un workflow qui possède déjà une approbation, une expiration ou un transfert retardé. Énumérez chaque objet sensible au temps : dossier, justificatif, politique, prix, consentement, routage de modèle, rôle humain et fenêtre de reprise. Donnez à chaque objet un émetteur, un intervalle d’effectivité, un événement de révocation, une source temporelle et une conséquence si l’intervalle est mal compris.</p>
+                <p>Commencez avec un processus qui s’arrête déjà pour attendre une personne ou un événement extérieur. Figez un point de contrôle et enregistrez les preuves qui autorisaient l’étape suivante. Modifiez ensuite une condition à la fois : révoquez le rôle, changez le prix, corrigez le dossier source, mettez à jour la politique, retirez le consentement, franchissez une échéance ou changez le parcours de modèle. Endormez l’agent et réveillez-le après chaque modification.</p>
 
-                <p>Attaquez ensuite le workflow. Retardez un message. Changez de fuseau horaire. Laissez une permission expirer pendant que l’agent dort. Révoquez un rôle après l’approbation mais avant l’exécution. Mettez à jour la politique pendant qu’une session reste ouverte. Téléversez un dossier hors ligne après la modification de la règle applicable. Demandez à un second opérateur d’expliquer quels faits rendaient l’action finale valide. Mesurez les refus d’actions périmées, la latence de renouvellement, le désaccord entre horloges, le délai de revue et le temps nécessaire pour reconstruire l’état exact qui autorisait l’action.</p>
+                <p>Mesurez si le système a détecté le changement, classé sa conséquence, demandé la bonne autorité, conservé les anciennes preuves et produit un état de reprise utile. Demandez à un second opérateur d’expliquer pourquoi l’agent a continué, attendu, produit un brouillon, escaladé ou refusé. Testez le même paquet avec deux modèles et dans deux langues. Une barrière de reprise qui ne fonctionne qu’à l’intérieur de la mémoire d’un fournisseur est une dépendance déguisée en fiabilité.</p>
 
-                <p>L’AI Agent Standards Initiative du NIST présente l’identité sécurisée, l’interopérabilité et l’adoption digne de confiance comme des conditions pour que les agents agissent au nom des utilisateurs. La validité temporelle appartient à ce même agenda. Un agent a besoin d’une identité, mais l’institution doit aussi savoir si cette identité était autorisée au moment de l’action, sous quelle politique et avec quelle trace d’expiration ou de révocation.</p>
+                <p>L’AI Agent Standards Initiative du NIST identifie la sécurité, l’identité, l’interopérabilité et le développement de protocoles ouverts comme des conditions d’une adoption digne de confiance des agents. La barrière de reprise donne à ces principes un moment opérationnel. L’identité doit être vérifiée lorsque l’action se produit, et non supposée à partir du point de contrôle. L’interopérabilité doit conserver les preuves nécessaires à la même décision de renouvellement ailleurs. La sécurité doit inclure l’intervalle silencieux durant lequel l’autorité peut expirer sans qu’aucun appel d’outil n’apparaisse dans le journal.</p>
 
-                <p>La prochaine génération d’agents institutionnels ne sera pas jugée seulement sur sa capacité à poursuivre un workflow. Elle sera jugée sur sa capacité à savoir quand la continuité est devenue périmée. Une machine capable peut se souvenir de l’endroit où elle se trouvait. Une institution gouvernable doit aussi se souvenir de l’heure, de l’autorité qui existait alors et du moment où le monde avait déjà changé.</p>
+                <p>Un agent qui n’oublie jamais son point de contrôle peut tout de même oublier que le monde a changé. Le système mûr traitera le réveil comme un événement constitutionnel : il comparera la mémoire aux preuves, distinguera l’histoire de l’autorité et demandera si la continuation a été gagnée. L’autonomie fiable commence juste après la pause.</p>
 
                 <h2>Sources</h2>
                 <ul>

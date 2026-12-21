@@ -251,12 +251,12 @@
     var postTranslations = {
     'diop-daily-207': {
         title: {
-            en: 'The Clock Is Part of the Permission',
-            fr: 'L’horloge fait partie de la permission'
+            en: 'Do Not Resume on Memory Alone',
+            fr: 'Ne reprenez pas sur la seule mémoire'
         },
         excerpt: {
-            en: 'An agent can make the right decision at the wrong time when records, permissions, model routes, or recovery windows have changed. The investable layer is a temporal control plane that tests whether institutional actions remain valid at execution time.',
-            fr: 'Un agent peut prendre la bonne décision au mauvais moment lorsque les dossiers, les permissions, les routages de modèles ou les fenêtres de reprise ont changé. La couche investissable est un plan de contrôle temporel qui vérifie que les actions institutionnelles restent valides au moment de leur exécution.'
+            en: 'Long-running agents can preserve a workflow checkpoint while the world changes around it. The investable layer is a resumption gate that revalidates state, authority, evidence, and obligations before a dormant agent acts again.',
+            fr: 'Les agents de longue durée peuvent conserver un point de contrôle pendant que le monde change autour d’eux. La couche investissable est une barrière de reprise qui revalide l’état, l’autorité, les preuves et les obligations avant qu’un agent dormant n’agisse de nouveau.'
         }
     },
     'diop-daily-206': {
