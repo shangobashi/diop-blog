@@ -236,6 +236,7 @@
         'article.entry204':     { en: 'Diop Daily #204 — December 2026', fr: 'Diop Quotidien n°204 — Décembre 2026' },
         'article.entry205':     { en: 'Diop Daily #205 — December 2026', fr: 'Diop Quotidien n°205 — Décembre 2026' },
         'article.entry206':     { en: 'Diop Daily #206 — December 2026', fr: 'Diop Quotidien n°206 — Décembre 2026' },
+        'article.entry207':     { en: 'Diop Daily #207 — December 2026', fr: 'Diop Quotidien n°207 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -248,6 +249,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-207': {
+        title: {
+            en: 'The Clock Is Part of the Permission',
+            fr: 'L’horloge fait partie de la permission'
+        },
+        excerpt: {
+            en: 'An agent can make the right decision at the wrong time when records, permissions, model routes, or recovery windows have changed. The investable layer is a temporal control plane that tests whether institutional actions remain valid at execution time.',
+            fr: 'Un agent peut prendre la bonne décision au mauvais moment lorsque les dossiers, les permissions, les routages de modèles ou les fenêtres de reprise ont changé. La couche investissable est un plan de contrôle temporel qui vérifie que les actions institutionnelles restent valides au moment de leur exécution.'
+        }
+    },
     'diop-daily-206': {
         title: {
             en: 'The Decision Map',

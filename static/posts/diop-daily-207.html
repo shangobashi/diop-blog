@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Clock Is Part of the Permission — Diop Research</title>
+    <meta name="description" content="An agent can make the right decision at the wrong time. The investable layer is temporal control infrastructure that tests whether records, permissions, model routes, and actions remain valid when execution occurs."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry207">Diop Daily #207 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 21, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>temporal governance · permissions · institutional infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Clock Is Part of the Permission</h1>
+
+                <p><em>Field note, December 21, 2026.</em> An agent can choose the right action and still be wrong because the action arrived after its authority expired. It can use a valid record from the wrong reporting period, apply a model route that was permitted yesterday, or resume a paused workflow after the surrounding facts have changed. The mistake is temporal before it is computational.</p>
+
+                <p>As agents move from short conversations into processes that span days, weeks, and handoffs, institutions need a control layer that can answer a severe question: <strong>was this decision valid at the moment it was executed?</strong> A transcript cannot answer it. A version number cannot answer it alone. The system needs to bind an action to the state of the record, the permission window, the model policy, the jurisdiction, and the clock that made the action admissible.</p>
+
+                <blockquote>
+                    <p>A permission without a time boundary is an unfinished permission. It says who may act, but leaves open the question of when the world has changed enough to require a new decision.</p>
+                </blockquote>
+
+                <h2>Workflows now sleep inside history</h2>
+
+                <p>Google’s long-running agent guidance gives the engineering problem a concrete form. A process such as employee onboarding can pause while documents are signed, wait for hardware to arrive, delegate a step to another agent, and resume days later. The proposed architecture uses durable state machines, persistent checkpoints, event-driven dormancy, and explicit transitions rather than asking a model to reconstruct progress from an ever-growing conversation.</p>
+
+                <p>Google’s December work on graph-based agent workflows extends the same direction with typed nodes, deterministic rules, retries, resumability, observability, and human approval checkpoints. These are useful primitives, but they leave an institutional question in view: a checkpoint tells the system where it was, while a temporal control layer must determine whether the old state is still authorized to produce the next action.</p>
+
+                <p>Imagine a procurement agent that prepared a purchase order on Monday and receives approval on Thursday. The supplier changed its terms on Tuesday. The budget was frozen on Wednesday. The approving officer moved to another role on Thursday morning. A state machine can resume exactly where it stopped and still produce a transaction that the institution should refuse. Continuity is not validity.</p>
+
+                <h2>Time is a property of the object</h2>
+
+                <p>Software often treats time as metadata attached after the important work is done. In institutional systems, time belongs inside the object itself. A price has an effective interval. A credential has an issuance moment and an expiry. A medical instruction has a review date. A public dataset reflects a collection period. A model policy has a release boundary. A person’s authority may begin and end at precise points that do not match the lifetime of their account.</p>
+
+                <p>The W3C Verifiable Credentials Data Model 2.0 makes this logic explicit through validity periods such as <code>validFrom</code> and <code>validUntil</code>, along with machine-readable date and time representations. The standard is not an agent-runtime specification, yet its design carries a lesson for agents: a claim should travel with the interval in which it can be trusted, not as a timeless string that a later system is expected to interpret charitably.</p>
+
+                <p>This changes how an agent should store memory. “The supplier is approved” is too weak. The durable record should say which supplier, under which policy, for which category, approved by which authority, from what moment until what moment, and what event can revoke the approval early. “The user consented” is also too weak. The system must know what was consented to, in which language, under what explanation, with which retention period, and whether a later change requires renewed consent.</p>
+
+                <h2>The institution has several clocks</h2>
+
+                <p>An agent rarely operates on one clock. It moves across at least these temporal registers:</p>
+
+                <ul>
+                    <li><strong>Event time:</strong> when a person, device, sensor, or external system says something happened;</li>
+                    <li><strong>Processing time:</strong> when the agent received, interpreted, or transformed the event;</li>
+                    <li><strong>Validity time:</strong> when a record, permission, price, policy, or identity was legally or operationally usable;</li>
+                    <li><strong>Review time:</strong> when a human or institution had the opportunity to inspect, object, approve, or correct;</li>
+                    <li><strong>Recovery time:</strong> how long the system remains able to reconstruct and reverse an action after a dispute or correction.</li>
+                </ul>
+
+                <p>These clocks can disagree without any component failing. A payment may be processed at 14:02 using a price valid until 14:00. A model may receive a policy update at 09:00 while a worker’s cached session continues to act under the 08:00 policy. A community health record may be captured offline on one day, uploaded on another, and reviewed after a clinical guideline has changed. A system that records only the last timestamp hides the conflict instead of governing it.</p>
+
+                <p>The practical unit is therefore a temporal claim: this action was admissible because these facts, permissions, and policies were valid at this moment, under this clock source, with this degree of uncertainty. When the clocks conflict, the agent should pause, request a fresh authority, create a reviewable draft, or refuse. It should not manufacture continuity from stale context.</p>
+
+                <h2>Temporal governance is a sovereignty question</h2>
+
+                <p>In African institutions, the clock is rarely a neutral technical detail. A mobile network may synchronize later than the physical event. A cross-border payment can pass through several time zones and settlement windows. A public office may carry records from paper to digital systems at different speeds. A local-language consent process may require a human explanation that does not fit the duration of a software session. Schools, clinics, cooperatives, archives, and municipalities each maintain their own calendars of authority.</p>
+
+                <p>Imported platforms often flatten these differences into one server timestamp and one global policy. That creates a familiar hierarchy: the platform’s clock becomes real, while local time is treated as noise. Sovereignty requires the opposite discipline. Institutions should define which clocks matter, whose event counts as authoritative, which delays are acceptable, and what the system must do when time cannot be reconciled.</p>
+
+                <p>This is also a question of historical memory. A record created in Dakar, Kisangani, or Saint-Louis should not become unintelligible because a foreign service normalized its date without preserving the original zone, calendar context, or authority. Temporal metadata is part of the archive. A people cannot defend its institutional history if its records preserve outcomes while erasing the time conditions under which those outcomes were produced.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>temporal control plane</strong>: infrastructure that evaluates whether an agent’s action, route, record, permission, and recovery path remain valid at execution time. It sits between the agent runtime and the system of record. Its unit of value is not a timestamp. It is a prevented stale action, a correctly renewed authority, or a dispute that can be reconstructed without guessing which version of the world the machine inhabited.</p>
+
+                <ul>
+                    <li><strong>Temporal policy engines:</strong> rules that bind permissions, credentials, prices, model routes, and data access to effective intervals and revocation events;</li>
+                    <li><strong>Clock reconciliation services:</strong> systems that preserve event time, processing time, local time, settlement time, and authoritative time rather than collapsing them into one field;</li>
+                    <li><strong>Freshness and renewal brokers:</strong> controls that decide when an agent may continue, must revalidate, or should convert an action into a draft;</li>
+                    <li><strong>Time-aware provenance:</strong> evidence bundles showing which facts and policies were available when an action was proposed, approved, executed, or reversed;</li>
+                    <li><strong>Portable institutional calendars:</strong> exports for validity windows, local holidays, language-specific review practices, authority changes, and recovery deadlines across providers.</li>
+                </ul>
+
+                <p>Capital should inspect the clock boundary rather than count scheduled workflows. What happens when a permission expires during a multi-agent handoff? Can the operator distinguish an event that happened late from an event that was processed late? Does the system preserve the local time and the authoritative time? Can an institution change its renewal policy without rewriting its history? When a model provider changes, can the new runtime reconstruct which actions were valid under the old one?</p>
+
+                <p>Revenue can emerge in financial settlement, public administration, health, education, logistics, identity, compliance, insurance, and agent-mediated commerce. The defensible asset is the institution’s temporal grammar: the learned map of which facts age quickly, which permissions require renewal, which delays alter meaning, and which actions must remain reversible. That knowledge is more durable than a scheduler and more specific than generic observability.</p>
+
+                <h2>Build the clock into the test</h2>
+
+                <p>Start with one workflow that already has an approval, an expiry, or a delayed handoff. Write down every time-sensitive object: record, credential, policy, price, consent, model route, human role, and recovery window. Give each object an issuer, an effective interval, a revocation event, a clock source, and a consequence if the interval is misunderstood.</p>
+
+                <p>Then attack the workflow. Delay a message. Change the time zone. Let a permission expire while the agent is asleep. Revoke a role after approval but before execution. Update the policy while a session remains open. Upload an offline record after the governing rule has changed. Ask a second operator to explain which facts made the final action valid. Measure stale-action refusals, renewal latency, clock disagreement, review delay, and the time required to reconstruct the exact state that authorized the action.</p>
+
+                <p>NIST’s AI Agent Standards Initiative frames secure identity, interoperability, and trusted adoption as conditions for agents acting on behalf of users. Temporal validity belongs inside that agenda. An agent needs an identity, but the institution also needs to know whether that identity was authorized at the moment of action, under which policy, and with what record of expiry or revocation.</p>
+
+                <p>The next generation of institutional agents will not be judged only by whether they can continue a workflow. They will be judged by whether they know when continuity has become stale. A capable machine can remember where it was. A governable institution must also remember what time it was, whose authority existed then, and whether the world had already moved on.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/build-long-running-ai-agents-that-pause-resume-and-never-lose-context-with-adk/" target="_blank" rel="noopener">Google Developers Blog, “Build Long-running AI agents that pause, resume, and never lose context with ADK” (May 12, 2026).</a> Describes durable state machines, persistent checkpoints, event-driven dormancy, human approval gates, and multi-day workflows.</li>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener">Google Developers Blog, “Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM” (December 9, 2026).</a> Describes typed graph workflows, deterministic rules, retries, resumability, observability, and human approval checkpoints.</li>
+                    <li><a href="https://www.w3.org/TR/vc-data-model-2.0/" target="_blank" rel="noopener">World Wide Web Consortium, “Verifiable Credentials Data Model v2.0” (W3C Recommendation, May 15, 2025).</a> Defines machine-readable claims, issuers, verifiers, and validity periods including <code>validFrom</code> and <code>validUntil</code>.</li>
+                    <li><a href="https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure" target="_blank" rel="noopener">National Institute of Standards and Technology, “Announcing the AI Agent Standards Initiative for Interoperable and Secure Innovation” (February 17, 2026).</a> Frames agent identity, security, interoperability, and standards as conditions for trusted adoption across sectors.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’horloge fait partie de la permission</h1>
+
+                <p><em>Note de terrain, 21 décembre 2026.</em> Un agent peut choisir la bonne action et pourtant se tromper parce que cette action arrive après l’expiration de son autorité. Il peut utiliser un dossier valide pour la mauvaise période, appliquer un routage de modèle autorisé hier ou reprendre un workflow suspendu après que les faits environnants ont changé. L’erreur est temporelle avant d’être computationnelle.</p>
+
+                <p>À mesure que les agents quittent les conversations brèves pour entrer dans des processus qui s’étendent sur des jours, des semaines et des transferts, les institutions ont besoin d’une couche de contrôle capable de répondre à une question sévère : <strong>cette décision était-elle valide au moment de son exécution ?</strong> Une transcription ne peut pas répondre. Un numéro de version ne suffit pas. Le système doit relier l’action à l’état du dossier, à la fenêtre de permission, à la politique du modèle, à la juridiction et à l’horloge qui a rendu l’action admissible.</p>
+
+                <blockquote>
+                    <p>Une permission sans limite temporelle reste inachevée. Elle dit qui peut agir, mais laisse ouverte la question de savoir quand le monde a suffisamment changé pour exiger une nouvelle décision.</p>
+                </blockquote>
+
+                <h2>Les workflows dorment dans l’histoire</h2>
+
+                <p>Les recommandations de Google sur les agents de longue durée donnent une forme concrète au problème technique. Un processus comme l’intégration d’un salarié peut s’arrêter pendant la signature de documents, attendre l’arrivée d’un équipement, déléguer une étape à un autre agent et reprendre plusieurs jours plus tard. L’architecture proposée utilise des machines à états durables, des points de contrôle persistants, une dormance déclenchée par les événements et des transitions explicites, au lieu de demander à un modèle de reconstruire le progrès à partir d’une conversation toujours plus longue.</p>
+
+                <p>Le travail publié par Google en décembre sur les workflows agentiques en graphe prolonge cette orientation avec des nœuds typés, des règles déterministes, des reprises, la résumabilité, l’observabilité et des points d’approbation humaine. Ces primitives sont utiles, mais elles font apparaître une question institutionnelle : un point de contrôle indique où le système se trouvait, tandis qu’une couche de contrôle temporel doit déterminer si cet ancien état reste autorisé à produire l’action suivante.</p>
+
+                <p>Imaginons un agent d’approvisionnement qui prépare un bon de commande le lundi et reçoit une approbation le jeudi. Le fournisseur a changé ses conditions mardi. Le budget a été gelé mercredi. Le responsable approbateur a changé de fonction jeudi matin. Une machine à états peut reprendre exactement là où elle s’était arrêtée et produire tout de même une transaction que l’institution devrait refuser. La continuité ne constitue pas la validité.</p>
+
+                <h2>Le temps est une propriété de l’objet</h2>
+
+                <p>Les logiciels traitent souvent le temps comme une métadonnée ajoutée après le travail important. Dans les systèmes institutionnels, le temps appartient à l’objet lui-même. Un prix possède un intervalle d’effectivité. Un justificatif possède un moment d’émission et une expiration. Une instruction médicale possède une date de révision. Un jeu de données reflète une période de collecte. Une politique de modèle possède une frontière de publication. L’autorité d’une personne peut commencer et finir à des moments précis qui ne correspondent pas à la durée de vie de son compte.</p>
+
+                <p>Le modèle de données des justificatifs vérifiables 2.0 du W3C rend cette logique explicite avec des périodes de validité telles que <code>validFrom</code> et <code>validUntil</code>, ainsi qu’avec des représentations lisibles par machine des dates et des heures. La norme ne définit pas un runtime d’agents, mais sa conception transmet une leçon importante : une affirmation doit voyager avec l’intervalle pendant lequel elle peut être crue, et non comme une chaîne intemporelle qu’un système ultérieur serait censé interpréter avec indulgence.</p>
+
+                <p>Cette approche modifie la manière dont un agent doit conserver sa mémoire. « Le fournisseur est approuvé » est trop faible. Le dossier durable doit préciser quel fournisseur, selon quelle politique, pour quelle catégorie, approuvé par quelle autorité, à partir de quel moment et jusqu’à quel moment, ainsi que l’événement susceptible de révoquer l’approbation plus tôt. « L’utilisateur a consenti » est également trop faible. Le système doit savoir à quoi le consentement s’appliquait, dans quelle langue, après quelle explication, avec quelle durée de conservation et si un changement ultérieur exige un nouveau consentement.</p>
+
+                <h2>L’institution possède plusieurs horloges</h2>
+
+                <p>Un agent fonctionne rarement avec une seule horloge. Il traverse au moins les registres temporels suivants :</p>
+
+                <ul>
+                    <li><strong>Temps de l’événement :</strong> le moment où une personne, un appareil, un capteur ou un système externe affirme que quelque chose s’est produit ;</li>
+                    <li><strong>Temps du traitement :</strong> le moment où l’agent reçoit, interprète ou transforme l’événement ;</li>
+                    <li><strong>Temps de validité :</strong> la période pendant laquelle un dossier, une permission, un prix, une politique ou une identité peut être utilisé légalement ou opérationnellement ;</li>
+                    <li><strong>Temps de revue :</strong> le moment où une personne ou une institution peut examiner, contester, approuver ou corriger ;</li>
+                    <li><strong>Temps de reprise :</strong> la durée pendant laquelle le système peut encore reconstruire et inverser une action après un différend ou une correction.</li>
+                </ul>
+
+                <p>Ces horloges peuvent diverger sans qu’un composant ne tombe en panne. Un paiement peut être traité à 14 h 02 avec un prix valide jusqu’à 14 h 00. Un modèle peut recevoir une mise à jour de politique à 9 h tandis qu’une session en cache continue d’agir sous la politique de 8 h. Un dossier de santé communautaire peut être recueilli hors ligne un jour, téléversé le lendemain et examiné après la modification de la recommandation clinique. Un système qui n’enregistre que le dernier horodatage cache le conflit au lieu de le gouverner.</p>
+
+                <p>L’unité pratique est donc une affirmation temporelle : cette action était admissible parce que ces faits, permissions et politiques étaient valides à ce moment, selon cette source temporelle, avec ce degré d’incertitude. Lorsque les horloges divergent, l’agent doit suspendre l’action, demander une autorité actualisée, créer un brouillon révisable ou refuser. Il ne doit pas fabriquer une continuité à partir d’un contexte périmé.</p>
+
+                <h2>La gouvernance temporelle est une question de souveraineté</h2>
+
+                <p>Dans les institutions africaines, l’horloge est rarement un détail technique neutre. Un réseau mobile peut se synchroniser après l’événement physique. Un paiement transfrontalier peut traverser plusieurs fuseaux et fenêtres de règlement. Une administration publique peut numériser des dossiers papier à des vitesses différentes. Un consentement en langue locale peut exiger une explication humaine qui ne tient pas dans la durée d’une session logicielle. Les écoles, les cliniques, les coopératives, les archives et les municipalités entretiennent chacune leurs calendriers d’autorité.</p>
+
+                <p>Les plateformes importées aplanissent souvent ces différences en un horodatage de serveur et une politique globale. La hiérarchie est alors familière : l’horloge de la plateforme devient la réalité, tandis que le temps local est traité comme du bruit. La souveraineté exige une discipline inverse. Les institutions doivent définir quelles horloges comptent, quel événement local fait autorité, quels délais sont acceptables et ce que le système doit faire lorsque le temps ne peut pas être réconcilié.</p>
+
+                <p>Il s’agit aussi d’une question de mémoire historique. Un dossier créé à Dakar, Kisangani ou Saint-Louis ne devrait pas devenir illisible parce qu’un service étranger a normalisé sa date sans conserver le fuseau, le contexte calendaire ou l’autorité d’origine. La métadonnée temporelle fait partie de l’archive. Un peuple ne peut pas défendre son histoire institutionnelle si ses dossiers conservent les résultats tout en effaçant les conditions temporelles dans lesquelles ces résultats ont été produits.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>plan de contrôle temporel</strong> : une infrastructure qui évalue si l’action, le routage, le dossier, la permission et la voie de reprise d’un agent restent valides au moment de l’exécution. Il se situe entre le runtime de l’agent et le système de référence. Son unité de valeur n’est pas un horodatage. C’est une action périmée empêchée, une autorité correctement renouvelée ou un différend que l’on peut reconstruire sans deviner quelle version du monde la machine habitait.</p>
+
+                <ul>
+                    <li><strong>Moteurs de politique temporelle :</strong> règles reliant permissions, justificatifs, prix, routages de modèles et accès aux données à des intervalles d’effectivité et à des événements de révocation ;</li>
+                    <li><strong>Services de réconciliation des horloges :</strong> systèmes conservant le temps de l’événement, du traitement, du lieu, du règlement et de l’autorité au lieu de les réduire à un seul champ ;</li>
+                    <li><strong>Courtiers de fraîcheur et de renouvellement :</strong> contrôles décidant quand l’agent peut continuer, doit revalider ou doit transformer l’action en brouillon ;</li>
+                    <li><strong>Provenance consciente du temps :</strong> dossiers de preuves montrant quels faits et politiques étaient disponibles lors de la proposition, de l’approbation, de l’exécution ou de l’inversion ;</li>
+                    <li><strong>Calendriers institutionnels portables :</strong> exports des fenêtres de validité, jours locaux, pratiques de revue selon les langues, changements d’autorité et délais de reprise entre fournisseurs.</li>
+                </ul>
+
+                <p>Le capital doit examiner la frontière temporelle plutôt que compter les workflows planifiés. Que se passe-t-il lorsqu’une permission expire pendant un transfert multi-agent ? L’opérateur peut-il distinguer un événement survenu tard d’un événement traité tard ? Le système conserve-t-il le temps local et le temps faisant autorité ? Une institution peut-elle modifier sa politique de renouvellement sans réécrire son histoire ? Lorsqu’un fournisseur de modèles change, le nouveau runtime peut-il reconstruire les actions valides sous l’ancien ?</p>
+
+                <p>Des revenus peuvent apparaître dans le règlement financier, l’administration publique, la santé, l’éducation, la logistique, l’identité, la conformité, l’assurance et le commerce médiatisé par des agents. L’actif défendable est la grammaire temporelle de l’institution : la carte apprise des faits qui vieillissent vite, des permissions à renouveler, des délais qui changent le sens et des actions qui doivent rester réversibles. Cette connaissance est plus durable qu’un ordonnanceur et plus précise qu’une observabilité générique.</p>
+
+                <h2>Intégrer l’horloge au test</h2>
+
+                <p>Commencez avec un workflow qui possède déjà une approbation, une expiration ou un transfert retardé. Énumérez chaque objet sensible au temps : dossier, justificatif, politique, prix, consentement, routage de modèle, rôle humain et fenêtre de reprise. Donnez à chaque objet un émetteur, un intervalle d’effectivité, un événement de révocation, une source temporelle et une conséquence si l’intervalle est mal compris.</p>
+
+                <p>Attaquez ensuite le workflow. Retardez un message. Changez de fuseau horaire. Laissez une permission expirer pendant que l’agent dort. Révoquez un rôle après l’approbation mais avant l’exécution. Mettez à jour la politique pendant qu’une session reste ouverte. Téléversez un dossier hors ligne après la modification de la règle applicable. Demandez à un second opérateur d’expliquer quels faits rendaient l’action finale valide. Mesurez les refus d’actions périmées, la latence de renouvellement, le désaccord entre horloges, le délai de revue et le temps nécessaire pour reconstruire l’état exact qui autorisait l’action.</p>
+
+                <p>L’AI Agent Standards Initiative du NIST présente l’identité sécurisée, l’interopérabilité et l’adoption digne de confiance comme des conditions pour que les agents agissent au nom des utilisateurs. La validité temporelle appartient à ce même agenda. Un agent a besoin d’une identité, mais l’institution doit aussi savoir si cette identité était autorisée au moment de l’action, sous quelle politique et avec quelle trace d’expiration ou de révocation.</p>
+
+                <p>La prochaine génération d’agents institutionnels ne sera pas jugée seulement sur sa capacité à poursuivre un workflow. Elle sera jugée sur sa capacité à savoir quand la continuité est devenue périmée. Une machine capable peut se souvenir de l’endroit où elle se trouvait. Une institution gouvernable doit aussi se souvenir de l’heure, de l’autorité qui existait alors et du moment où le monde avait déjà changé.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/build-long-running-ai-agents-that-pause-resume-and-never-lose-context-with-adk/" target="_blank" rel="noopener">Google Developers Blog, « Build Long-running AI agents that pause, resume, and never lose context with ADK » (12 mai 2026).</a> Décrit les machines à états durables, les points de contrôle persistants, la dormance déclenchée par les événements, les approbations humaines et les workflows de plusieurs jours.</li>
+                    <li><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" target="_blank" rel="noopener">Google Developers Blog, « Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM » (9 décembre 2026).</a> Décrit les workflows en graphe typés, les règles déterministes, les reprises, la résumabilité, l’observabilité et les points d’approbation humaine.</li>
+                    <li><a href="https://www.w3.org/TR/vc-data-model-2.0/" target="_blank" rel="noopener">World Wide Web Consortium, « Verifiable Credentials Data Model v2.0 » (recommandation W3C, 15 mai 2025).</a> Définit les affirmations lisibles par machine, les émetteurs, les vérificateurs et les périodes de validité, notamment <code>validFrom</code> et <code>validUntil</code>.</li>
+                    <li><a href="https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure" target="_blank" rel="noopener">National Institute of Standards and Technology, « Announcing the AI Agent Standards Initiative for Interoperable and Secure Innovation » (17 février 2026).</a> Présente l’identité, la sécurité, l’interopérabilité et les normes des agents comme des conditions d’une adoption digne de confiance dans les secteurs économiques.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
