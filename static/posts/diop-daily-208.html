@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Robot Needs a Place to Stand — Diop Research</title>
+    <meta name="description" content="Physical agents are moving from demonstrations toward repeatable work, but a model cannot carry a robot across rooms, surfaces, tools, and local conditions by itself. The investable layer is a situated readiness system that preserves calibration, simulation evidence, operating limits, and repair paths."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry208">Diop Daily #208 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 22, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>physical agents · calibration · robotics infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Robot Needs a Place to Stand</h1>
+
+                <p><em>Field note, December 22, 2026.</em> A physical agent does not enter the world through a prompt alone. It enters through a camera mounted at a particular angle, a joint with a particular amount of play, a table that is slightly tilted, a floor that changes friction, a tool that has been replaced, and a human who expects the machine to explain what happened when the grasp fails. The model may travel. The conditions of action do not travel with it.</p>
+
+                <p>Recent robotics work makes the shift visible. Google’s December 18 release for Gemini Helium and its Antigravity robotics suite combines planning, control, simulation, hardware design, human-robot interaction, calibration, and system identification. The examples include camera calibration, physics checks, offline scripts, and tests that compare simulated behavior with a physical arm. These details matter more than the theatrical image of a robot responding to a sentence. They show that useful physical agency is assembled from a model and a situated evidence system.</p>
+
+                <blockquote>
+                    <p>A model can describe an action. A place decides whether that action is possible, safe, and repeatable.</p>
+                </blockquote>
+
+                <h2>Embodiment begins with local facts</h2>
+
+                <p>Software agents inherit a large part of their environment through APIs. A function announces its inputs, returns a result, and can often be tested in a stable sandbox. Physical work has a harder boundary. The robot must infer where it is, what it can reach, how its sensors are misaligned, which objects are present, and how much uncertainty the task can tolerate.</p>
+
+                <p>Google’s robotics release treats calibration as a task-scaled procedure. A camera-guided alignment may be enough for a zero-setup action. A ChArUco calibration sheet can estimate camera extrinsics, table tilt, latency, and joint offsets. System identification can fit friction, inertia, and control gains against a real arm. The published figures are vendor-reported results from specific hardware tests, so they should not be read as universal performance guarantees. Their architectural significance is clearer: the system records the conditions that allow a policy to leave simulation and touch a machine.</p>
+
+                <p>That record is the beginning of a place. It should include the robot’s identity, the sensor arrangement, the geometry of the workspace, the calibration procedure, the version of the control stack, the objects used during testing, the environmental limits, and the evidence that a task passed. If a camera moves, a gripper wears, a tool changes, or the room is rearranged, the system needs to know which prior claims have become conditional.</p>
+
+                <h2>The simulation boundary is an argument, not a fact</h2>
+
+                <p>Simulation is valuable because it makes experimentation cheaper and dangerous states easier to reproduce. It can expose collision risks, unreachable goals, unstable geometry, and failure cases before a motor moves. Yet a simulated success is an argument that the model of the world is adequate for the task. It is not a permanent certificate attached to the policy.</p>
+
+                <p>NIST’s Physical Intelligence for Robotics and Autonomous Systems project describes the gap between academic demonstrations and what manufacturers and integrators can implement in real conditions. Its objective is to develop metrics, test methods, standards, software, prototypes, and datasets for physically intelligent robotics. NIST emphasizes that the combined effect of the model, the robot system, and the task must be measured together. This is a more demanding unit of evaluation than a model score because the same policy can behave differently when the sensor, surface, payload, lighting, latency, or maintenance state changes.</p>
+
+                <p>A useful physical-agent record should therefore carry the boundary between simulation and operation:</p>
+
+                <ul>
+                    <li><strong>World model:</strong> the scene, geometry, material assumptions, lighting, obstacles, and task definition used for the test;</li>
+                    <li><strong>Machine condition:</strong> the hardware identity, firmware, joint state, sensor layout, payload, battery, and maintenance status;</li>
+                    <li><strong>Calibration evidence:</strong> the measurements, transforms, tolerances, and procedures that connect the model to the particular machine and room;</li>
+                    <li><strong>Performance envelope:</strong> the limits under which the task passed, including speed, force, reach, uncertainty, temperature, and object variation;</li>
+                    <li><strong>Failure and repair:</strong> the observed fault, the safe state, the changed component, the retest required, and the person or system authorized to resume operation.</li>
+                </ul>
+
+                <p>Without this boundary, simulation becomes a persuasive screenshot. With it, simulation becomes a body of evidence that another operator can inspect, challenge, update, and reuse.</p>
+
+                <h2>Physical action has an institutional cost</h2>
+
+                <p>When an agent changes a document, an operator may be able to restore a previous version. When a robot moves a load, drills a surface, assists a patient, or enters a shared workspace, the cost of error can include injury, damaged equipment, production delay, and a dispute about who authorized the movement. The physical world makes reversibility scarce.</p>
+
+                <p>The European Commission’s AI Act framework places AI safety components in products, including AI applications in robot-assisted surgery, inside its high-risk examples. The Commission’s summary also points to obligations such as risk assessment and mitigation, activity logging, documentation, human oversight, robustness, cybersecurity, and accuracy for high-risk systems. These are legal requirements in a particular jurisdiction, not a global robotics standard. They still reveal the direction of institutional demand: a physical system must leave behind enough evidence for someone to understand what it was designed to do, what it did, and how it was supervised.</p>
+
+                <p>That demand becomes more serious in places where maintenance, energy, connectivity, and technical support are uneven. African institutions cannot build dependable physical intelligence by importing a model and treating local conditions as noise. A clinic, workshop, farm, warehouse, school, or cultural archive has its own surfaces, languages, tools, safety practices, and repair capacity. Local competence lies partly in the ability to measure those conditions and encode them into a system that can be handed to the next operator.</p>
+
+                <h2>The place must remember how it was measured</h2>
+
+                <p>A robot’s memory should include more than successful trajectories. It should remember the calibration that made the trajectory meaningful, the object variation that was tested, the failure that was rejected, and the maintenance event that changed the machine. This is a different kind of memory from a conversation history. It is a record of situated validity.</p>
+
+                <p>Such memory can remain portable without pretending that every place is interchangeable. A receiving institution should be able to inspect a task package, compare its own measurements with the originating environment, and decide whether the evidence transfers. It may inherit the policy while rejecting the calibration. It may reuse the workcell geometry while requiring a new safety test. It may keep the local-language operating instructions even when it changes the model.</p>
+
+                <p>This is where sovereignty becomes concrete. An institution that owns its calibration records, evaluation cases, maintenance history, local terminology, and refusal conditions can change providers without losing the knowledge that makes the machine safe. An institution that stores only a model identifier and a vendor dashboard has purchased a performance claim, not durable capability.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>situated readiness layer</strong>: infrastructure that connects a physical agent’s model and policy to a particular place, machine, task, and operating authority. It preserves calibration, simulation assumptions, test results, limits, maintenance state, and recovery procedures. Its unit of value is not a robot demo. It is a repeatable action whose conditions can be reconstructed after the room, tool, model, or operator changes.</p>
+
+                <ul>
+                    <li><strong>Calibration ledgers:</strong> records that bind sensor transforms, joint offsets, environmental measurements, and tolerances to a specific robot and workcell;</li>
+                    <li><strong>Sim-to-real evidence tools:</strong> systems that compare simulated predictions with physical outcomes and make the differences searchable rather than burying them in a benchmark score;</li>
+                    <li><strong>Physical-agent test labs:</strong> repeatable fixtures, datasets, and procedures for perception, manipulation, assembly, monitoring, and recovery across real hardware conditions;</li>
+                    <li><strong>Maintenance-aware policy registries:</strong> runtimes that invalidate, narrow, or retest an action when a part, sensor, payload, firmware version, or safety condition changes;</li>
+                    <li><strong>Local operator and repair systems:</strong> multilingual interfaces, training cases, offline evidence capture, and escalation paths that let institutions govern the machine after the original integrator leaves.</li>
+                </ul>
+
+                <p>Capital should ask whether a robotics company can explain the conditions under which its system works. Can it reproduce a result after the camera is remounted? Can a local technician identify the calibration that a policy depends on? Does a failure produce a bounded safe state and a repair record? Can a buyer export the test evidence, operating limits, and local instructions to another runtime? Products that answer these questions are closer to industrial infrastructure than to a model wrapper.</p>
+
+                <p>The strongest opportunities may sit below the visible robot: inspection, calibration, simulation verification, safety evidence, maintenance intelligence, local operator formation, and the data systems that connect all of them. These layers can serve manufacturing, health, agriculture, logistics, education, and cultural preservation without requiring every institution to train a frontier model. They turn physical intelligence from a spectacle into a capability that can be inherited.</p>
+
+                <h2>Build the ground before expanding the reach</h2>
+
+                <p>Begin with one robot, one workcell, and one task whose success and failure can be described without ambiguity. Freeze the hardware and measure the environment. Run the task in simulation, then on the machine. Change the lighting, surface, payload, camera position, tool, model route, and operator. Record which changes invalidate the old evidence and which merely reduce performance inside an acceptable envelope.</p>
+
+                <p>Run the same procedure with a second operator and retain the evidence in a format that does not depend on the original vendor console. Translate the operating instructions into the local working language. Test how the system behaves when connectivity disappears, maintenance is overdue, a sensor disagrees, or a person requests an action outside the permitted envelope. Measure not only task success, but safe refusal, recovery time, calibration drift, explanation quality, and the cost of handing the system to another institution.</p>
+
+                <p>A robot needs a place to stand because intelligence becomes accountable through conditions. The future physical agent will be judged by the quality of the ground it remembers: the measurements, limits, people, and repair paths that make action worthy of trust.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" target="_blank" rel="noopener">Google Developers Blog, “Go agentic across robotics domains with Gemini Helium and Google Antigravity” (December 18, 2026).</a> Describes robotics planning and control, calibration, system identification, simulation, hardware design, offline scripts, and vendor-reported tests on specific hardware.</li>
+                    <li><a href="https://www.nist.gov/programs-projects/physical-intelligence-robotics-and-autonomous-systems" target="_blank" rel="noopener">National Institute of Standards and Technology, “Physical Intelligence for Robotics and Autonomous Systems” (updated December 15, 2026).</a> Describes the gap between research demonstrations and industrial deployment and the development of metrics, test methods, standards, datasets, and prototypes for physical intelligence.</li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">European Commission, “AI Act” (last update November 27, 2026).</a> Summarizes the risk-based framework, high-risk examples involving AI safety components in products, and obligations including logging, documentation, human oversight, robustness, cybersecurity, and accuracy.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Un robot a besoin d’un lieu où se tenir</h1>
+
+                <p><em>Note de terrain, 22 décembre 2026.</em> Un agent physique n’entre pas dans le monde par une simple invite. Il y entre par une caméra montée selon un angle précis, une articulation qui présente un certain jeu, une table légèrement inclinée, un sol dont la friction varie, un outil qui a été remplacé et une personne qui attend de la machine qu’elle explique ce qui s’est produit lorsque la prise échoue. Le modèle peut voyager. Les conditions de l’action, elles, ne voyagent pas automatiquement avec lui.</p>
+
+                <p>Les travaux récents sur la robotique rendent ce changement visible. La publication de Google du 18 décembre sur Gemini Helium et la suite robotique Antigravity combine planification, contrôle, simulation, conception matérielle, interaction humain-robot, calibration et identification de système. Les exemples incluent la calibration des caméras, les contrôles physiques, les scripts hors ligne et des tests comparant le comportement simulé à celui d’un bras réel. Ces détails comptent davantage que l’image spectaculaire d’un robot répondant à une phrase. Ils montrent qu’une agence physique utile se construit avec un modèle et un système de preuves situé.</p>
+
+                <blockquote>
+                    <p>Un modèle peut décrire une action. Un lieu décide si cette action est possible, sûre et reproductible.</p>
+                </blockquote>
+
+                <h2>L’incarnation commence par des faits locaux</h2>
+
+                <p>Les agents logiciels héritent d’une grande partie de leur environnement par l’intermédiaire des API. Une fonction annonce ses entrées, renvoie un résultat et peut souvent être testée dans un bac à sable stable. Le travail physique possède une frontière plus difficile. Le robot doit déduire où il se trouve, ce qu’il peut atteindre, la manière dont ses capteurs sont désalignés, les objets présents et le niveau d’incertitude que la tâche peut tolérer.</p>
+
+                <p>La publication robotique de Google traite la calibration comme une procédure adaptée à la tâche. Un alignement guidé par la caméra peut suffire pour une action sans installation. Une feuille de calibration ChArUco peut estimer les extrinsèques de la caméra, l’inclinaison de la table, la latence et les décalages articulaires. L’identification du système peut ajuster la friction, l’inertie et les gains de contrôle sur un bras réel. Les chiffres publiés sont des résultats rapportés par le fournisseur sur des tests matériels précis ; ils ne doivent pas être lus comme des garanties universelles. Leur portée architecturale est plus nette : le système conserve les conditions qui permettent à une politique de sortir de la simulation et de toucher une machine.</p>
+
+                <p>Ce dossier constitue le début d’un lieu. Il devrait contenir l’identité du robot, la disposition des capteurs, la géométrie de l’espace de travail, la procédure de calibration, la version de la pile de contrôle, les objets utilisés pendant le test, les limites environnementales et les preuves de réussite d’une tâche. Si une caméra bouge, qu’une pince s’use, qu’un outil change ou que la pièce est réorganisée, le système doit savoir quelles affirmations antérieures sont devenues conditionnelles.</p>
+
+                <h2>La frontière de la simulation est un argument, pas un fait</h2>
+
+                <p>La simulation est utile parce qu’elle rend l’expérimentation moins coûteuse et facilite la reproduction des états dangereux. Elle peut exposer les risques de collision, les objectifs impossibles à atteindre, les géométries instables et les cas d’échec avant qu’un moteur ne bouge. Pourtant, une réussite simulée est un argument selon lequel le modèle du monde convient à la tâche. Elle n’est pas un certificat permanent attaché à la politique.</p>
+
+                <p>Le projet de la NIST sur l’intelligence physique pour la robotique et les systèmes autonomes décrit l’écart entre les démonstrations universitaires et ce que les fabricants et intégrateurs peuvent mettre en œuvre dans des conditions réelles. Son objectif est de développer des métriques, des méthodes d’essai, des normes, des logiciels, des prototypes et des jeux de données pour la robotique dotée d’intelligence physique. La NIST insiste sur le fait que l’effet combiné du modèle, du système robotique et de la tâche doit être mesuré. Cette unité d’évaluation est plus exigeante qu’un score de modèle, car une même politique peut se comporter différemment selon le capteur, la surface, la charge, l’éclairage, la latence ou l’état de maintenance.</p>
+
+                <p>Un dossier utile pour un agent physique devrait donc porter la frontière entre simulation et exploitation :</p>
+
+                <ul>
+                    <li><strong>Modèle du monde :</strong> la scène, la géométrie, les hypothèses matérielles, l’éclairage, les obstacles et la définition de la tâche utilisés pour le test ;</li>
+                    <li><strong>État de la machine :</strong> l’identité du matériel, le firmware, l’état des articulations, la disposition des capteurs, la charge, la batterie et la maintenance ;</li>
+                    <li><strong>Preuves de calibration :</strong> les mesures, transformations, tolérances et procédures qui relient le modèle à la machine et à la pièce concernées ;</li>
+                    <li><strong>Enveloppe de performance :</strong> les limites dans lesquelles la tâche a réussi, notamment la vitesse, la force, la portée, l’incertitude, la température et la variation des objets ;</li>
+                    <li><strong>Échec et réparation :</strong> le défaut observé, l’état sûr, le composant modifié, le nouveau test requis et la personne ou le système autorisé à reprendre l’opération.</li>
+                </ul>
+
+                <p>Sans cette frontière, la simulation devient une capture d’écran persuasive. Avec elle, elle devient un ensemble de preuves qu’un autre opérateur peut examiner, contester, mettre à jour et réutiliser.</p>
+
+                <h2>L’action physique a un coût institutionnel</h2>
+
+                <p>Lorsqu’un agent modifie un document, un opérateur peut parfois restaurer une version antérieure. Lorsqu’un robot déplace une charge, perce une surface, assiste un patient ou entre dans un espace partagé, le coût de l’erreur peut inclure une blessure, du matériel endommagé, un retard de production et un conflit sur l’autorité qui a permis le mouvement. Le monde physique rend la réversibilité rare.</p>
+
+                <p>Le cadre de la Commission européenne sur l’AI Act classe parmi ses exemples à haut risque les composants de sécurité IA intégrés à des produits, notamment les applications d’IA dans la chirurgie assistée par robot. Le résumé de la Commission mentionne également, pour les systèmes à haut risque, l’évaluation et la réduction des risques, la journalisation de l’activité, la documentation, la supervision humaine, la robustesse, la cybersécurité et l’exactitude. Il s’agit d’obligations juridiques dans une juridiction particulière, et non d’une norme mondiale de la robotique. Elles révèlent néanmoins la direction de la demande institutionnelle : un système physique doit laisser assez de preuves pour que quelqu’un comprenne ce qu’il devait faire, ce qu’il a fait et la manière dont il a été supervisé.</p>
+
+                <p>Cette demande devient plus sérieuse dans les lieux où la maintenance, l’énergie, la connectivité et le soutien technique sont inégaux. Les institutions africaines ne peuvent pas construire une intelligence physique fiable en important un modèle et en traitant les conditions locales comme du bruit. Une clinique, un atelier, une ferme, un entrepôt, une école ou une archive culturelle possède ses propres surfaces, langues, outils, pratiques de sécurité et capacités de réparation. La compétence locale réside aussi dans la capacité à mesurer ces conditions et à les inscrire dans un système transmissible au prochain opérateur.</p>
+
+                <h2>Le lieu doit se souvenir de la manière dont il a été mesuré</h2>
+
+                <p>La mémoire d’un robot devrait contenir davantage que des trajectoires réussies. Elle devrait conserver la calibration qui a rendu la trajectoire signifiante, la variation des objets testée, l’échec écarté et l’intervention de maintenance qui a changé la machine. Il s’agit d’une mémoire différente de l’historique d’une conversation : un dossier de validité située.</p>
+
+                <p>Cette mémoire peut rester portable sans prétendre que tous les lieux sont interchangeables. L’institution qui reçoit un paquet de tâche doit pouvoir examiner ses éléments, comparer ses propres mesures à celles de l’environnement d’origine et décider si les preuves sont transférables. Elle peut hériter de la politique tout en refusant la calibration. Elle peut réutiliser la géométrie d’une cellule de travail tout en exigeant un nouvel essai de sécurité. Elle peut conserver les instructions locales dans sa langue de travail tout en changeant de modèle.</p>
+
+                <p>C’est ici que la souveraineté devient concrète. Une institution qui possède ses dossiers de calibration, ses cas d’évaluation, son historique de maintenance, sa terminologie locale et ses conditions de refus peut changer de fournisseur sans perdre le savoir qui rend la machine sûre. Une institution qui ne conserve qu’un identifiant de modèle et un tableau de bord fournisseur a acheté une affirmation de performance, non une capacité durable.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de préparation située</strong> : une infrastructure qui relie le modèle et la politique d’un agent physique à un lieu, une machine, une tâche et une autorité opérationnelle précis. Elle conserve la calibration, les hypothèses de simulation, les résultats des tests, les limites, l’état de maintenance et les procédures de reprise. Son unité de valeur n’est pas la démonstration d’un robot. C’est une action reproductible dont les conditions peuvent être reconstituées après le changement de pièce, d’outil, de modèle ou d’opérateur.</p>
+
+                <ul>
+                    <li><strong>Registres de calibration :</strong> dossiers reliant transformations des capteurs, décalages articulaires, mesures environnementales et tolérances à un robot et à une cellule de travail précis ;</li>
+                    <li><strong>Outils de preuve simulation-réalité :</strong> systèmes comparant les prédictions simulées aux résultats physiques et rendant les écarts interrogeables au lieu de les enfouir dans un score de benchmark ;</li>
+                    <li><strong>Laboratoires d’essai pour agents physiques :</strong> montages, jeux de données et procédures reproductibles pour la perception, la manipulation, l’assemblage, la surveillance et la reprise sur du matériel réel ;</li>
+                    <li><strong>Registres de politiques sensibles à la maintenance :</strong> runtimes qui invalident, réduisent ou retestent une action lorsqu’une pièce, un capteur, une charge, un firmware ou une condition de sécurité change ;</li>
+                    <li><strong>Systèmes locaux d’opération et de réparation :</strong> interfaces multilingues, cas de formation, collecte de preuves hors ligne et voies d’escalade permettant aux institutions de gouverner la machine après le départ de l’intégrateur initial.</li>
+                </ul>
+
+                <p>Le capital doit demander à une entreprise de robotique d’expliquer les conditions dans lesquelles son système fonctionne. Peut-elle reproduire un résultat après le remontage de la caméra ? Un technicien local peut-il identifier la calibration dont dépend une politique ? Un échec produit-il un état sûr et un dossier de réparation ? Un acheteur peut-il exporter les preuves de test, les limites d’exploitation et les instructions locales vers un autre runtime ? Les produits qui répondent à ces questions se rapprochent davantage de l’infrastructure industrielle que d’une simple enveloppe de modèle.</p>
+
+                <p>Les possibilités les plus solides peuvent se trouver sous le robot visible : inspection, calibration, vérification de simulation, preuves de sécurité, intelligence de maintenance, formation des opérateurs locaux et systèmes de données qui relient ces éléments. Ces couches peuvent servir la fabrication, la santé, l’agriculture, la logistique, l’éducation et la préservation culturelle sans exiger de chaque institution qu’elle entraîne un modèle de pointe. Elles transforment l’intelligence physique d’un spectacle en une capacité transmissible.</p>
+
+                <h2>Construire le sol avant d’étendre la portée</h2>
+
+                <p>Commencez avec un robot, une cellule de travail et une tâche dont la réussite et l’échec peuvent être décrits sans ambiguïté. Immobilisez le matériel et mesurez l’environnement. Exécutez la tâche en simulation puis sur la machine. Changez l’éclairage, la surface, la charge, la position de la caméra, l’outil, le parcours du modèle et l’opérateur. Enregistrez les changements qui invalident les anciennes preuves et ceux qui réduisent seulement la performance à l’intérieur d’une enveloppe acceptable.</p>
+
+                <p>Répétez la procédure avec un second opérateur et conservez les preuves dans un format qui ne dépend pas de la console du fournisseur initial. Traduisez les instructions d’exploitation dans la langue de travail locale. Testez le comportement lorsque la connexion disparaît, que la maintenance est en retard, qu’un capteur contredit les autres ou qu’une personne demande une action située hors de l’enveloppe permise. Mesurez la réussite de la tâche, mais aussi le refus sûr, le temps de reprise, la dérive de calibration, la qualité de l’explication et le coût de la transmission du système à une autre institution.</p>
+
+                <p>Un robot a besoin d’un lieu où se tenir parce que l’intelligence devient responsable à travers ses conditions. L’agent physique de demain sera jugé par la qualité du sol dont il se souvient : les mesures, les limites, les personnes et les voies de réparation qui rendent l’action digne de confiance.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" target="_blank" rel="noopener">Google Developers Blog, « Go agentic across robotics domains with Gemini Helium and Google Antigravity » (18 décembre 2026).</a> Décrit la planification et le contrôle robotiques, la calibration, l’identification de système, la simulation, la conception matérielle, les scripts hors ligne et des tests rapportés par le fournisseur sur du matériel précis.</li>
+                    <li><a href="https://www.nist.gov/programs-projects/physical-intelligence-robotics-and-autonomous-systems" target="_blank" rel="noopener">National Institute of Standards and Technology, « Physical Intelligence for Robotics and Autonomous Systems » (mise à jour du 15 décembre 2026).</a> Décrit l’écart entre les démonstrations de recherche et le déploiement industriel, ainsi que le développement de métriques, méthodes d’essai, normes, jeux de données et prototypes pour l’intelligence physique.</li>
+                    <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">Commission européenne, « AI Act » (dernière mise à jour le 27 novembre 2026).</a> Résume l’approche fondée sur le risque, les exemples à haut risque concernant les composants de sécurité IA intégrés aux produits et les obligations de journalisation, documentation, supervision humaine, robustesse, cybersécurité et exactitude.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

@@ -237,6 +237,7 @@
         'article.entry205':     { en: 'Diop Daily #205 — December 2026', fr: 'Diop Quotidien n°205 — Décembre 2026' },
         'article.entry206':     { en: 'Diop Daily #206 — December 2026', fr: 'Diop Quotidien n°206 — Décembre 2026' },
         'article.entry207':     { en: 'Diop Daily #207 — December 2026', fr: 'Diop Quotidien n°207 — Décembre 2026' },
+        'article.entry208':     { en: 'Diop Daily #208 — December 2026', fr: 'Diop Quotidien n°208 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -249,6 +250,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-208': {
+        title: {
+            en: 'A Robot Needs a Place to Stand',
+            fr: 'Un robot a besoin d’un lieu où se tenir'
+        },
+        excerpt: {
+            en: 'Physical agents are moving from demonstrations toward repeatable work, but a model cannot carry a robot across rooms, surfaces, tools, and local conditions by itself. The investable layer is a situated readiness system that preserves calibration, simulation evidence, operating limits, and repair paths.',
+            fr: 'Les agents physiques passent des démonstrations au travail reproductible, mais un modèle ne peut pas transporter un robot à travers les pièces, les surfaces, les outils et les conditions locales. La couche investissable est un système de préparation située qui conserve la calibration, les preuves de simulation, les limites d’exploitation et les voies de réparation.'
+        }
+    },
     'diop-daily-207': {
         title: {
             en: 'Do Not Resume on Memory Alone',
