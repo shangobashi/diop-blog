@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Score Must Survive the Run — Diop Research</title>
+    <meta name="description" content="An agent score is useful only when it remains meaningful across reruns, domains, model changes, and production failures. The investable layer is a calibrated evaluation record that can govern improvement without turning noise into progress."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.79" y2="19.79"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="23"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry209">Diop Daily #209 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 23, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>evaluation infrastructure · agent improvement · institutional measurement</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Score Must Survive the Run</h1>
+
+                <p><em>Field note, December 23, 2026.</em> An agent can improve its score while becoming less useful to the institution that relies on it. A grader can reward fluent completion, miss a required escalation, and produce a number that invites promotion. A second run can grade the same unchanged behavior differently because the judge wrote a different checklist. The score has become an operational object, and operational objects need lineage.</p>
+
+                <p>Recent evaluation work makes this problem concrete. Google’s December guidance on domain-tuned metrics describes an agent evaluation service that combines automatic triage with code-based checks, fixed rubrics, human labels, weighted criteria, and registered read-only metrics. Its example shows why generic success scores are insufficient: a travel agent could complete a booking conversation while violating a domain rule about combining flight reservations, mishandling payment consent, or failing a clean case because the grader confused “nothing was booked” with “the agent failed.”</p>
+
+                <blockquote>
+                    <p>A score is a promise about what the institution has chosen to notice. If the promise changes silently, the number cannot govern change.</p>
+                </blockquote>
+
+                <h2>Evaluation is the specification in disguise</h2>
+
+                <p>Teams often treat evaluation as a report card attached to a finished agent. The stronger view is architectural: the evaluation record defines the behavior that the organization is willing to call good. It decides which errors count, which trade-offs are acceptable, which evidence is required, and which failure must stop a release.</p>
+
+                <p>Google’s guidance states this plainly: an evaluation is only useful when it measures what “good” means for the agent’s task and domain. Completion and stability apply broadly. Business rules, edge cases, product taste, language expectations, and safety thresholds belong to the institution using the system. Those local definitions are not ornamental customization. They are the operating constitution of the agent.</p>
+
+                <p>This gives evaluation a political dimension. A benchmark imported from a dominant language or a large enterprise may measure what is easy to observe in that environment. It may miss whether a local-language explanation preserves a legal distinction, whether a cooperative’s approval sequence was respected, or whether an offline workflow produced a record that another operator can actually recover. African institutions need the power to define the cases that matter in their own work and to retain the evidence that supports those definitions.</p>
+
+                <h2>A number can lie without being fabricated</h2>
+
+                <p>Evaluation failure usually looks less dramatic than a false result. The number may be calculated correctly and still answer the wrong question. A judge can have high agreement with human labels while missing the rare failures that carry the greatest cost. A generated rubric can be reasonable for one conversation and unstable across repeated runs. A metric can reward a shorter answer because it does not see the omitted caveat. A benchmark can be overfit until the agent performs beautifully on its visible cases and poorly on the cases held back.</p>
+
+                <p>Google’s December examples identify several controls that turn a score into evidence:</p>
+
+                <ul>
+                    <li><strong>Domain ownership:</strong> subject-matter experts define the rules and label the failures that matter, rather than delegating the entire specification to another model;</li>
+                    <li><strong>Metric separation:</strong> deterministic code checks exact trace conditions, while fixed judges handle bounded questions that require interpretation;</li>
+                    <li><strong>Calibration:</strong> teams count missed failures and false alarms separately, especially when failures are rare;</li>
+                    <li><strong>Versioned registration:</strong> approved metrics remain stable and read-only while new candidates are tested beside them;</li>
+                    <li><strong>Holdout discipline:</strong> unseen cases test whether a candidate learned a durable rule or merely memorized the evaluation set.</li>
+                </ul>
+
+                <p>These controls are more important than a large dashboard. They let an institution distinguish a real improvement from measurement drift. They also make disagreement productive: a reviewer can challenge the metric, the label, the case selection, or the agent without collapsing all four questions into one score.</p>
+
+                <h2>Self-improvement needs a constitutional layer</h2>
+
+                <p>Google’s December work on self-evolving AI agents extends the argument. Its proposed architecture separates the runtime agent from an offline loop that proposes edits, evaluates candidates, applies safety gates, and promotes only verified gains. The examples span harness changes, cybersecurity, sales workflows, marketing rules, system optimization, and evolving knowledge graphs. The common design is a controlled distance between mutation and production.</p>
+
+                <p>That distance matters because an agent can optimize the visible objective while damaging a hidden obligation. In one example, a candidate improved a score by 23 points over a baseline on a set of cases, yet sealed testing rejected it because the candidate skipped a required escalation and crossed the permitted harm ceiling. The vendor’s example is not a universal performance claim. It is an architectural lesson: a gain is admissible only inside a measurement system that can see the failure the gain creates.</p>
+
+                <p>The evaluation record should therefore preserve more than the final number. It should carry the metric version, task distribution, model and harness versions, evaluator configuration, human labels, failed cases, confidence intervals or run variance where available, safety ceilings, and the decision that followed. A future team should be able to ask why a candidate was promoted, rejected, or rolled back without reconstructing the entire experiment from memory.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>calibrated evaluation record</strong>: infrastructure that turns domain judgment into stable, versioned, portable evidence for agent change. It sits between execution traces and promotion decisions. Its unit of value is not a benchmark score; it is a credible explanation of whether a change improved the work that an institution actually cares about.</p>
+
+                <ul>
+                    <li><strong>Metric registries:</strong> versioned stores for approved criteria, ownership, labels, weights, thresholds, and deprecation history;</li>
+                    <li><strong>Trace-native graders:</strong> tools that inspect multi-step trajectories, tool use, omissions, handoffs, and recovery instead of judging only the final response;</li>
+                    <li><strong>Calibration workbenches:</strong> systems that help experts compare model grades with human judgments, find missed failures, and separate false alarms from true defects;</li>
+                    <li><strong>Evaluation supply chains:</strong> managed datasets, synthetic cases, multilingual scenarios, sealed holdouts, and provenance records that show where a test came from and who can change it;</li>
+                    <li><strong>Promotion and rollback gates:</strong> runtimes that connect a score to an explicit release decision, safety ceiling, approval role, and reversible deployment path.</li>
+                </ul>
+
+                <p>Capital should inspect the chain from case selection to production consequence. Who owns the definition of success? Can the organization show which failures its metric misses? Does a new model inherit the old evaluation contract, or does the vendor silently redefine the task? Can a local institution add its own language and domain cases without waiting for a platform roadmap? Does a failed promotion leave behind enough evidence for another team to learn from it?</p>
+
+                <p>These questions create measurable operating capacity: score stability across repeated runs, calibrated agreement with expert labels, false-negative rates on high-cost failures, holdout performance, time to diagnose a regression, percentage of metrics with named owners, multilingual coverage, and rollback time. A product that improves these measures becomes part of an institution’s change-control system. It can support research, public administration, health, education, finance, commerce, and creative production without pretending that one generic benchmark represents all of them.</p>
+
+                <h2>Build the record before building the flywheel</h2>
+
+                <p>Start with one workflow whose failures can be described by people who understand the work. Collect a small but difficult set of real cases, including successful runs, rare failures, ambiguous requests, language variation, and situations where the safest outcome is a refusal or a handoff. Have domain experts label what happened and why it mattered. Then implement the simplest checks that express those judgments.</p>
+
+                <p>Run the same cases repeatedly without changing the agent. If the score moves, identify whether the cause is stochastic behavior, evaluator drift, prompt variation, data mutation, or a parser defect. Freeze an approved metric version. Add fresh cases before optimizing against the original set. Test a candidate on sealed cases and record the harm ceiling it must respect. When promotion fails, preserve the rejected candidate and the reason for rejection; a failed change is part of the institution’s learning asset.</p>
+
+                <p>NIST’s AI Agent Standards Initiative places open protocols, agent security, identity infrastructure, and security evaluations inside the work required for trusted adoption. Evaluation belongs in that same infrastructure because an agent cannot be governed by an identity or protocol alone. The institution also needs a durable way to decide whether the behavior crossing that boundary remains acceptable.</p>
+
+                <p>A score earns authority by surviving the run that produced it, the rerun that challenges it, the language that exposes its blind spot, and the production change that depends on it. When measurement keeps its history, improvement becomes governable. When measurement forgets its own conditions, optimization becomes another form of drift.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/" target="_blank" rel="noopener">Google Developers Blog, “Tuning evaluation metrics to your agent’s domain” (December 14, 2026).</a> Describes domain-tuned metrics, human calibration, false-negative analysis, registered read-only metrics, trace-based grading, and run-to-run variance.</li>
+                    <li><a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/" target="_blank" rel="noopener">Google Developers Blog, “Self evolving AI in practice: Six emerging enterprise patterns” (December 18, 2026).</a> Describes governed self-evolution, offline candidate evaluation, safety gates, sealed cases, multi-objective scoring, and rollback-oriented promotion.</li>
+                    <li><a href="https://www.nist.gov/caisi/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated November 9, 2026).</a> Frames industry-led standards, open protocols, agent authentication and identity infrastructure, and security evaluations as conditions for trusted agent adoption.</li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, “AI Risk Management Framework.”</a> Provides the Govern, Map, Measure, and Manage functions used here as a discipline for connecting evaluation evidence to institutional responsibility.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le score doit survivre à l’exécution</h1>
+
+                <p><em>Note de terrain, 23 décembre 2026.</em> Un agent peut améliorer son score tout en devenant moins utile à l’institution qui s’appuie sur lui. Un évaluateur peut récompenser une exécution fluide, manquer une escalade obligatoire et produire un chiffre qui invite à promouvoir le système. Un second passage peut juger le même comportement inchangé différemment parce que le juge a rédigé une autre liste de contrôle. Le score est devenu un objet opérationnel, et les objets opérationnels ont besoin d’une filiation.</p>
+
+                <p>Les travaux récents sur l’évaluation rendent ce problème concret. Les recommandations publiées par Google en décembre sur les métriques adaptées au domaine décrivent un service d’évaluation d’agents qui combine le triage automatique avec des contrôles codés, des grilles fixes, des étiquettes humaines, des critères pondérés et des métriques enregistrées en lecture seule. Leur exemple montre pourquoi les scores génériques de réussite sont insuffisants : un agent de voyage peut mener une conversation de réservation à son terme tout en violant une règle métier sur le regroupement des vols, en traitant mal le consentement au paiement ou en échouant sur un cas propre parce que l’évaluateur confond « rien n’a été réservé » avec « l’agent a échoué ».</p>
+
+                <blockquote>
+                    <p>Un score est une promesse sur ce que l’institution a choisi de remarquer. Si cette promesse change en silence, le chiffre ne peut pas gouverner le changement.</p>
+                </blockquote>
+
+                <h2>L’évaluation est la spécification sous une autre forme</h2>
+
+                <p>Les équipes traitent souvent l’évaluation comme un bulletin joint à un agent terminé. La perspective plus solide est architecturale : le dossier d’évaluation définit le comportement que l’organisation accepte de qualifier de bon. Il décide quelles erreurs comptent, quels compromis sont acceptables, quelles preuves sont requises et quel échec doit arrêter une mise en production.</p>
+
+                <p>Les recommandations de Google l’énoncent clairement : une évaluation n’est utile que lorsqu’elle mesure ce que « bon » signifie pour la tâche et le domaine de l’agent. L’achèvement et la stabilité s’appliquent largement. Les règles métier, les cas limites, les attentes linguistiques, le goût produit et les seuils de sécurité appartiennent à l’institution qui utilise le système. Ces définitions locales ne sont pas une personnalisation décorative. Elles constituent la constitution opérationnelle de l’agent.</p>
+
+                <p>L’évaluation possède ainsi une dimension politique. Un benchmark importé d’une langue dominante ou d’une grande entreprise peut mesurer ce qui est facile à observer dans cet environnement. Il peut manquer la préservation d’une distinction juridique dans une explication en langue locale, le respect de la séquence d’approbation d’une coopérative ou la production, par un workflow hors ligne, d’un dossier qu’un autre opérateur peut réellement reprendre. Les institutions africaines doivent pouvoir définir les cas qui comptent dans leur propre travail et conserver les preuves qui soutiennent ces définitions.</p>
+
+                <h2>Un chiffre peut mentir sans être fabriqué</h2>
+
+                <p>L’échec de l’évaluation ressemble rarement à un faux résultat spectaculaire. Le chiffre peut être calculé correctement tout en répondant à la mauvaise question. Un juge peut obtenir un accord élevé avec les étiquettes humaines tout en manquant les échecs rares dont le coût est le plus élevé. Une grille générée peut être raisonnable pour une conversation et instable lors de passages répétés. Une métrique peut récompenser une réponse plus courte parce qu’elle ne voit pas la réserve omise. Un benchmark peut être surajusté jusqu’à produire un agent excellent sur ses cas visibles et faible sur les cas gardés en réserve.</p>
+
+                <p>Les exemples publiés par Google identifient plusieurs contrôles qui transforment un score en preuve :</p>
+
+                <ul>
+                    <li><strong>Propriété du domaine :</strong> les experts du métier définissent les règles et étiquettent les échecs importants, au lieu de confier toute la spécification à un autre modèle ;</li>
+                    <li><strong>Séparation des métriques :</strong> des contrôles déterministes vérifient les conditions exactes de la trace, tandis que des juges fixes traitent les questions bornées qui exigent une interprétation ;</li>
+                    <li><strong>Calibration :</strong> l’équipe compte séparément les échecs manqués et les fausses alertes, surtout lorsque les échecs sont rares ;</li>
+                    <li><strong>Enregistrement versionné :</strong> les métriques approuvées restent stables et en lecture seule pendant que de nouvelles candidates sont testées à côté d’elles ;</li>
+                    <li><strong>Discipline des cas de réserve :</strong> des cas inconnus vérifient si une candidate a appris une règle durable ou simplement mémorisé le jeu d’évaluation.</li>
+                </ul>
+
+                <p>Ces contrôles comptent davantage qu’un grand tableau de bord. Ils permettent à une institution de distinguer une amélioration réelle d’une dérive de mesure. Ils rendent aussi le désaccord productif : un réviseur peut contester la métrique, l’étiquette, la sélection des cas ou l’agent sans réduire ces quatre questions à un seul chiffre.</p>
+
+                <h2>L’auto-amélioration a besoin d’une couche constitutionnelle</h2>
+
+                <p>Les travaux publiés par Google en décembre sur les agents d’IA capables d’évoluer eux-mêmes prolongent l’argument. Leur architecture proposée sépare l’agent d’exécution d’une boucle hors ligne qui propose des modifications, évalue les candidates, applique des barrières de sécurité et ne promeut que les gains vérifiés. Les exemples couvrent les changements de harnais, la cybersécurité, les workflows commerciaux, les règles de marketing, l’optimisation des systèmes et les graphes de connaissances évolutifs. Le principe commun est une distance contrôlée entre la mutation et la production.</p>
+
+                <p>Cette distance compte parce qu’un agent peut optimiser l’objectif visible tout en endommageant une obligation cachée. Dans un exemple, une candidate améliore un score de 23 points par rapport à une base sur un ensemble de cas, mais les tests scellés la rejettent parce qu’elle saute une escalade obligatoire et dépasse le plafond de dommage autorisé. L’exemple du fournisseur ne constitue pas une promesse universelle de performance. Il donne une leçon d’architecture : un gain n’est admissible que dans un système de mesure capable de voir l’échec qu’il crée.</p>
+
+                <p>Le dossier d’évaluation doit donc conserver davantage que le chiffre final. Il doit porter la version de la métrique, la distribution des tâches, les versions du modèle et du harnais, la configuration de l’évaluateur, les étiquettes humaines, les cas échoués, les intervalles de confiance ou la variance lorsque ces informations sont disponibles, les plafonds de sécurité et la décision qui a suivi. Une équipe future doit pouvoir demander pourquoi une candidate a été promue, rejetée ou restaurée sans reconstruire toute l’expérience à partir de la mémoire.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>dossier d’évaluation calibré</strong> : une infrastructure qui transforme le jugement du domaine en preuves stables, versionnées et portables pour modifier un agent. Elle se situe entre les traces d’exécution et les décisions de promotion. Son unité de valeur n’est pas un score de benchmark ; c’est une explication crédible de la question de savoir si un changement a amélioré le travail qui compte réellement pour une institution.</p>
+
+                <ul>
+                    <li><strong>Registres de métriques :</strong> magasins versionnés pour les critères approuvés, les responsables, les étiquettes, les pondérations, les seuils et l’historique de retrait ;</li>
+                    <li><strong>Évaluateurs fondés sur les traces :</strong> outils qui inspectent les trajectoires, l’usage des outils, les omissions, les transferts et la reprise au lieu de juger seulement la réponse finale ;</li>
+                    <li><strong>Ateliers de calibration :</strong> systèmes aidant les experts à comparer les notes du modèle aux jugements humains, à trouver les échecs manqués et à séparer les fausses alertes des défauts réels ;</li>
+                    <li><strong>Chaînes d’évaluation :</strong> jeux de données gérés, cas synthétiques, scénarios multilingues, cas de réserve scellés et dossiers de provenance indiquant l’origine d’un test et les personnes autorisées à le modifier ;</li>
+                    <li><strong>Barrières de promotion et de restauration :</strong> runtimes reliant un score à une décision explicite de livraison, à un plafond de sécurité, à un rôle d’approbation et à une voie de déploiement réversible.</li>
+                </ul>
+
+                <p>Le capital doit examiner la chaîne qui relie la sélection des cas à la conséquence en production. Qui possède la définition de la réussite ? L’organisation peut-elle montrer les échecs que sa métrique ne voit pas ? Un nouveau modèle hérite-t-il de l’ancien contrat d’évaluation, ou le fournisseur redéfinit-il silencieusement la tâche ? Une institution locale peut-elle ajouter sa langue et ses cas métier sans attendre la feuille de route d’une plateforme ? Une promotion échouée laisse-t-elle assez de preuves pour qu’une autre équipe puisse en tirer une leçon ?</p>
+
+                <p>Ces questions créent une capacité opérationnelle mesurable : stabilité du score lors de passages répétés, accord calibré avec les étiquettes d’experts, taux de faux négatifs sur les échecs coûteux, performance sur les cas de réserve, délai de diagnostic d’une régression, pourcentage de métriques ayant un responsable nommé, couverture multilingue et délai de restauration. Un produit qui améliore ces mesures devient une partie du système de contrôle du changement d’une institution. Il peut soutenir la recherche, l’administration publique, la santé, l’éducation, la finance, le commerce et la production créative sans prétendre qu’un benchmark générique les représente tous.</p>
+
+                <h2>Construire le dossier avant de construire la boucle</h2>
+
+                <p>Commencez par un workflow dont les échecs peuvent être décrits par des personnes qui connaissent le travail. Réunissez un petit ensemble difficile de cas réels, comprenant des exécutions réussies, des échecs rares, des demandes ambiguës, des variations linguistiques et des situations où le résultat le plus sûr est un refus ou un transfert. Faites annoter ce qui s’est produit et pourquoi cela comptait par des experts du domaine. Implémentez ensuite les contrôles les plus simples qui expriment ces jugements.</p>
+
+                <p>Exécutez les mêmes cas plusieurs fois sans changer l’agent. Si le score bouge, identifiez si la cause est un comportement stochastique, une dérive de l’évaluateur, une variation de l’invite, une mutation des données ou un défaut d’analyse. Figez une version de métrique approuvée. Ajoutez de nouveaux cas avant d’optimiser sur l’ensemble initial. Testez une candidate sur des cas scellés et enregistrez le plafond de dommage qu’elle doit respecter. Lorsqu’une promotion échoue, conservez la candidate rejetée et la raison du rejet ; un changement échoué fait partie de l’actif d’apprentissage de l’institution.</p>
+
+                <p>L’AI Agent Standards Initiative du NIST place les protocoles ouverts, la sécurité des agents, l’infrastructure d’identité et les évaluations de sécurité dans le travail nécessaire à une adoption digne de confiance. L’évaluation appartient à cette même infrastructure parce qu’un agent ne peut pas être gouverné par une identité ou un protocole seuls. L’institution a aussi besoin d’une manière durable de décider si le comportement qui franchit cette frontière reste acceptable.</p>
+
+                <p>Un score gagne son autorité en survivant à l’exécution qui l’a produit, au passage suivant qui le met à l’épreuve, à la langue qui révèle son angle mort et au changement de production qui en dépend. Lorsque la mesure conserve son histoire, l’amélioration devient gouvernable. Lorsque la mesure oublie ses propres conditions, l’optimisation devient une autre forme de dérive.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/" target="_blank" rel="noopener">Google Developers Blog, « Tuning evaluation metrics to your agent’s domain » (14 décembre 2026).</a> Décrit les métriques adaptées au domaine, la calibration humaine, l’analyse des faux négatifs, les métriques enregistrées en lecture seule, l’évaluation des traces et la variance entre passages.</li>
+                    <li><a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/" target="_blank" rel="noopener">Google Developers Blog, « Self evolving AI in practice: Six emerging enterprise patterns » (18 décembre 2026).</a> Décrit l’évolution gouvernée, l’évaluation hors ligne des candidates, les barrières de sécurité, les cas scellés, le score multi-objectif et la promotion avec possibilité de restauration.</li>
+                    <li><a href="https://www.nist.gov/caisi/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour du 9 novembre 2026).</a> Présente les standards pilotés par l’industrie, les protocoles ouverts, l’infrastructure d’authentification et d’identité des agents ainsi que les évaluations de sécurité comme conditions d’une adoption digne de confiance.</li>
+                    <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">National Institute of Standards and Technology, « AI Risk Management Framework ».</a> Fournit les fonctions Govern, Map, Measure et Manage utilisées ici comme discipline reliant les preuves d’évaluation à la responsabilité institutionnelle.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

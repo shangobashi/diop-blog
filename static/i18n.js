@@ -238,6 +238,7 @@
         'article.entry206':     { en: 'Diop Daily #206 — December 2026', fr: 'Diop Quotidien n°206 — Décembre 2026' },
         'article.entry207':     { en: 'Diop Daily #207 — December 2026', fr: 'Diop Quotidien n°207 — Décembre 2026' },
         'article.entry208':     { en: 'Diop Daily #208 — December 2026', fr: 'Diop Quotidien n°208 — Décembre 2026' },
+        'article.entry209':     { en: 'Diop Daily #209 — December 2026', fr: 'Diop Quotidien n°209 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -250,6 +251,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-209': {
+        title: {
+            en: 'The Score Must Survive the Run',
+            fr: 'Le score doit survivre à l’exécution'
+        },
+        excerpt: {
+            en: 'An agent score is useful only when it remains meaningful across reruns, domains, model changes, and production failures. The investable layer is a calibrated evaluation record that can govern improvement without turning noise into progress.',
+            fr: 'Un score d’agent n’est utile que s’il reste signifiant entre les nouveaux passages, les domaines, les changements de modèle et les échecs en production. La couche investissable est un dossier d’évaluation calibré qui gouverne l’amélioration sans transformer le bruit en progrès.'
+        }
+    },
     'diop-daily-208': {
         title: {
             en: 'A Robot Needs a Place to Stand',
