@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Model Has an Electricity Address — Diop Research</title>
+    <meta name="description" content="AI workloads carry an electricity address: a cost, power, reliability, and locality profile that shapes whether an agent can operate at all. The investable layer is workload-aware compute infrastructure that turns African energy and demand constraints into governed allocation."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.79" y2="19.79"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry210">Diop Daily #210 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 24, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>compute sovereignty · energy-aware AI · African infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Model Has an Electricity Address</h1>
+
+                <p><em>Field note, December 24, 2026.</em> A model is usually described by its weights, context window, benchmark score, and price per token. That description leaves out the condition that makes every inference possible. An AI workload has an electricity address: a location, a grid relationship, a power cost, a reliability profile, a cooling requirement, and a claim on scarce equipment. When an agent moves from a demonstration into an institution, that address becomes part of the system’s identity.</p>
+
+                <p>The International Energy Agency’s latest analysis makes the accounting harder to ignore. Energy use per simple AI task has fallen sharply as hardware and software improve, while reasoning, video, and agentic workloads can consume hundreds or thousands of times more energy than basic text generation. Global data-centre electricity consumption is projected to rise from 485 TWh in 2025 to about 950 TWh in 2030, with AI-focused facilities growing faster than the broader data-centre fleet. Efficiency is real. So is the expansion of the tasks that efficiency makes affordable.</p>
+
+                <blockquote>
+                    <p>Every model call is also a claim on a physical system. The institution that cannot see that claim cannot govern its AI capacity.</p>
+                </blockquote>
+
+                <h2>The unit of AI is a workload</h2>
+
+                <p>Infrastructure conversations often begin with a model catalogue: choose a provider, compare a context window, estimate tokens, and attach a monthly bill. Institutions actually buy a distribution of workloads. Some requests need a fast local response. Some can wait for a batch window. Some require long reasoning and tool use. Others contain sensitive records that should remain within a defined jurisdiction. A reliable AI system must decide where each workload belongs before it decides which model should answer.</p>
+
+                <p>This changes the meaning of model selection. A small model running near the user may be the correct choice for a local-language intake form during a connectivity interruption. A larger remote model may be justified for a difficult research synthesis when the institution has approved the data path and can tolerate the latency. A reasoning job may move to a cheaper overnight window. A safety-critical action may require a region with stronger observability and a secondary power path. The model is one component in a workload contract.</p>
+
+                <p>The contract should state the task, the data boundary, the latency promise, the minimum quality threshold, the maximum cost, the energy or carbon reporting requirement, the fallback route, and the evidence retained after execution. These terms create a bridge between an agent’s abstract capability and the physical conditions of the institution that uses it.</p>
+
+                <h2>Africa cannot inherit an imported energy ledger</h2>
+
+                <p>The Africa Data Centres Association reports that the continent represented roughly 0.6% of global data-centre capacity in its 2026 economic report, with 360 MW active, 238 MW under construction, and 656 MW planned. The association identifies power availability as a principal constraint and notes that local hosting capacity affects latency and AI readiness. Those figures describe a capacity gap, but they also describe an allocation problem: infrastructure can remain underused when demand is fragmented, prices are high, and the workloads that would justify expansion are not coordinated.</p>
+
+                <p>Chinasa T. Okolo’s November article in <em>Science</em> places the same question inside Africa’s wider political economy. AI infrastructure is arriving alongside energy poverty, fragile grids, debt pressure, uneven regional concentration, and a shortage of domestic semiconductor capacity. Her argument points toward a disciplined alternative to copying hyperscale ambition: build the parts of the value chain that match local energy, skills, demand, and public purpose.</p>
+
+                <p>The World Bank’s 2026 electricity-access data records that 581 million people without electricity live in Sub-Saharan Africa. The number changes the moral and economic frame. Compute planning cannot treat electricity as an invisible input that competes only with another data centre. It competes with clinics, schools, workshops, farms, households, and the productive work that makes an economy resilient. African sovereignty requires an energy ledger that can show who benefits, who pays, which workloads are worth localizing, and when a deployment should wait.</p>
+
+                <h2>Compute sovereignty begins with allocation</h2>
+
+                <p>Owning a GPU is a useful capability. Owning the rules that allocate scarce compute is a deeper institutional power. A regional research centre, public agency, university, or cooperative needs to know which workloads receive priority, how emergency demand is handled, how foreign cloud dependencies are recorded, and how an energy shock changes the service promise.</p>
+
+                <p>A workload-aware system can make those decisions explicit:</p>
+
+                <ul>
+                    <li><strong>Classify the work:</strong> separate interactive assistance, batch analysis, long-horizon reasoning, training, simulation, and safety evaluation;</li>
+                    <li><strong>Bind the locality:</strong> record where the data may travel, where the answer must be produced, and which jurisdiction governs the execution;</li>
+                    <li><strong>Price the constraint:</strong> measure token cost alongside power, cooling, bandwidth, queue time, currency exposure, and the cost of a failed or delayed result;</li>
+                    <li><strong>Route by consequence:</strong> send low-risk work to the most efficient available path, while reserving stronger local or redundant capacity for work whose failure carries institutional cost;</li>
+                    <li><strong>Keep a fallback:</strong> preserve a degraded mode, a human handoff, or an offline queue so an outage does not become an unexplained disappearance of capability.</li>
+                </ul>
+
+                <p>This ledger is more valuable than a dashboard that merely reports utilization. It gives an institution a way to negotiate with infrastructure. A university can aggregate demand across departments before buying capacity. A public service can reserve an emergency budget for essential workloads. A regional operator can publish service classes instead of selling undifferentiated GPU hours. An African language lab can protect local-language inference from being crowded out by better-funded foreign workloads.</p>
+
+                <h2>The investable surface is the workload contract</h2>
+
+                <p>The commercial object emerging here is a <strong>workload-aware compute layer</strong>: infrastructure that connects agent tasks to energy, hardware, locality, price, quality, and recovery conditions. Its value lies in the allocation and accounting system around a data centre, a cloud provider, a university, or a public institution, making each participant economically legible.</p>
+
+                <ul>
+                    <li><strong>Energy-aware inference brokers:</strong> route requests across local, regional, and remote capacity using price, grid condition, latency, sensitivity, and quality requirements;</li>
+                    <li><strong>Demand aggregation exchanges:</strong> pool fragmented research, enterprise, and public workloads so compute projects can see credible demand before committing capital;</li>
+                    <li><strong>Compute contracts:</strong> bind capacity purchases to service classes, energy disclosures, locality rules, fallback paths, and audit evidence;</li>
+                    <li><strong>Regional observatories:</strong> publish comparable data on capacity, utilization, pricing, connectivity, energy reliability, and unmet demand without exposing sensitive workloads;</li>
+                    <li><strong>Sovereign scheduling tools:</strong> let institutions prioritize local-language services, public research, health, education, and industrial work according to a public mandate.</li>
+                </ul>
+
+                <p>Capital should examine the accounting beneath the rack. Does a provider know which workloads create durable demand and which merely chase subsidized access? Can a buyer export its usage, cost, energy, and quality history? Does the scheduler make local constraints visible before a model is selected? Can the system move a job when power, currency, policy, or connectivity changes without losing the job’s evidence? These are underwriting questions because they determine utilization, margin, resilience, and political permission.</p>
+
+                <h2>Build the ledger before the campus</h2>
+
+                <p>The first experiment does not require a hyperscale facility. Take one institutional workflow and record its workload distribution for a month. Measure latency, token volume, retries, model route, data sensitivity, energy proxy, queue time, failure cost, and human recovery. Separate the tasks that genuinely require a large model from the tasks that need a reliable local service. Then compare the cost of routing each class through a different physical and contractual path.</p>
+
+                <p>Aggregate the result with another institution whose needs differ. The aim is to discover complementary demand: research jobs that can run when interactive services are quiet, local-language work that benefits from nearby inference, and public-interest workloads that deserve an anchor commitment. Pair the ledger with a clear rule for outage priority and a record of who can change that rule.</p>
+
+                <p>That is the beginning of compute sovereignty. It gives African institutions a vocabulary for negotiating capacity instead of accepting whatever a distant provider makes visible. It also gives investors a more honest unit of analysis than raw megawatts or announced GPU counts: governed useful work per unit of power, capital, and local institutional capacity.</p>
+
+                <p>The model has an electricity address because intelligence lives somewhere. A sovereign future will belong to the institutions that can read that address, set its terms, and build the power systems that let their own questions travel.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary" target="_blank" rel="noopener">International Energy Agency, “Key Questions on Energy and AI,” Executive Summary (2026).</a> Provides updated analysis of AI task energy intensity, data-centre electricity growth, capital expenditure, bottlenecks, and policy options for grid flexibility and cost allocation.</li>
+                    <li><a href="https://africadca.org/en/data-centres-in-africa-2026-the-economic-report" target="_blank" rel="noopener">Africa Data Centres Association, “Data Centres in Africa 2026: The Economic Report” (February 16, 2026).</a> Reports Africa’s share of global capacity, active and planned megawatts, the role of power availability, and local hosting constraints on AI readiness.</li>
+                    <li><a href="https://www.science.org/doi/10.1126/science.aen1227" target="_blank" rel="noopener">Chinasa T. Okolo, “Moving beyond hyperscale ambitions for AI infrastructure in Africa,” <em>Science</em> (November 26, 2026).</a> Examines African AI infrastructure against energy poverty, fragile grids, debt, regional concentration, and the need for locally appropriate value-chain strategies.</li>
+                    <li><a href="https://data360.worldbank.org/en/atlas/electricity-access/" target="_blank" rel="noopener">World Bank, “Access to Electricity: Who Remains Without Power?” (May 2026).</a> Records the regional distribution of people without electricity and the continuing gap in Sub-Saharan Africa.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le modèle a une adresse électrique</h1>
+
+                <p><em>Note de terrain, 24 décembre 2026.</em> Un modèle est généralement décrit par ses poids, sa fenêtre de contexte, son score sur les benchmarks et son prix par token. Cette description laisse de côté la condition qui rend toute inférence possible. Une charge de travail IA a une adresse électrique : un lieu, un rapport au réseau, un coût énergétique, un profil de fiabilité, un besoin de refroidissement et une revendication sur des équipements rares. Lorsqu’un agent passe de la démonstration à l’institution, cette adresse devient une partie de son identité.</p>
+
+                <p>La dernière analyse de l’Agence internationale de l’énergie rend ce calcul difficile à ignorer. La consommation d’énergie par tâche IA simple a fortement diminué grâce aux progrès du matériel et des logiciels, tandis que les tâches de raisonnement, de vidéo et d’agentivité peuvent consommer des centaines ou des milliers de fois plus d’énergie qu’une génération de texte élémentaire. La consommation électrique mondiale des centres de données devrait passer de 485 TWh en 2025 à environ 950 TWh en 2030, les installations destinées à l’IA progressant plus vite que l’ensemble du parc de centres de données. L’efficacité est réelle. L’expansion des tâches que cette efficacité rend abordables l’est aussi.</p>
+
+                <blockquote>
+                    <p>Chaque appel de modèle est aussi une revendication sur un système physique. L’institution qui ne voit pas cette revendication ne peut pas gouverner sa capacité d’IA.</p>
+                </blockquote>
+
+                <h2>L’unité de l’IA est une charge de travail</h2>
+
+                <p>Les conversations sur l’infrastructure commencent souvent par un catalogue de modèles : choisir un fournisseur, comparer une fenêtre de contexte, estimer les tokens puis attacher une facture mensuelle. Les institutions achètent en réalité une distribution de charges de travail. Certaines requêtes exigent une réponse locale rapide. Certaines peuvent attendre une fenêtre de traitement par lots. D’autres nécessitent un raisonnement long et l’usage d’outils. D’autres encore contiennent des dossiers sensibles qui doivent rester dans une juridiction définie. Un système d’IA fiable doit décider où chaque charge appartient avant de décider quel modèle doit répondre.</p>
+
+                <p>Cette approche change le sens de la sélection du modèle. Un petit modèle exécuté près de l’utilisateur peut être le choix juste pour un formulaire d’accueil en langue locale pendant une interruption de connexion. Un modèle distant plus grand peut se justifier pour une synthèse de recherche difficile lorsque l’institution a approuvé le trajet des données et accepte la latence. Une tâche de raisonnement peut être déplacée vers une fenêtre nocturne moins coûteuse. Une action sensible peut exiger une région dotée d’une meilleure observabilité et d’un second chemin d’alimentation. Le modèle est un composant d’un contrat de charge de travail.</p>
+
+                <p>Ce contrat doit préciser la tâche, la frontière des données, l’engagement de latence, le seuil minimal de qualité, le coût maximal, l’exigence de déclaration énergétique ou carbone, la voie de repli et les preuves conservées après l’exécution. Ces termes relient la capacité abstraite d’un agent aux conditions physiques de l’institution qui l’utilise.</p>
+
+                <h2>L’Afrique ne peut pas hériter d’un registre énergétique importé</h2>
+
+                <p>L’Africa Data Centres Association indique que le continent représentait environ 0,6 % de la capacité mondiale des centres de données dans son rapport économique 2026, avec 360 MW actifs, 238 MW en construction et 656 MW planifiés. L’association identifie la disponibilité de l’électricité comme une contrainte principale et souligne que la capacité d’hébergement locale influe sur la latence et la préparation à l’IA. Ces chiffres décrivent un déficit de capacité, mais ils décrivent aussi un problème d’allocation : une infrastructure peut rester sous-utilisée lorsque la demande est fragmentée, les prix élevés et les charges susceptibles de justifier l’expansion non coordonnées.</p>
+
+                <p>L’article de Chinasa T. Okolo publié en novembre dans <em>Science</em> place la même question dans l’économie politique plus large de l’Afrique. L’infrastructure IA arrive avec la pauvreté énergétique, des réseaux fragiles, la pression de la dette, une concentration régionale inégale et une faible capacité domestique en semi-conducteurs. Son argument pointe vers une alternative disciplinée à la copie de l’ambition hyperscale : construire les segments de la chaîne de valeur qui correspondent à l’énergie, aux compétences, à la demande et à la finalité publique locales.</p>
+
+                <p>Les données 2026 de la Banque mondiale sur l’accès à l’électricité indiquent que 581 millions de personnes privées d’électricité vivent en Afrique subsaharienne. Ce nombre modifie le cadre moral et économique. La planification du calcul ne peut pas traiter l’électricité comme un intrant invisible qui ne ferait concurrence qu’à un autre centre de données. Elle entre en concurrence avec les cliniques, les écoles, les ateliers, les fermes, les ménages et le travail productif qui rend une économie résiliente. La souveraineté africaine exige un registre énergétique capable de montrer qui bénéficie, qui paie, quelles charges méritent une localisation et quand un déploiement doit attendre.</p>
+
+                <h2>La souveraineté du calcul commence par l’allocation</h2>
+
+                <p>Posséder un GPU est une capacité utile. Posséder les règles qui attribuent un calcul rare représente un pouvoir institutionnel plus profond. Un centre de recherche régional, une administration publique, une université ou une coopérative doit savoir quelles charges sont prioritaires, comment traiter une demande urgente, comment enregistrer les dépendances à un cloud étranger et comment un choc énergétique modifie la promesse de service.</p>
+
+                <p>Un système attentif aux charges de travail peut rendre ces décisions explicites :</p>
+
+                <ul>
+                    <li><strong>Classer le travail :</strong> séparer l’assistance interactive, l’analyse par lots, le raisonnement de longue durée, l’entraînement, la simulation et l’évaluation de sécurité ;</li>
+                    <li><strong>Lier la localité :</strong> enregistrer le lieu où les données peuvent voyager, celui où la réponse doit être produite et la juridiction qui gouverne l’exécution ;</li>
+                    <li><strong>Tarifer la contrainte :</strong> mesurer le coût des tokens avec l’électricité, le refroidissement, la bande passante, le temps d’attente, l’exposition monétaire et le coût d’un résultat échoué ou retardé ;</li>
+                    <li><strong>Router selon la conséquence :</strong> envoyer le travail à faible risque vers le chemin disponible le plus efficace, tout en réservant une capacité locale ou redondante plus forte aux travaux dont l’échec porte un coût institutionnel ;</li>
+                    <li><strong>Conserver un repli :</strong> préserver un mode dégradé, un transfert humain ou une file hors ligne afin qu’une panne ne devienne pas une disparition inexpliquée de la capacité.</li>
+                </ul>
+
+                <p>Ce registre est plus utile qu’un tableau de bord qui ne ferait que déclarer l’utilisation. Il donne à l’institution une manière de négocier avec l’infrastructure. Une université peut agréger la demande de plusieurs départements avant d’acheter de la capacité. Un service public peut réserver un budget d’urgence pour les charges essentielles. Un opérateur régional peut publier des classes de service au lieu de vendre des heures GPU indifférenciées. Un laboratoire de langues africaines peut protéger l’inférence en langues locales contre l’éviction par des charges étrangères mieux financées.</p>
+
+                <h2>La surface investissable est le contrat de charge</h2>
+
+                <p>L’objet commercial qui apparaît ici est une <strong>couche de calcul attentive aux charges de travail</strong> : une infrastructure qui relie les tâches des agents aux conditions d’énergie, de matériel, de localité, de prix, de qualité et de reprise. Sa valeur réside dans le système d’allocation et de comptabilité qui entoure un centre de données, un fournisseur cloud, une université ou une institution publique et rend chaque participant économiquement lisible.</p>
+
+                <ul>
+                    <li><strong>Courtiers d’inférence sensibles à l’énergie :</strong> router les requêtes entre capacité locale, régionale et distante selon le prix, l’état du réseau, la latence, la sensibilité et les exigences de qualité ;</li>
+                    <li><strong>Places d’agrégation de la demande :</strong> regrouper les charges de recherche, d’entreprise et de service public afin que les projets de calcul voient une demande crédible avant d’engager du capital ;</li>
+                    <li><strong>Contrats de calcul :</strong> lier les achats de capacité à des classes de service, des déclarations énergétiques, des règles de localité, des voies de repli et des preuves d’audit ;</li>
+                    <li><strong>Observatoires régionaux :</strong> publier des données comparables sur la capacité, l’utilisation, les prix, la connectivité, la fiabilité énergétique et la demande non satisfaite sans exposer les charges sensibles ;</li>
+                    <li><strong>Outils de planification souveraine :</strong> permettre aux institutions de prioriser les services en langues locales, la recherche publique, la santé, l’éducation et le travail industriel selon un mandat public.</li>
+                </ul>
+
+                <p>Le capital doit examiner la comptabilité sous la baie. Un fournisseur sait-il quelles charges créent une demande durable et lesquelles poursuivent seulement un accès subventionné ? L’acheteur peut-il exporter son historique d’usage, de coût, d’énergie et de qualité ? Le planificateur rend-il les contraintes locales visibles avant de sélectionner un modèle ? Le système peut-il déplacer une tâche lorsque l’énergie, la monnaie, la politique ou la connectivité changent sans perdre les preuves de cette tâche ? Ce sont des questions d’investissement parce qu’elles déterminent l’utilisation, la marge, la résilience et la permission politique.</p>
+
+                <h2>Construire le registre avant le campus</h2>
+
+                <p>La première expérience n’exige pas une installation hyperscale. Prenez un workflow institutionnel et enregistrez pendant un mois sa distribution de charges. Mesurez la latence, le volume de tokens, les nouvelles tentatives, le parcours de modèle, la sensibilité des données, un indicateur d’énergie, le temps d’attente, le coût de l’échec et la reprise humaine. Séparez les tâches qui exigent réellement un grand modèle de celles qui ont besoin d’un service local fiable. Comparez ensuite le coût du routage de chaque classe vers des chemins physiques et contractuels différents.</p>
+
+                <p>Agrégée avec une autre institution aux besoins différents, cette mesure peut révéler une demande complémentaire : des tâches de recherche exécutées lorsque les services interactifs sont calmes, des travaux en langue locale qui bénéficient d’une inférence proche et des charges d’intérêt public qui méritent un engagement d’ancrage. Associez le registre à une règle claire de priorité en cas de panne et à l’identité de la personne autorisée à la modifier.</p>
+
+                <p>C’est le début de la souveraineté du calcul. Les institutions africaines disposent alors d’un vocabulaire pour négocier la capacité au lieu d’accepter ce qu’un fournisseur éloigné rend visible. Les investisseurs disposent aussi d’une unité d’analyse plus honnête que les mégawatts bruts ou les nombres de GPU annoncés : le travail utile gouverné par unité d’énergie, de capital et de capacité institutionnelle locale.</p>
+
+                <p>Le modèle a une adresse électrique parce que l’intelligence vit quelque part. L’avenir souverain appartiendra aux institutions qui savent lire cette adresse, en fixer les conditions et construire les systèmes énergétiques qui permettent à leurs propres questions de voyager.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary" target="_blank" rel="noopener">Agence internationale de l’énergie, « Key Questions on Energy and AI », résumé exécutif (2026).</a> Présente une analyse actualisée de l’intensité énergétique des tâches IA, de la croissance électrique des centres de données, des dépenses d’investissement, des goulots d’étranglement et des options de flexibilité du réseau et d’allocation des coûts.</li>
+                    <li><a href="https://africadca.org/en/data-centres-in-africa-2026-the-economic-report" target="_blank" rel="noopener">Africa Data Centres Association, « Data Centres in Africa 2026: The Economic Report » (16 février 2026).</a> Donne la part africaine de la capacité mondiale, les mégawatts actifs et planifiés, le rôle de la disponibilité électrique et les contraintes d’hébergement local pour la préparation à l’IA.</li>
+                    <li><a href="https://www.science.org/doi/10.1126/science.aen1227" target="_blank" rel="noopener">Chinasa T. Okolo, « Moving beyond hyperscale ambitions for AI infrastructure in Africa », <em>Science</em> (26 novembre 2026).</a> Examine l’infrastructure IA africaine face à la pauvreté énergétique, aux réseaux fragiles, à la dette, à la concentration régionale et à la nécessité de stratégies de chaîne de valeur adaptées aux réalités locales.</li>
+                    <li><a href="https://data360.worldbank.org/en/atlas/electricity-access/" target="_blank" rel="noopener">Banque mondiale, « Access to Electricity: Who Remains Without Power? » (mai 2026).</a> Recense la répartition régionale des personnes privées d’électricité et la persistance du déficit en Afrique subsaharienne.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

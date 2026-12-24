@@ -239,6 +239,7 @@
         'article.entry207':     { en: 'Diop Daily #207 — December 2026', fr: 'Diop Quotidien n°207 — Décembre 2026' },
         'article.entry208':     { en: 'Diop Daily #208 — December 2026', fr: 'Diop Quotidien n°208 — Décembre 2026' },
         'article.entry209':     { en: 'Diop Daily #209 — December 2026', fr: 'Diop Quotidien n°209 — Décembre 2026' },
+        'article.entry210':     { en: 'Diop Daily #210 — December 2026', fr: 'Diop Quotidien n°210 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -251,6 +252,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-210': {
+        title: {
+            en: 'The Model Has an Electricity Address',
+            fr: 'Le modèle a une adresse électrique'
+        },
+        excerpt: {
+            en: 'AI workloads carry an electricity address: a cost, power, reliability, and locality profile that shapes whether an agent can operate at all. The investable layer is workload-aware compute infrastructure that turns African energy and demand constraints into governed allocation.',
+            fr: 'Les charges de travail IA ont une adresse électrique : un profil de coût, d’énergie, de fiabilité et de localité qui détermine si un agent peut réellement fonctionner. La couche investissable est une infrastructure de calcul attentive aux charges, qui transforme les contraintes africaines d’énergie et de demande en allocation gouvernée.'
+        }
+    },
     'diop-daily-209': {
         title: {
             en: 'The Score Must Survive the Run',
