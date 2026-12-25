@@ -240,6 +240,7 @@
         'article.entry208':     { en: 'Diop Daily #208 — December 2026', fr: 'Diop Quotidien n°208 — Décembre 2026' },
         'article.entry209':     { en: 'Diop Daily #209 — December 2026', fr: 'Diop Quotidien n°209 — Décembre 2026' },
         'article.entry210':     { en: 'Diop Daily #210 — December 2026', fr: 'Diop Quotidien n°210 — Décembre 2026' },
+        'article.entry211':     { en: 'Diop Daily #211 — December 2026', fr: 'Diop Quotidien n°211 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -252,6 +253,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-211': {
+        title: {
+            en: 'Authority Must Travel With the Action',
+            fr: 'L’autorité doit voyager avec l’action'
+        },
+        excerpt: {
+            en: 'As agents cross tools, merchants, institutions, and jurisdictions, authorization must remain bound to the exact action, policy, scope, and time window at the effect boundary. The investable layer is a portable authority record that separates permission, evidence, and execution.',
+            fr: 'Lorsque les agents franchissent les outils, les commerçants, les institutions et les juridictions, l’autorisation doit rester liée à l’action exacte, à la politique, au périmètre et à la période de validité à la frontière de l’effet. La couche investissable est un dossier d’autorité portable qui sépare la permission, la preuve et l’exécution.'
+        }
+    },
     'diop-daily-210': {
         title: {
             en: 'The Model Has an Electricity Address',

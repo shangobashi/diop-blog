@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Authority Must Travel With the Action — Diop Research</title>
+    <meta name="description" content="As agents cross tools, merchants, institutions, and jurisdictions, authorization must remain bound to the exact action, policy, scope, and time window at the effect boundary. The investable layer is a portable authority record that separates permission, evidence, and execution."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.79" y2="19.79"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry211">Diop Daily #211 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 25, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>agent authority · authorization receipts · institutional trust</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">Authority Must Travel With the Action</h1>
+
+                <p><em>Field note, December 25, 2026.</em> An agent can carry a valid token, call an approved tool, and still cause an institution to lose control of what happened. The request may have been issued for a different object, a wider scope, an older policy, or a moment when the user’s intent no longer applied. Once software crosses a payment boundary, a production system, a public service, or another agent, authority has to remain attached to the exact action that will take place.</p>
+
+                <p>Current protocol work is beginning to name this object. Two Internet-Drafts published or updated in December describe permits and authorization receipts for high-risk agent actions. One binds a protected effect to an operation, policy, scope, validity interval, and single-use check. The other binds signed authorization contexts to a canonical action and carefully separates evidence from the authorization decision and from execution itself. These documents are works in progress, not adopted standards. Their importance lies in the problem they make visible: a permission that cannot be inspected at the effect boundary is a weak institutional memory.</p>
+
+                <blockquote>
+                    <p>A credential says who may enter a system. A receipt must say what this action was allowed to do, under which terms, and when those terms expire.</p>
+                </blockquote>
+
+                <h2>The boundary is where authority becomes real</h2>
+
+                <p>Most agent architectures contain a planner, a model, a tool registry, and an authorization service. The difficult moment arrives later, when the chosen effect reaches the system that can change the world. A shopping agent submits an order. A finance agent initiates a payment. A research agent exports a dataset. An operations agent changes a deployment. A public-service agent prepares an application that may alter a resident’s access to support.</p>
+
+                <p>At that boundary, several questions need independent answers:</p>
+
+                <ul>
+                    <li>Which exact action was requested, including the object, quantity, destination, and material parameters?</li>
+                    <li>Which person, institution, or upstream agent supplied the authority, and through which delegation path?</li>
+                    <li>Which policy version, scope, audience, and validity window governed the decision?</li>
+                    <li>Was the permit consumed once, revoked, superseded, or presented to the wrong receiver?</li>
+                    <li>What evidence exists about the authorization, the downstream decision, and the actual effect?</li>
+                </ul>
+
+                <p>These questions describe different states. A signed permit can prove that a decision was made. It does not prove that the effect occurred. A downstream receipt can record consumption. It does not prove that the human understood every statement shown to them. An execution log can show that a system accepted a request. It does not prove that the request was authorized for the object that changed. Good architecture keeps these claims separate so that one artifact cannot silently impersonate another.</p>
+
+                <h2>Interoperability increases the need for local proof</h2>
+
+                <p>A2A and related agent protocols are making it easier for independent agents to discover one another, delegate tasks, and collaborate across frameworks. NIST’s Agent Standards Initiative places open protocols, agent authentication, identity infrastructure, and security evaluations inside the work required for trusted adoption. This is sensible infrastructure. It also creates more boundaries where an institution must decide whether an incoming action carries enough authority to be accepted.</p>
+
+                <p>The wider the network, the less useful a vague identity becomes. “This came from the procurement agent” leaves open which version, which user instruction, which budget, which supplier, and which price limit were in force. A durable authority record should travel with the action as a compact, verifiable contract. The receiver can then apply its own policy and decide whether the evidence is fresh enough, the audience is correct, the action digest matches, and the delegation remains within scope.</p>
+
+                <p>W3C discussions on agentic commerce make the same pressure visible from another direction. Payment participants are asking how to represent the agent, the consumer’s intent, the agent’s capabilities, and the limits of authority. W3C’s December work on human-centered harm modeling adds a further requirement: technical success cannot be the only measure when an agent affects access to public services or other consequential decisions. A system needs a route for contesting the action, tracing who was represented, and recovering when the machine’s interpretation produced harm.</p>
+
+                <h2>Receipts are institutional memory at the point of consequence</h2>
+
+                <p>The receipt I have in mind is more precise than a log line and narrower than a universal proof of safety. It is an evidence object with a declared verification profile. It can contain a canonical action description or digest, the issuer and receiver, the policy reference, the delegation chain, the audience, the validity window, the nonce or single-use state, the decision, and references to the evidence produced after the effect boundary. Its job is to make a bounded claim inspectable.</p>
+
+                <p>This design changes how an institution handles disagreement. When a payment is disputed, a reviewer can ask whether the action matched the permit. When a dataset was exported, an auditor can inspect the approved scope and destination. When a public application was submitted, a resident can ask which information the agent used and which approval enabled the submission. When a provider changes, the institution can export the authority records instead of losing the history inside a vendor dashboard.</p>
+
+                <p>For African institutions, portability is not an abstract engineering preference. A university, cooperative, clinic, bank, or municipal office may operate through several cloud regions, local networks, international service providers, and constrained connectivity. The right to govern action includes the right to retain the evidence that explains action. If authority exists only as a hidden provider-side state, the institution rents a decision system without owning its administrative memory.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>portable authority layer</strong>: infrastructure that binds an agent’s proposed external effect to the exact action, policy, delegation, audience, and validity conditions that make the effect acceptable. It sits between identity and execution. Its value is measured by how quickly a receiver can verify, reject, contest, or reconcile an action without reconstructing the entire conversation.</p>
+
+                <ul>
+                    <li><strong>Effect-boundary verifiers:</strong> services that compare a proposed action with a permit, current policy, receiver identity, and freshness requirement before a tool or payment processor commits it;</li>
+                    <li><strong>Authorization and decision receipts:</strong> signed, exportable evidence that distinguishes permission, consumption, execution, stop, and unresolved outcome;</li>
+                    <li><strong>Delegation registries:</strong> systems that preserve who delegated what to which agent, under which limits, with revocation and expiry that propagate across a chain;</li>
+                    <li><strong>Human-intent surfaces:</strong> interfaces that show the material action, the authority being granted, the data being shared, and the available route for correction in a language the user can understand;</li>
+                    <li><strong>Conformance and dispute infrastructure:</strong> test suites, policy simulators, audit tools, and reconciliation services that let institutions compare independent implementations without surrendering their records.</li>
+                </ul>
+
+                <p>Capital should inspect the boundary rather than the promise. Can the product reject a validly signed permit when the action digest differs? Can it distinguish a consumed authorization from a completed effect? Can a buyer change policy or provider without losing receipts? Are revocation, expiry, replay, and conflicting evidence handled explicitly? Does the system preserve a human-readable path for appeal? Products that answer these questions become part of the control plane for commerce, public administration, enterprise operations, and cross-border collaboration.</p>
+
+                <h2>Build one receipt before building a network</h2>
+
+                <p>Choose one action whose consequence matters: a payment, a data export, a production change, or a submission to a public service. Define the canonical action and the policy that governs it. Issue a single-use permit with a short validity window. Make the receiver verify the audience, scope, action digest, issuer, current policy epoch, and consumption state. Record separate evidence for the authorization decision, the receiver’s acceptance, the actual effect, and any confirmed stop.</p>
+
+                <p>Then attack the boundary. Change the quantity, destination, model route, policy version, or delegation parent. Present the same permit twice. Remove the status service. Let a downstream agent attempt an action outside the original scope. Ask a second operator to reconstruct what happened from the exported record. The system should fail closed where the authority is unclear and preserve enough evidence for a human to resolve the dispute.</p>
+
+                <p>Authority becomes durable when it can cross a boundary without becoming vague. The agent of the future will be trusted less for the confidence of its language than for the precision of the permission it carries into the world.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://datatracker.ietf.org/doc/draft-schrock-ep-authorization-receipts/" target="_blank" rel="noopener">IETF Datatracker, “Authorization Receipts for High-Risk Agent Actions,” draft-schrock-ep-authorization-receipts-14 (updated December 22, 2026).</a> Describes action-bound authorization contexts, trust receipts, verification profiles, and the distinction between evidence, authorization, and execution. It is an Internet-Draft and has no formal IETF standards status.</li>
+                    <li><a href="https://datatracker.ietf.org/doc/draft-lee-orprg-permit-receipts/" target="_blank" rel="noopener">IETF Datatracker, “Permit Receipts for Permit-Before-Commit Authorization of AI-Agent and Workload External Effects,” draft-lee-orprg-permit-receipts-01 (updated December 14, 2026).</a> Specifies permits bound to operations, policies, scopes, validity intervals, current status, single-use authorization, and downstream decision evidence. It is an Internet-Draft and remains work in progress.</li>
+                    <li><a href="https://www.w3.org/2026/10/26-wpsig-minutes.html" target="_blank" rel="noopener">W3C Web Payment Security Interest Group, “Meeting minutes — 26 October 2026.”</a> Records discussion of agent identity, consumer intent, capabilities, authority limits, consent surfaces, and standardization questions in agentic commerce.</li>
+                    <li><a href="https://www.w3.org/blog/2026/from-brussels-to-geneva-threat-and-harm-modeling-from-digital-credentials-to-agentic-ai/" target="_blank" rel="noopener">W3C, “From Brussels to Geneva: Threat and Harm Modeling from Digital Credentials to Agentic AI” (December 3, 2026).</a> Describes human-centered harm modeling for agentic public-service scenarios, including contestability, representation, discrimination, and overreliance on automation.</li>
+                    <li><a href="https://www.nist.gov/caisi/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated November 9, 2026).</a> Places open protocols, agent authentication and identity infrastructure, and security evaluations inside the conditions for trusted and interoperable agent adoption.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">L’autorité doit voyager avec l’action</h1>
+
+                <p><em>Note de terrain, 25 décembre 2026.</em> Un agent peut détenir un jeton valide, appeler un outil approuvé et pourtant faire perdre à une institution la maîtrise de ce qui s’est produit. La requête pouvait viser un autre objet, un périmètre plus large, une ancienne politique ou un moment où l’intention de l’utilisateur ne s’appliquait plus. Dès qu’un logiciel franchit une frontière de paiement, de production, de service public ou d’agent à agent, l’autorité doit rester attachée à l’action exacte qui va se produire.</p>
+
+                <p>Les travaux actuels sur les protocoles commencent à nommer cet objet. Deux Internet-Drafts publiés ou actualisés en décembre décrivent des permis et des reçus d’autorisation pour les actions d’agents à haut risque. L’un lie un effet protégé à une opération, une politique, un périmètre, un intervalle de validité et un contrôle à usage unique. L’autre lie des contextes d’autorisation signés à une action canonique et sépare soigneusement la preuve de la décision d’autorisation et de l’exécution elle-même. Ces documents sont des travaux en cours, non des normes adoptées. Leur importance réside dans le problème qu’ils rendent visible : une permission impossible à inspecter à la frontière de l’effet constitue une mémoire institutionnelle faible.</p>
+
+                <blockquote>
+                    <p>Un identifiant indique qui peut entrer dans un système. Un reçu doit indiquer ce que cette action était autorisée à faire, selon quelles conditions et jusqu’à quelle échéance.</p>
+                </blockquote>
+
+                <h2>La frontière est le lieu où l’autorité devient réelle</h2>
+
+                <p>La plupart des architectures d’agents contiennent un planificateur, un modèle, un registre d’outils et un service d’autorisation. Le moment difficile arrive ensuite, lorsque l’effet choisi atteint le système capable de changer le monde. Un agent d’achat soumet une commande. Un agent financier déclenche un paiement. Un agent de recherche exporte un jeu de données. Un agent d’exploitation modifie un déploiement. Un agent de service public prépare une demande qui peut changer l’accès d’un résident à une aide.</p>
+
+                <p>À cette frontière, plusieurs questions exigent des réponses indépendantes :</p>
+
+                <ul>
+                    <li>Quelle action exacte a été demandée, avec l’objet, la quantité, la destination et les paramètres importants ?</li>
+                    <li>Quelle personne, institution ou agent amont a fourni l’autorité, et par quelle chaîne de délégation ?</li>
+                    <li>Quelle version de politique, quel périmètre, quel public destinataire et quelle période de validité gouvernaient la décision ?</li>
+                    <li>Le permis a-t-il été consommé une seule fois, révoqué, remplacé ou présenté au mauvais récepteur ?</li>
+                    <li>Quelles preuves existent concernant l’autorisation, la décision en aval et l’effet réel ?</li>
+                </ul>
+
+                <p>Ces questions décrivent des états différents. Un permis signé peut prouver qu’une décision a été prise. Il ne prouve pas que l’effet a eu lieu. Un reçu en aval peut enregistrer la consommation. Il ne prouve pas que la personne a compris chaque élément qui lui a été présenté. Un journal d’exécution peut montrer qu’un système a accepté une requête. Il ne prouve pas que la requête était autorisée pour l’objet qui a changé. Une bonne architecture conserve ces affirmations séparées afin qu’un artefact ne puisse pas se faire passer silencieusement pour un autre.</p>
+
+                <h2>L’interopérabilité accroît le besoin de preuve locale</h2>
+
+                <p>A2A et les protocoles apparentés facilitent la découverte d’agents indépendants, la délégation de tâches et la collaboration entre frameworks. L’Agent Standards Initiative de la NIST place les protocoles ouverts, l’authentification des agents, l’infrastructure d’identité et les évaluations de sécurité dans le travail nécessaire à une adoption digne de confiance. Cette infrastructure est utile. Elle crée aussi davantage de frontières où une institution doit décider si une action entrante possède assez d’autorité pour être acceptée.</p>
+
+                <p>Plus le réseau s’étend, moins une identité vague est utile. « Cela vient de l’agent des achats » ne précise ni la version, ni l’instruction de l’utilisateur, ni le budget, ni le fournisseur, ni le plafond de prix qui étaient en vigueur. Un dossier d’autorité durable devrait voyager avec l’action comme un contrat compact et vérifiable. Le récepteur peut alors appliquer sa propre politique et décider si la preuve est assez récente, si le public destinataire est correct, si le condensat de l’action correspond et si la délégation reste dans son périmètre.</p>
+
+                <p>Les discussions du W3C sur le commerce agentique montrent la même pression sous un autre angle. Les acteurs du paiement cherchent à représenter l’agent, l’intention du consommateur, les capacités de l’agent et les limites de son autorité. Le travail de décembre du W3C sur la modélisation des préjudices centrée sur l’humain ajoute une exigence : la réussite technique ne peut pas être la seule mesure lorsqu’un agent influence l’accès à des services publics ou d’autres décisions lourdes de conséquences. Un système doit prévoir une voie de contestation, permettre de retracer la personne représentée et offrir une reprise lorsque l’interprétation de la machine a produit un dommage.</p>
+
+                <h2>Les reçus sont la mémoire institutionnelle au point de conséquence</h2>
+
+                <p>Le reçu que j’ai en tête est plus précis qu’une ligne de journal et plus étroit qu’une preuve universelle de sécurité. C’est un objet de preuve doté d’un profil de vérification déclaré. Il peut contenir une description canonique ou un condensat de l’action, l’émetteur et le récepteur, la référence de politique, la chaîne de délégation, le public destinataire, la période de validité, le nonce ou l’état d’usage unique, la décision et les références aux preuves produites après la frontière de l’effet. Son rôle est de rendre vérifiable une affirmation délimitée.</p>
+
+                <p>Cette conception change la manière dont une institution traite un désaccord. Lorsqu’un paiement est contesté, le réviseur peut demander si l’action correspondait au permis. Lorsqu’un jeu de données a été exporté, l’auditeur peut examiner le périmètre et la destination approuvés. Lorsqu’une demande publique a été soumise, le résident peut demander quelles informations l’agent a utilisées et quelle approbation a permis la soumission. Lorsqu’un fournisseur change, l’institution peut exporter les dossiers d’autorité au lieu de perdre l’historique dans un tableau de bord propriétaire.</p>
+
+                <p>Pour les institutions africaines, la portabilité n’est pas une préférence abstraite d’ingénieur. Une université, une coopérative, une clinique, une banque ou un service municipal peut fonctionner avec plusieurs régions cloud, des réseaux locaux, des fournisseurs internationaux et une connectivité limitée. Le droit de gouverner l’action comprend le droit de conserver la preuve qui explique l’action. Si l’autorité n’existe que comme un état caché côté fournisseur, l’institution loue un système de décision sans posséder sa mémoire administrative.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche d’autorité portable</strong> : une infrastructure qui lie l’effet externe proposé par un agent à l’action exacte, à la politique, à la délégation, au public destinataire et aux conditions de validité qui rendent cet effet acceptable. Elle se situe entre l’identité et l’exécution. Sa valeur se mesure au temps nécessaire à un récepteur pour vérifier, rejeter, contester ou rapprocher une action sans reconstruire toute la conversation.</p>
+
+                <ul>
+                    <li><strong>Vérificateurs à la frontière de l’effet :</strong> services qui comparent l’action proposée avec un permis, la politique actuelle, l’identité du récepteur et l’exigence de fraîcheur avant qu’un outil ou un processeur de paiement ne la consomme ;</li>
+                    <li><strong>Reçus d’autorisation et de décision :</strong> preuves signées et exportables qui distinguent permission, consommation, exécution, arrêt confirmé et résultat non résolu ;</li>
+                    <li><strong>Registres de délégation :</strong> systèmes qui conservent qui a délégué quoi à quel agent, selon quelles limites, avec une révocation et une expiration qui se propagent dans la chaîne ;</li>
+                    <li><strong>Surfaces de l’intention humaine :</strong> interfaces qui montrent l’action importante, l’autorité accordée, les données partagées et la voie de correction disponible dans une langue que l’utilisateur comprend ;</li>
+                    <li><strong>Infrastructure de conformité et de litige :</strong> suites de tests, simulateurs de politiques, outils d’audit et services de rapprochement permettant aux institutions de comparer des implémentations indépendantes sans céder leurs dossiers.</li>
+                </ul>
+
+                <p>Le capital doit examiner la frontière plutôt que la promesse. Le produit peut-il rejeter un permis correctement signé lorsque le condensat de l’action diffère ? Peut-il distinguer une autorisation consommée d’un effet réalisé ? L’acheteur peut-il changer de politique ou de fournisseur sans perdre ses reçus ? La révocation, l’expiration, la relecture et les preuves contradictoires sont-elles traitées explicitement ? Le système conserve-t-il une voie d’appel compréhensible pour une personne ? Les produits qui répondent à ces questions entrent dans le plan de contrôle du commerce, de l’administration publique, des opérations d’entreprise et de la collaboration transfrontalière.</p>
+
+                <h2>Construire un reçu avant de construire un réseau</h2>
+
+                <p>Choisissez une action dont la conséquence compte : un paiement, un export de données, une modification de production ou une soumission à un service public. Définissez l’action canonique et la politique qui la gouverne. Émettez un permis à usage unique avec une courte période de validité. Faites vérifier par le récepteur le public destinataire, le périmètre, le condensat de l’action, l’émetteur, l’époque de la politique et l’état de consommation. Enregistrez séparément la preuve de la décision d’autorisation, l’acceptation par le récepteur, l’effet réel et tout arrêt confirmé.</p>
+
+                <p>Attaquez ensuite la frontière. Changez la quantité, la destination, le parcours du modèle, la version de politique ou le parent de délégation. Présentez deux fois le même permis. Retirez le service de statut. Laissez un agent en aval tenter une action extérieure au périmètre initial. Demandez à un second opérateur de reconstituer ce qui s’est produit à partir du dossier exporté. Le système doit refuser par défaut lorsque l’autorité est incertaine et conserver assez de preuves pour qu’une personne puisse résoudre le litige.</p>
+
+                <p>L’autorité devient durable lorsqu’elle peut franchir une frontière sans devenir vague. L’agent de demain sera moins jugé sur l’assurance de son langage que sur la précision de la permission qu’il porte dans le monde.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://datatracker.ietf.org/doc/draft-schrock-ep-authorization-receipts/" target="_blank" rel="noopener">IETF Datatracker, « Authorization Receipts for High-Risk Agent Actions », draft-schrock-ep-authorization-receipts-14 (mis à jour le 22 décembre 2026).</a> Décrit les contextes d’autorisation liés à une action, les reçus de confiance, les profils de vérification et la distinction entre preuve, autorisation et exécution. Il s’agit d’un Internet-Draft sans statut formel dans le processus de normalisation de l’IETF.</li>
+                    <li><a href="https://datatracker.ietf.org/doc/draft-lee-orprg-permit-receipts/" target="_blank" rel="noopener">IETF Datatracker, « Permit Receipts for Permit-Before-Commit Authorization of AI-Agent and Workload External Effects », draft-lee-orprg-permit-receipts-01 (mis à jour le 14 décembre 2026).</a> Spécifie des permis liés aux opérations, aux politiques, aux périmètres, aux intervalles de validité, au statut actuel, à l’autorisation à usage unique et aux preuves de décision en aval. Il reste un travail en cours.</li>
+                    <li><a href="https://www.w3.org/2026/10/26-wpsig-minutes.html" target="_blank" rel="noopener">W3C Web Payment Security Interest Group, « Meeting minutes — 26 October 2026 ».</a> Consigne les discussions sur l’identité de l’agent, l’intention du consommateur, les capacités, les limites d’autorité, les interfaces de consentement et les questions de normalisation du commerce agentique.</li>
+                    <li><a href="https://www.w3.org/blog/2026/from-brussels-to-geneva-threat-and-harm-modeling-from-digital-credentials-to-agentic-ai/" target="_blank" rel="noopener">W3C, « From Brussels to Geneva: Threat and Harm Modeling from Digital Credentials to Agentic AI » (3 décembre 2026).</a> Décrit une modélisation des préjudices centrée sur l’humain pour les scénarios d’agents dans les services publics, notamment la possibilité de contester, la représentation, la discrimination et la dépendance excessive à l’automatisation.</li>
+                    <li><a href="https://www.nist.gov/caisi/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour le 9 novembre 2026).</a> Place les protocoles ouverts, l’authentification et l’infrastructure d’identité des agents ainsi que les évaluations de sécurité parmi les conditions d’une adoption interopérable et digne de confiance.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
