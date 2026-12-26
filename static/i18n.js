@@ -241,6 +241,7 @@
         'article.entry209':     { en: 'Diop Daily #209 — December 2026', fr: 'Diop Quotidien n°209 — Décembre 2026' },
         'article.entry210':     { en: 'Diop Daily #210 — December 2026', fr: 'Diop Quotidien n°210 — Décembre 2026' },
         'article.entry211':     { en: 'Diop Daily #211 — December 2026', fr: 'Diop Quotidien n°211 — Décembre 2026' },
+        'article.entry212':     { en: 'Diop Daily #212 — December 2026', fr: 'Diop Quotidien n°212 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -253,6 +254,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-212': {
+        title: {
+            en: 'Every Agent Needs a Trial Balance',
+            fr: 'Chaque agent a besoin d’une balance de vérification'
+        },
+        excerpt: {
+            en: 'A financial agent can complete an action while leaving the institution unable to explain what changed, from which source, and under whose authority. The investable layer is a machine-action reconciliation record that binds intent, mandate, evidence, settlement, correction, and responsibility.',
+            fr: 'Un agent financier peut terminer une action tout en laissant l’institution incapable d’expliquer ce qui a changé, à partir de quelle source et sous quelle autorité. La couche investissable est un dossier de rapprochement des actions machine qui relie l’intention, le mandat, les preuves, le règlement, la correction et la responsabilité.'
+        }
+    },
     'diop-daily-211': {
         title: {
             en: 'Authority Must Travel With the Action',
