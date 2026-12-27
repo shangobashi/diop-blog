@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The First Dataset Is a Constitution — Diop Research</title>
+    <meta name="description" content="African-language AI will be governed by the institutions that collect, describe, evaluate, and retain its language data. The investable layer is a community-owned language commons that turns speech, text, provenance, and local judgment into durable capability."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="5.64" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry213">Diop Daily #213 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 27, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>language infrastructure · data sovereignty · African AI</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The First Dataset Is a Constitution</h1>
+
+                <p><em>Field note, December 27, 2026.</em> An AI system speaks with the history of the data that made it possible. That history includes which voices were recorded, which meanings were discarded, who was allowed to label a phrase, which script was treated as standard, and who retained the right to correct the record. For African-language AI, the first dataset is therefore a constitutional document: it sets the boundaries of recognition before a model produces a single answer.</p>
+
+                <p>The evidence is stark. A 2026 review in <em>Proceedings of Machine Learning Research</em> identified 41 supported African languages and 23 public datasets across the systems it examined, while more than 98% of African languages remained unsupported. The review also found that only Latin, Arabic, and Ge’ez scripts were represented even though many more active scripts are used across the continent. UNESCO has described Africa as home to roughly 1,500 to 3,000 languages and has connected language access to education, cultural continuity, and participation in public life. The gap is a technical shortage with institutional consequences.</p>
+
+                <blockquote>
+                    <p>A language model does not enter a community empty-handed. It arrives carrying a decision about whose reality can be found.</p>
+                </blockquote>
+
+                <h2>The dataset decides who is legible</h2>
+
+                <p>Model capability is often discussed as if language were a switch: add a translation layer, fine-tune a checkpoint, expose a new interface. A language is a social record with grammar, memory, names, place terms, forms of respect, oral conventions, and practical knowledge. The collection process decides which of those features survive digitization. The annotation process decides which distinctions count as errors. The evaluation set decides whether a fluent sentence is also a faithful one.</p>
+
+                <p>UNESCO’s reporting on African languages gives the problem a concrete educational edge. It cites research indicating that ChatGPT recognized only 20% of written Hausa sentences in one study, despite Hausa being spoken by more than 80 million people. A system can appear globally capable while failing at the first obligation of a local learning tool: understanding what a student has actually said. The failure comes from data scarcity, tokenization, evaluation design, and cultural context together.</p>
+
+                <p>This is why language work cannot be reduced to producing a larger vocabulary list. A usable corpus needs provenance. It needs speakers who can explain whether a phrase is respectful, ironic, ceremonial, gendered, regional, obsolete, or borrowed. It needs a record of the setting in which the utterance was made and the permission under which it can be reused. It needs evaluation cases written by people who know which mistakes create confusion in a clinic, a classroom, a bank, a farm, or a public office.</p>
+
+                <h2>A small model can carry a large institutional question</h2>
+
+                <p>The current interest in small language models is rational under African conditions. The World Economic Forum has highlighted specialized models as a feasible route for resource-constrained environments, pointing to work such as AfriBERTa, InkubaLM, MzansiLM, and the community-led research of Masakhane. Smaller systems can run with fewer resources and be adapted to a narrower task. They also make a more disciplined deployment possible because a team can inspect the data, the target domain, the evaluation cases, and the failure modes without pretending that one general model represents every community.</p>
+
+                <p>Size alone solves nothing. A small model trained on a distorted corpus can reproduce distortion efficiently. A local model whose dataset was collected without clear permission can become a new form of extraction. A benchmark translated from English can reward grammatical resemblance while missing the meaning that users need. The relevant unit is a governed language system: corpus, rights, model, evaluation, deployment context, and correction path held together.</p>
+
+                <p>The African Union’s Continental Artificial Intelligence Strategy already frames this direction in continental terms. Its priorities include inclusive AI ecosystems, local capabilities, cultural and linguistic diversity, data infrastructure, and investment that respects African contexts. The strategic question is therefore practical: which institutions will turn these principles into language assets that schools, clinics, public agencies, researchers, and businesses can actually use and improve?</p>
+
+                <h2>Language sovereignty requires a public memory</h2>
+
+                <p>Masakhane’s own principles are useful because they describe ownership and participation as technical requirements. African researchers should shape and own the research process rather than serve as invisible data providers. Resources must be discoverable, reproducible, and open enough for African institutions to build on them. Data sovereignty means that communities can decide what represents them, retain control over how the data is used, and inspect the consequences.</p>
+
+                <p>That standard changes the architecture of a language project. The corpus should carry a record of contributors, dialect or region, collection conditions, license, permitted uses, sensitive categories, and known gaps. The model card should state which languages and scripts were actually tested, which communities reviewed the outputs, and which tasks remain unsafe. The product should provide a correction route that reaches the dataset and evaluation set, not only a button that hides an answer from one user.</p>
+
+                <p>A public memory also prevents a familiar cycle. An external team arrives, collects speech or text, trains a model, publishes a performance claim, and leaves the community with neither the asset nor the means to challenge the result. A durable language infrastructure project reverses the order. The community becomes a co-owner of the corpus, the evaluation, the deployment rules, and the history of corrections. Commercial partners can still participate, but they enter a governed field rather than an empty resource frontier.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>community-owned language commons</strong>: infrastructure that turns spoken and written language into permissioned, provenance-rich, evaluable assets for local services and research. Its value lies in reducing the cost of building trustworthy language products while preserving the authority of the people whose knowledge makes those products possible.</p>
+
+                <ul>
+                    <li><strong>Corpus stewardship platforms:</strong> collect speech, text, terminology, and oral-history material with contributor consent, regional metadata, licensing, and correction workflows;</li>
+                    <li><strong>Script and tokenization infrastructure:</strong> support orthographies, code-switching, names, diacritics, and active writing systems that generic pipelines discard;</li>
+                    <li><strong>Community evaluation networks:</strong> maintain domain-specific and multilingual test sets for education, health, finance, agriculture, and public administration, with native-speaker review;</li>
+                    <li><strong>Rights and revenue registries:</strong> record who may use a dataset, for which purpose, for how long, and how benefits or restrictions follow a model into production;</li>
+                    <li><strong>Local deployment services:</strong> package small models, speech tools, retrieval systems, and offline workflows for institutions whose connectivity, budget, or data jurisdiction limits access to distant clouds.</li>
+                </ul>
+
+                <p>Capital should inspect the asset beneath the model. Which people can grant permission for new use, and can a community correct a harmful label? Does the dataset contain enough regional and social variation to support the claimed task? Can a buyer export its corpus, evaluation history, and model configuration if a provider changes? Are performance claims separated by language, script, domain, and speaker group? These questions determine whether a language product becomes a durable institutional service or a thin interface attached to borrowed infrastructure.</p>
+
+                <p>The operating metrics are available: consent coverage, provenance completeness, correction time, native-speaker review rate, performance by language and script, unsupported-intent rate, cost per validated hour of speech, model degradation after corpus updates, offline availability, and the percentage of public-service interactions that can be audited in the user’s language. A company that improves these measures is building an asset that can compound across education, finance, health, commerce, archives, and administration.</p>
+
+                <h2>Build the corpus before the showcase</h2>
+
+                <p>Begin with one language and one consequential domain. A health-information assistant, a school reading tool, a cooperative bookkeeping service, or a public-service intake workflow can expose the real requirements quickly. Define the speakers and institutions whose participation is necessary. Collect a narrow corpus with explicit permissions. Document spelling variation, code-switching, regional usage, and culturally sensitive terms. Ask native speakers to design the difficult cases before a model is trained.</p>
+
+                <p>Then test the system where a polished demonstration will fail: a proverb, a place name, a respectful refusal, a mixed-language sentence, an oral phrase with no standard spelling, a domain term that changes across regions, or a user who needs to correct the machine. Preserve each failure as a learning asset. Update the corpus and the test set through a visible process. Publish the limits with the capability.</p>
+
+                <p>Pan-African technology sovereignty will be measured partly by who owns the language layer through which institutions think, teach, trade, and govern. The first dataset becomes a constitution when it determines who can be recognized, whose meaning survives, and who has the authority to amend the machine’s memory. Building that constitution is slower than importing a chatbot. It is also the work that allows African intelligence to remain answerable to African life.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://proceedings.mlr.press/v302/hussen26a.html" target="_blank" rel="noopener">Hussen et al., “The State of Large Language Models for African Languages: Progress and Challenges,” <em>Proceedings of Machine Learning Research</em> 302 (2026).</a> Reviews African-language coverage across large, small, and specialized language models, identifying 41 supported languages, 23 public datasets, script gaps, and more than 98% unsupported languages in its sample.</li>
+                    <li><a href="https://courier.unesco.org/en/articles/african-languages-blind-spot-ai" target="_blank" rel="noopener">James Maisiri, UNESCO Courier, “African languages, the blind spot of AI” (2 April 2026; updated 6 April 2026).</a> Examines Hausa and Zulu performance gaps, culturally misfitting educational content, local-language data scarcity, and community-rooted alternatives.</li>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-and-promotion-languages-africa-cultural-diversity-and-multilingualism" target="_blank" rel="noopener">UNESCO, “UNESCO and the promotion of languages in Africa: cultural diversity and multilingualism” (27 February 2025).</a> Documents Africa’s linguistic diversity, the relationship between mother-tongue education and access, and the role of AI in documenting and promoting local languages.</li>
+                    <li><a href="https://www.weforum.org/stories/artificial-intelligence/small-language-models-africa-bridging-ai-language-gap" target="_blank" rel="noopener">World Economic Forum, “How small language models can help bridge Africa’s AI language gap.”</a> Discusses small-language-model pathways, Masakhane, African-language model initiatives, open datasets, and the institutional conditions required for scale.</li>
+                    <li><a href="https://www.masakhane.io/" target="_blank" rel="noopener">Masakhane, “A grassroots NLP community for Africa, by Africans.”</a> States principles of African ownership, open participatory research, reproducibility, community responsibility, and data sovereignty for African-language NLP.</li>
+                    <li><a href="https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf" target="_blank" rel="noopener">African Union, <em>Continental Artificial Intelligence Strategy: Harnessing AI for Africa’s Development and Prosperity</em> (July 2024).</a> Sets an Africa-centric strategy emphasizing inclusion, cultural and linguistic diversity, local capabilities, data infrastructure, investment, and cooperation.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le premier jeu de données est une constitution</h1>
+
+                <p><em>Note de terrain, 27 décembre 2026.</em> Un système d’IA parle avec l’histoire des données qui l’ont rendu possible. Cette histoire comprend les voix enregistrées, les significations écartées, les personnes autorisées à annoter une phrase, l’écriture considérée comme standard et celles qui ont conservé le droit de corriger le dossier. Pour l’IA dans les langues africaines, le premier jeu de données est donc un document constitutionnel : il fixe les frontières de la reconnaissance avant qu’un modèle ne produise une seule réponse.</p>
+
+                <p>Les preuves sont nettes. Une revue publiée en 2026 dans les <em>Proceedings of Machine Learning Research</em> a identifié 41 langues africaines prises en charge et 23 jeux de données publics parmi les systèmes examinés, tandis que plus de 98 % des langues africaines restaient absentes. La revue a également constaté que seules les écritures latine, arabe et guèze étaient représentées, alors que le continent utilise bien d’autres écritures actives. L’UNESCO décrit l’Afrique comme le foyer d’environ 1 500 à 3 000 langues et relie l’accès linguistique à l’éducation, à la continuité culturelle et à la participation à la vie publique. Le déficit est technique, mais ses conséquences sont institutionnelles.</p>
+
+                <blockquote>
+                    <p>Un modèle de langage n’entre jamais dans une communauté les mains vides. Il arrive avec une décision sur les réalités qui peuvent être retrouvées.</p>
+                </blockquote>
+
+                <h2>Le jeu de données décide de qui devient lisible</h2>
+
+                <p>La capacité d’un modèle est souvent présentée comme un interrupteur : ajouter une couche de traduction, ajuster un checkpoint, ouvrir une nouvelle interface. Une langue est un dossier social composé de grammaire, de mémoire, de noms, de lieux, de formes de respect, de conventions orales et de savoirs pratiques. Le processus de collecte décide quelles caractéristiques survivent à la numérisation. L’annotation décide quelles distinctions comptent comme des erreurs. Le jeu d’évaluation décide si une phrase fluide est aussi une phrase fidèle.</p>
+
+                <p>Les travaux de l’UNESCO sur les langues africaines donnent au problème une dimension éducative concrète. Ils citent une étude selon laquelle ChatGPT ne reconnaissait que 20 % des phrases écrites en haoussa, alors que plus de 80 millions de personnes parlent cette langue. Un système peut sembler capable à l’échelle mondiale tout en échouant à la première obligation d’un outil local d’apprentissage : comprendre ce qu’un élève a réellement dit. L’échec vient ensemble de la rareté des données, de la tokenisation, de la conception de l’évaluation et du contexte culturel.</p>
+
+                <p>Le travail linguistique ne peut donc pas être réduit à la production d’une liste de vocabulaire plus longue. Un corpus utilisable a besoin de provenance. Il doit inclure des locuteurs capables d’expliquer si une expression est respectueuse, ironique, cérémonielle, genrée, régionale, obsolète ou empruntée. Il doit conserver le contexte de l’énoncé et l’autorisation qui permet sa réutilisation. Il doit contenir des cas d’évaluation écrits par des personnes qui savent quelles erreurs créent de la confusion dans une clinique, une salle de classe, une banque, une ferme ou un service public.</p>
+
+                <h2>Un petit modèle peut porter une grande question institutionnelle</h2>
+
+                <p>L’intérêt actuel pour les petits modèles de langage est rationnel dans les conditions africaines. Le World Economic Forum a présenté les modèles spécialisés comme une voie possible dans les environnements aux ressources limitées, en citant des travaux tels qu’AfriBERTa, InkubaLM, MzansiLM et la recherche communautaire de Masakhane. Des systèmes plus petits peuvent fonctionner avec moins de ressources et être adaptés à une tâche plus étroite. Ils permettent aussi un déploiement plus discipliné, car une équipe peut inspecter les données, le domaine cible, les cas d’évaluation et les modes d’échec sans prétendre qu’un modèle général représente chaque communauté.</p>
+
+                <p>La taille ne résout rien à elle seule. Un petit modèle entraîné sur un corpus déformé peut reproduire la déformation avec efficacité. Un modèle local dont le jeu de données a été collecté sans autorisation claire peut devenir une nouvelle forme d’extraction. Un benchmark traduit de l’anglais peut récompenser la ressemblance grammaticale tout en manquant le sens dont les utilisateurs ont besoin. L’unité pertinente est un système linguistique gouverné : corpus, droits, modèle, évaluation, contexte de déploiement et voie de correction tenus ensemble.</p>
+
+                <p>La Stratégie continentale de l’intelligence artificielle de l’Union africaine inscrit déjà cette orientation dans un cadre continental. Ses priorités comprennent des écosystèmes d’IA inclusifs, les capacités locales, la diversité culturelle et linguistique, l’infrastructure de données et un investissement adapté aux contextes africains. La question stratégique devient pratique : quelles institutions transformeront ces principes en actifs linguistiques que les écoles, les cliniques, les administrations, les chercheurs et les entreprises pourront réellement utiliser et améliorer ?</p>
+
+                <h2>La souveraineté linguistique exige une mémoire publique</h2>
+
+                <p>Les principes de Masakhane sont utiles parce qu’ils décrivent la propriété et la participation comme des exigences techniques. Les chercheurs africains doivent façonner et posséder le processus de recherche au lieu de devenir des fournisseurs de données invisibles. Les ressources doivent être découvrables, reproductibles et assez ouvertes pour que les institutions africaines puissent les prolonger. La souveraineté des données signifie que les communautés peuvent décider de ce qui les représente, conserver le contrôle de l’usage et examiner les conséquences.</p>
+
+                <p>Cette exigence modifie l’architecture d’un projet linguistique. Le corpus devrait conserver les contributeurs, le dialecte ou la région, les conditions de collecte, la licence, les usages permis, les catégories sensibles et les lacunes connues. La fiche du modèle devrait indiquer les langues et écritures réellement testées, les communautés qui ont examiné les sorties et les tâches qui restent risquées. Le produit devrait proposer une voie de correction qui atteigne le jeu de données et l’évaluation, au lieu de seulement cacher une réponse à un utilisateur.</p>
+
+                <p>Une mémoire publique empêche aussi un cycle familier. Une équipe extérieure arrive, collecte des voix ou des textes, entraîne un modèle, publie une mesure de performance puis laisse la communauté sans actif ni moyen de contester le résultat. Une infrastructure linguistique durable inverse cet ordre. La communauté devient copropriétaire du corpus, de l’évaluation, des règles de déploiement et de l’histoire des corrections. Des partenaires commerciaux peuvent participer, mais ils entrent dans un champ gouverné plutôt que dans une frontière de ressources réputée vide.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>commun linguistique détenu par les communautés</strong> : une infrastructure qui transforme la langue parlée et écrite en actifs permissionnés, riches en provenance et évaluables pour les services locaux et la recherche. Sa valeur consiste à réduire le coût de construction de produits linguistiques dignes de confiance tout en préservant l’autorité des personnes dont le savoir les rend possibles.</p>
+
+                <ul>
+                    <li><strong>Plateformes de gestion des corpus :</strong> collecter la parole, les textes, la terminologie et les matériaux d’histoire orale avec le consentement des contributeurs, les métadonnées régionales, les licences et les workflows de correction ;</li>
+                    <li><strong>Infrastructure des écritures et de la tokenisation :</strong> prendre en charge les orthographes, le code-switching, les noms, les signes diacritiques et les systèmes d’écriture actifs que les pipelines génériques éliminent ;</li>
+                    <li><strong>Réseaux d’évaluation communautaires :</strong> conserver des jeux de tests multilingues et propres aux domaines de l’éducation, de la santé, de la finance, de l’agriculture et de l’administration, avec une revue par des locuteurs natifs ;</li>
+                    <li><strong>Registres des droits et des revenus :</strong> enregistrer qui peut utiliser un jeu de données, pour quel objectif, pendant combien de temps et comment les avantages ou restrictions suivent le modèle en production ;</li>
+                    <li><strong>Services de déploiement local :</strong> assembler de petits modèles, des outils vocaux, des systèmes de recherche et des workflows hors ligne pour les institutions dont la connectivité, le budget ou la juridiction des données limite l’accès aux clouds distants.</li>
+                </ul>
+
+                <p>Le capital doit examiner l’actif situé sous le modèle. Qui peut autoriser un nouvel usage ? Une communauté peut-elle corriger une étiquette nuisible ? Le jeu de données contient-il assez de variation régionale et sociale pour soutenir la tâche annoncée ? Un acheteur peut-il exporter son corpus, son historique d’évaluation et la configuration du modèle si un fournisseur change ? Les performances sont-elles séparées par langue, écriture, domaine et groupe de locuteurs ? Ces questions déterminent si un produit linguistique devient un service institutionnel durable ou une interface mince attachée à une infrastructure empruntée.</p>
+
+                <p>Les indicateurs opérationnels existent : couverture du consentement, complétude de la provenance, délai de correction, taux de revue par des locuteurs natifs, performance par langue et par écriture, taux d’intentions non prises en charge, coût par heure de parole validée, dégradation après mise à jour du corpus, disponibilité hors ligne et proportion des interactions de service public auditables dans la langue de l’utilisateur. Une entreprise qui améliore ces mesures construit un actif capable de se renforcer dans l’éducation, la finance, la santé, le commerce, les archives et l’administration.</p>
+
+                <h2>Construire le corpus avant la démonstration</h2>
+
+                <p>Commencez par une langue et un domaine qui a des conséquences. Un assistant d’information sanitaire, un outil de lecture scolaire, un service de comptabilité pour une coopérative ou un workflow d’accueil dans un service public peut révéler rapidement les exigences réelles. Définissez les locuteurs et les institutions dont la participation est nécessaire. Collectez un corpus étroit avec des permissions explicites. Documentez les variations orthographiques, le code-switching, les usages régionaux et les termes culturellement sensibles. Demandez à des locuteurs natifs de concevoir les cas difficiles avant l’entraînement du modèle.</p>
+
+                <p>Testez ensuite le système là où une démonstration polie échouera : un proverbe, un nom de lieu, un refus respectueux, une phrase mélangée, une expression orale sans orthographe standard, un terme métier qui varie selon les régions ou un utilisateur qui doit corriger la machine. Conservez chaque échec comme un actif d’apprentissage. Mettez à jour le corpus et le jeu de tests par un processus visible. Publiez les limites avec la capacité.</p>
+
+                <p>La souveraineté technologique panafricaine se mesurera en partie à la propriété de la couche linguistique par laquelle les institutions pensent, enseignent, commercent et gouvernent. Le premier jeu de données devient une constitution lorsqu’il détermine qui peut être reconnu, quelle signification survit et qui possède l’autorité de modifier la mémoire de la machine. Construire cette constitution prend plus de temps qu’importer un chatbot. C’est aussi le travail qui permet à l’intelligence africaine de rester responsable devant la vie africaine.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://proceedings.mlr.press/v302/hussen26a.html" target="_blank" rel="noopener">Hussen et al., « The State of Large Language Models for African Languages: Progress and Challenges », <em>Proceedings of Machine Learning Research</em> 302 (2026).</a> Passe en revue la couverture des langues africaines dans les grands, petits et spécialisés modèles de langage et identifie 41 langues prises en charge, 23 jeux de données publics, des lacunes d’écriture et plus de 98 % de langues non prises en charge dans son échantillon.</li>
+                    <li><a href="https://courier.unesco.org/en/articles/african-languages-blind-spot-ai" target="_blank" rel="noopener">James Maisiri, UNESCO Courier, « African languages, the blind spot of AI » (2 avril 2026 ; mis à jour le 6 avril 2026).</a> Examine les écarts de performance en haoussa et en zoulou, les contenus éducatifs mal adaptés, la rareté des données locales et les alternatives ancrées dans les communautés.</li>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-and-promotion-languages-africa-cultural-diversity-and-multilingualism" target="_blank" rel="noopener">UNESCO, « UNESCO and the promotion of languages in Africa: cultural diversity and multilingualism » (27 février 2025).</a> Documente la diversité linguistique africaine, le rapport entre enseignement en langue maternelle et accès à l’éducation, ainsi que le rôle de l’IA dans la documentation et la promotion des langues locales.</li>
+                    <li><a href="https://www.weforum.org/stories/artificial-intelligence/small-language-models-africa-bridging-ai-language-gap" target="_blank" rel="noopener">World Economic Forum, « How small language models can help bridge Africa’s AI language gap ».</a> Présente les petits modèles de langage, Masakhane, des initiatives de modèles africains, les jeux de données ouverts et les conditions institutionnelles nécessaires au passage à l’échelle.</li>
+                    <li><a href="https://www.masakhane.io/" target="_blank" rel="noopener">Masakhane, « A grassroots NLP community for Africa, by Africans ».</a> Énonce les principes de propriété africaine, de recherche participative ouverte, de reproductibilité, de responsabilité communautaire et de souveraineté des données.</li>
+                    <li><a href="https://au.int/sites/default/files/documents/44004-doc-EN-_Continental_AI_Strategy_July_2024.pdf" target="_blank" rel="noopener">Union africaine, <em>Continental Artificial Intelligence Strategy: Harnessing AI for Africa’s Development and Prosperity</em> (juillet 2024).</a> Établit une stratégie africaine centrée sur l’inclusion, la diversité culturelle et linguistique, les capacités locales, l’infrastructure de données, l’investissement et la coopération.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

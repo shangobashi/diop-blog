@@ -242,6 +242,7 @@
         'article.entry210':     { en: 'Diop Daily #210 — December 2026', fr: 'Diop Quotidien n°210 — Décembre 2026' },
         'article.entry211':     { en: 'Diop Daily #211 — December 2026', fr: 'Diop Quotidien n°211 — Décembre 2026' },
         'article.entry212':     { en: 'Diop Daily #212 — December 2026', fr: 'Diop Quotidien n°212 — Décembre 2026' },
+        'article.entry213':     { en: 'Diop Daily #213 — December 2026', fr: 'Diop Quotidien n°213 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -254,6 +255,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-213': {
+        title: {
+            en: 'The First Dataset Is a Constitution',
+            fr: 'Le premier jeu de données est une constitution'
+        },
+        excerpt: {
+            en: 'African-language AI will be governed by the institutions that collect, describe, evaluate, and retain its language data. The investable layer is a community-owned language commons that turns speech, text, provenance, and local judgment into durable capability.',
+            fr: 'L’IA dans les langues africaines sera gouvernée par les institutions qui collectent, décrivent, évaluent et conservent leurs données linguistiques. La couche investissable est un commun linguistique détenu par les communautés, qui transforme la parole, les textes, la provenance et le jugement local en capacité durable.'
+        }
+    },
     'diop-daily-212': {
         title: {
             en: 'Every Agent Needs a Trial Balance',
