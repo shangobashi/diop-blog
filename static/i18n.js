@@ -243,6 +243,7 @@
         'article.entry211':     { en: 'Diop Daily #211 — December 2026', fr: 'Diop Quotidien n°211 — Décembre 2026' },
         'article.entry212':     { en: 'Diop Daily #212 — December 2026', fr: 'Diop Quotidien n°212 — Décembre 2026' },
         'article.entry213':     { en: 'Diop Daily #213 — December 2026', fr: 'Diop Quotidien n°213 — Décembre 2026' },
+        'article.entry214':     { en: 'Diop Daily #214 — December 2026', fr: 'Diop Quotidien n°214 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -255,6 +256,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-214': {
+        title: {
+            en: 'A Trust Decision Should Outlive the Tool',
+            fr: 'Une décision de confiance doit survivre à l’outil'
+        },
+        excerpt: {
+            en: 'AI components are entering institutions faster than their trust decisions can travel. The investable layer is a version-aware registry that makes provenance, approval, policy, and review history reusable without pretending that one approval makes a component universally safe.',
+            fr: 'Les composants agentiques entrent dans les institutions plus vite que leurs décisions de confiance ne peuvent voyager. La couche investissable est un registre qui rend la provenance, l’approbation, la politique et l’historique de revue réutilisables sans prétendre qu’une approbation rend un composant universellement sûr.'
+        }
+    },
     'diop-daily-213': {
         title: {
             en: 'The First Dataset Is a Constitution',

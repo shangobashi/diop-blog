@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Trust Decision Should Outlive the Tool — Diop Research</title>
+    <meta name="description" content="AI components are entering institutions faster than their trust decisions can travel. The investable layer is a version-aware registry that makes provenance, approval, policy, and review history reusable without pretending that one approval makes a component universally safe."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="5.64" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry214">Diop Daily #214 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 28, 2026</time>
+                    <span>·</span>
+                    <span data-rt="8">8 min read</span>
+                    <span>·</span>
+                    <span>trust registries · agent components · institutional governance</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Trust Decision Should Outlive the Tool</h1>
+
+                <p><em>Field note, December 28, 2026.</em> An institution can approve a tool on Monday and lose the meaning of that approval by Friday. The publisher may release a new version, the component may move to another registry, a policy may change, or a different team may install it through an unfamiliar interface. The decision remains in a person’s inbox or a ticketing system while the software keeps moving. Agentic systems are creating a need for a more durable object: a trust decision that can travel with provenance, version, scope, policy, and review history.</p>
+
+                <p>This need is now visible in public infrastructure. On December 8, the Eclipse Foundation announced a beta AI Registry that brings together publisher information, provenance, version details, and independent approval decisions for MCP servers, Agent Skills, Agent Plugins, A2A agents, and sandbox extensions. Google Cloud’s Agent Registry release notes show the same pressure from a platform direction: standalone skills can be registered, versioned, searched, scanned for security issues, governed through organizational policy, and protected with customer-managed encryption keys. NIST’s Agent Standards Initiative places open protocols, authentication, identity infrastructure, and security evaluations inside the conditions for trusted adoption.</p>
+
+                <blockquote>
+                    <p>A registry should not tell an institution what to trust. It should remember why the institution trusted something, under which conditions, and what changed afterward.</p>
+                </blockquote>
+
+                <h2>The missing layer is reusable judgment</h2>
+
+                <p>Most software registries answer a discovery question: what exists, where can it be downloaded, and which interface does it expose? Agent components add a governance question: who published it, what can it touch, which version was examined, which evidence supports the examination, and which institution is willing to stand behind that decision for a defined use?</p>
+
+                <p>That second question is easy to mishandle. A star rating is not a security review. A signed package is not proof that the package is suitable for a school, bank, clinic, newsroom, or public agency. A publisher identity is not a local approval. A registry entry is not a universal safety certificate. Each artifact carries a different claim, and the system must preserve those claims without merging them into a single reassuring label.</p>
+
+                <p>The valuable unit is therefore a reusable judgment. A platform team examines a component, records its source, tests its permissions, identifies its dependencies, attaches a policy decision, and states the boundary of the approval. Another team can consume that decision if its own context matches. It may still reject the component, request a new review, or add a stricter condition. The registry reduces repeated work while keeping institutional choice intact.</p>
+
+                <h2>Version changes turn approval into a living record</h2>
+
+                <p>Agent components are not inert libraries. A skill can change its instructions and supporting files. An MCP server can alter the tools it exposes. An agent can acquire a new endpoint or dependency. A sandbox extension can change the boundary around code and data. A review that ignores version identity is a review of a memory, not of the object now entering the institution.</p>
+
+                <p>A serious trust record should therefore distinguish at least these states:</p>
+
+                <ul>
+                    <li><strong>Observed:</strong> the component, publisher, source revision, dependencies, permissions, and runtime behavior that were actually examined;</li>
+                    <li><strong>Decided:</strong> the institution’s approval, rejection, or conditional acceptance, including policy, owner, scope, expiry, and required controls;</li>
+                    <li><strong>Changed:</strong> the new version, altered permission, new publisher claim, dependency drift, or policy revision that may invalidate the prior decision;</li>
+                    <li><strong>Enforced:</strong> the installation, execution, blocking, or exception behavior that shows whether the decision reached the runtime;</li>
+                    <li><strong>Reconsidered:</strong> the incident, new evidence, user report, or scheduled review that changed the institution’s position.</li>
+                </ul>
+
+                <p>These states make trust operational. They also expose a common weakness in enterprise AI: governance is often documented at the moment of procurement and forgotten at the moment of installation. A component registry becomes useful only when the decision can be checked at the boundary where an agent or developer is about to use the component.</p>
+
+                <h2>The African institution needs selective openness</h2>
+
+                <p>For African institutions, the registry question has a further dimension. Universities, cooperatives, banks, clinics, public agencies, and small technology teams often combine local systems with imported clouds, open-source packages, external APIs, and constrained connectivity. They cannot treat every upstream approval as sufficient, and they cannot afford to repeat every review from zero. Their sovereignty depends on choosing which evidence to accept while retaining the ability to inspect, adapt, reject, and replace the component.</p>
+
+                <p>UNESCO’s December dialogue with Smart Africa and Datawise Africa described AI-ready data as a problem of governance, quality, interoperability, stewardship, and sustained investment, not simple availability. UNDP’s account of six country-hosted compute deployments reached a parallel conclusion: local infrastructure creates national capability only when it is connected to skilled operators, clear institutional responsibilities, cybersecurity, financing, usable data, and concrete applications. A trust registry belongs to this same institutional layer. It records the conditions under which imported or locally built components can become answerable to local priorities.</p>
+
+                <p>Selective openness is stronger than either indiscriminate import or symbolic isolation. A Senegalese university might accept a tool publisher’s signed release but require local tests for Wolof or French data handling. A cooperative might permit an accounting skill to read invoices while blocking outbound data transfer. A public agency might recognize a component approved by a regional research network but require a local security review before deployment. The record of those decisions is part of the institution’s intellectual property because it embodies experience about what can safely operate there.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>portable trust-decision layer</strong>: infrastructure that connects component identity, provenance, version history, evidence, approval policy, runtime enforcement, and reconsideration. It sits between public registries, private repositories, development environments, agent runtimes, security teams, and institutional procurement. Its value is the review that can be reused without being detached from the conditions that made it valid.</p>
+
+                <ul>
+                    <li><strong>Trust registries and policy APIs:</strong> normalize publisher, version, provenance, approval, and exception records across MCP, skills, plugins, agents, and sandbox components;</li>
+                    <li><strong>Review automation:</strong> compare new revisions with the reviewed object, surface permission and dependency changes, run bounded tests, and route only material differences to a human reviewer;</li>
+                    <li><strong>Runtime enforcement:</strong> connect approval decisions to installation gates, tool allowlists, sandbox policies, network boundaries, and least-privilege execution;</li>
+                    <li><strong>Institutional trust portfolios:</strong> let universities, banks, cooperatives, and public agencies publish the approvals they recognize while keeping local policies, sensitive evidence, and refusal decisions under their control;</li>
+                    <li><strong>Conformance and dispute services:</strong> provide audit exports, exception histories, incident reports, and mechanisms for a publisher or user to challenge an inaccurate record.</li>
+                </ul>
+
+                <p>Capital should inspect the distance between the registry and the runtime. Does an approval block an unreviewed version, or does it merely decorate a catalogue? Can an institution state that a component is approved for one workflow but forbidden in another? Can the buyer export its decisions if the registry provider disappears? Does the system preserve the evidence behind a rejection? Can a local reviewer add a condition without surrendering the whole policy to a foreign platform?</p>
+
+                <p>The metrics are concrete: review reuse rate, time from component change to policy decision, percentage of installations covered by an active approval, permission drift detected before execution, exceptions with named owners, stale approvals, reversal time, and the share of trust records that can be exported and independently inspected. These measures describe administrative capacity. They are more useful than counting registered components because a large catalogue without accountable decisions is only a larger surface for uncertainty.</p>
+
+                <h2>Build the decision before building the marketplace</h2>
+
+                <p>Start with one component class and one institutional boundary. Select a skill that can read files, an MCP server that can call an external service, or an agent that can initiate a consequential workflow. Record the publisher, source revision, permissions, dependencies, test evidence, reviewer, policy, scope, expiry, and enforcement point. Make the installation path consult that record before the component is allowed to operate.</p>
+
+                <p>Then change one fact at a time. Release a new version. Add a network destination. Remove a dependency. Alter a tool description. Change the institution’s policy. Ask a second reviewer to reconstruct why the original decision existed and whether it still applies. The system should identify the changed claim, pause or narrow execution when required, preserve the old record, and show who must decide next.</p>
+
+                <p>The agent economy will contain many components, many publishers, and many local rules. Its durable infrastructure will not be the catalogue that grows fastest. It will be the memory that lets an institution say, with evidence, “we accepted this component for this reason, under these limits, and we know what changed.” A trust decision becomes sovereign when it can travel without losing its context.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and" target="_blank" rel="noopener">Eclipse Foundation, “Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem” (8 December 2026).</a> Announces a beta registry covering MCP servers, Agent Skills, Agent Plugins, A2A agents, and sandbox extensions, with publisher information, provenance, version-aware approvals, and reusable organizational trust decisions.</li>
+                    <li><a href="https://docs.cloud.google.com/agent-registry/release-notes" target="_blank" rel="noopener">Google Cloud, “Agent Registry release notes” (updates through 7 December 2026).</a> Documents registration, versioning, verified publishers, security scanning, organization policy controls, cross-project governance, and customer-managed encryption keys for agent and skill resources.</li>
+                    <li><a href="https://www.nist.gov/artificial-intelligence/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated 9 November 2026).</a> Places industry-led standards, open protocols, agent authentication and identity infrastructure, and security evaluations within trusted and interoperable agent adoption.</li>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa" target="_blank" rel="noopener">UNESCO, “UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa” (4 December 2026).</a> Reports a continental dialogue focused on data governance, quality, interoperability, stewardship, languages, sovereignty, infrastructure, investment, and public-sector AI readiness.</li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">United Nations Development Programme, “Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use” (17 September 2026).</a> Finds that local compute becomes sustained capability when joined to usable data, skilled operators, clear responsibilities, governance, cybersecurity, financing, and concrete applications.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Une décision de confiance doit survivre à l’outil</h1>
+
+                <p><em>Note de terrain, 28 décembre 2026.</em> Une institution peut approuver un outil le lundi et perdre le sens de cette approbation le vendredi. L’éditeur peut publier une nouvelle version, le composant peut passer dans un autre registre, une politique peut changer ou une autre équipe peut l’installer par une interface inconnue. La décision reste dans une boîte de réception ou un système de tickets tandis que le logiciel continue d’avancer. Les systèmes agentiques font apparaître un objet plus durable : une décision de confiance qui voyage avec sa provenance, sa version, son périmètre, sa politique et son historique de revue.</p>
+
+                <p>Ce besoin est désormais visible dans l’infrastructure publique. Le 8 décembre, la Fondation Eclipse a annoncé la version bêta d’un AI Registry qui rassemble les informations sur les éditeurs, la provenance, les versions et les décisions d’approbation indépendantes pour les serveurs MCP, les Agent Skills, les Agent Plugins, les agents A2A et les extensions de sandbox. Les notes de version de l’Agent Registry de Google Cloud montrent la même pression depuis une plateforme : les skills autonomes peuvent être enregistrés, versionnés, recherchés, analysés pour détecter des problèmes de sécurité, gouvernés par des politiques organisationnelles et protégés par des clés de chiffrement gérées par le client. L’initiative de la NIST sur les standards des agents place les protocoles ouverts, l’authentification, l’infrastructure d’identité et les évaluations de sécurité parmi les conditions d’une adoption digne de confiance.</p>
+
+                <blockquote>
+                    <p>Un registre ne devrait pas dire à une institution quoi croire. Il devrait se souvenir de la raison pour laquelle l’institution a accordé sa confiance, des conditions qui l’encadraient et de ce qui a changé ensuite.</p>
+                </blockquote>
+
+                <h2>La couche manquante est le jugement réutilisable</h2>
+
+                <p>La plupart des registres logiciels répondent à une question de découverte : qu’est-ce qui existe, où le télécharger et quelle interface expose-t-il ? Les composants agentiques ajoutent une question de gouvernance : qui les a publiés, que peuvent-ils toucher, quelle version a été examinée, quelles preuves soutiennent l’examen et quelle institution accepte de soutenir cette décision pour un usage défini ?</p>
+
+                <p>Cette seconde question est facile à mal traiter. Une note par étoiles n’est pas une revue de sécurité. Un paquet signé ne prouve pas qu’il convient à une école, une banque, une clinique, une rédaction ou une administration. L’identité d’un éditeur n’est pas une approbation locale. Une entrée de registre n’est pas un certificat universel de sécurité. Chaque artefact porte une affirmation différente, et le système doit conserver ces affirmations sans les fondre dans une seule étiquette rassurante.</p>
+
+                <p>L’unité de valeur est donc un jugement réutilisable. Une équipe de plateforme examine un composant, enregistre sa source, teste ses permissions, identifie ses dépendances, rattache une décision de politique et définit le périmètre de l’approbation. Une autre équipe peut utiliser cette décision si son contexte correspond. Elle peut encore refuser le composant, demander une nouvelle revue ou ajouter une condition plus stricte. Le registre réduit le travail répété tout en conservant le choix institutionnel.</p>
+
+                <h2>Les changements de version transforment l’approbation en dossier vivant</h2>
+
+                <p>Les composants agentiques ne sont pas des bibliothèques inertes. Un skill peut modifier ses instructions et ses fichiers de support. Un serveur MCP peut changer les outils qu’il expose. Un agent peut acquérir un nouvel endpoint ou une nouvelle dépendance. Une extension de sandbox peut modifier la frontière qui entoure le code et les données. Une revue qui ignore l’identité de la version est une revue d’un souvenir, pas de l’objet qui entre maintenant dans l’institution.</p>
+
+                <p>Un dossier de confiance sérieux devrait donc distinguer au moins les états suivants :</p>
+
+                <ul>
+                    <li><strong>Observé :</strong> le composant, l’éditeur, la révision source, les dépendances, les permissions et le comportement d’exécution réellement examinés ;</li>
+                    <li><strong>Décidé :</strong> l’approbation, le refus ou l’acceptation conditionnelle de l’institution, avec la politique, le responsable, le périmètre, l’expiration et les contrôles requis ;</li>
+                    <li><strong>Modifié :</strong> la nouvelle version, la permission changée, la nouvelle déclaration de l’éditeur, la dérive de dépendance ou la révision de politique susceptible d’invalider la décision précédente ;</li>
+                    <li><strong>Appliqué :</strong> l’installation, l’exécution, le blocage ou le traitement d’exception qui montre si la décision a atteint le runtime ;</li>
+                    <li><strong>Réexaminé :</strong> l’incident, la nouvelle preuve, le signal d’un utilisateur ou la revue programmée qui a modifié la position de l’institution.</li>
+                </ul>
+
+                <p>Ces états rendent la confiance opérationnelle. Ils exposent aussi une faiblesse courante de l’IA d’entreprise : la gouvernance est souvent documentée au moment de l’achat puis oubliée au moment de l’installation. Un registre de composants devient utile seulement lorsque la décision peut être vérifiée à la frontière où un agent ou un développeur s’apprête à utiliser le composant.</p>
+
+                <h2>L’institution africaine a besoin d’une ouverture sélective</h2>
+
+                <p>Pour les institutions africaines, la question du registre possède une autre dimension. Les universités, coopératives, banques, cliniques, administrations et petites équipes technologiques combinent souvent des systèmes locaux avec des clouds importés, des paquets open source, des API externes et une connectivité limitée. Elles ne peuvent pas considérer chaque approbation venue d’ailleurs comme suffisante, et elles ne peuvent pas répéter chaque revue depuis zéro. Leur souveraineté dépend du choix des preuves qu’elles acceptent, tout en conservant la capacité d’inspecter, d’adapter, de refuser et de remplacer le composant.</p>
+
+                <p>Le dialogue de décembre entre l’UNESCO, Smart Africa et Datawise Africa a décrit les données prêtes pour l’IA comme un problème de gouvernance, de qualité, d’interopérabilité, de gestion et d’investissement durable, et non comme une simple question de disponibilité. Le bilan du PNUD sur six déploiements de calcul hébergés dans des pays est arrivé à une conclusion parallèle : une infrastructure locale ne crée une capacité nationale que lorsqu’elle est reliée à des opérateurs qualifiés, des responsabilités institutionnelles claires, la cybersécurité, le financement, des données utilisables et des applications concrètes. Un registre de confiance appartient à cette même couche institutionnelle. Il enregistre les conditions dans lesquelles des composants importés ou construits localement peuvent répondre aux priorités locales.</p>
+
+                <p>L’ouverture sélective est plus forte que l’importation sans discernement ou l’isolement symbolique. Une université sénégalaise peut accepter la version signée d’un éditeur tout en exigeant des tests locaux sur le traitement des données en wolof ou en français. Une coopérative peut autoriser un skill comptable à lire les factures tout en bloquant l’envoi de données vers l’extérieur. Une administration peut reconnaître un composant approuvé par un réseau régional de recherche tout en exigeant une revue de sécurité locale avant son déploiement. Le dossier de ces décisions fait partie de la propriété intellectuelle de l’institution parce qu’il contient son expérience de ce qui peut fonctionner sans danger chez elle.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche de décisions de confiance portables</strong> : une infrastructure qui relie l’identité du composant, sa provenance, son historique de versions, les preuves, la politique d’approbation, l’application au runtime et le réexamen. Elle se situe entre les registres publics, les dépôts privés, les environnements de développement, les runtimes d’agents, les équipes de sécurité et les achats institutionnels. Sa valeur est la revue réutilisable sans séparation d’avec les conditions qui l’ont rendue valable.</p>
+
+                <ul>
+                    <li><strong>Registres de confiance et API de politiques :</strong> normaliser les éditeurs, versions, provenances, approbations et exceptions pour les MCP, skills, plugins, agents et composants de sandbox ;</li>
+                    <li><strong>Automatisation des revues :</strong> comparer les nouvelles révisions avec l’objet examiné, signaler les changements de permissions et de dépendances, exécuter des tests bornés et ne soumettre à une personne que les différences importantes ;</li>
+                    <li><strong>Application au runtime :</strong> relier les décisions d’approbation aux barrières d’installation, aux listes d’outils autorisés, aux politiques de sandbox, aux frontières réseau et à l’exécution avec privilèges minimaux ;</li>
+                    <li><strong>Portefeuilles de confiance institutionnels :</strong> permettre aux universités, banques, coopératives et administrations de publier les approbations qu’elles reconnaissent en gardant leurs politiques locales, preuves sensibles et refus sous leur contrôle ;</li>
+                    <li><strong>Services de conformité et de contestation :</strong> fournir des exports d’audit, des historiques d’exception, des rapports d’incident et des mécanismes permettant à un éditeur ou à un utilisateur de contester un dossier inexact.</li>
+                </ul>
+
+                <p>Le capital doit examiner la distance entre le registre et le runtime. Une approbation bloque-t-elle une version non examinée ou décore-t-elle seulement un catalogue ? L’institution peut-elle déclarer qu’un composant est approuvé pour un workflow et interdit dans un autre ? L’acheteur peut-il exporter ses décisions si le fournisseur du registre disparaît ? Le système conserve-t-il les preuves d’un refus ? Un réviseur local peut-il ajouter une condition sans remettre toute la politique à une plateforme étrangère ?</p>
+
+                <p>Les indicateurs sont concrets : taux de réutilisation des revues, délai entre le changement d’un composant et la décision de politique, pourcentage d’installations couvertes par une approbation active, dérive de permissions détectée avant l’exécution, exceptions associées à un responsable nommé, approbations périmées, délai de révocation et proportion de dossiers de confiance exportables et inspectables indépendamment. Ces mesures décrivent une capacité administrative. Elles sont plus utiles que le nombre de composants enregistrés, car un grand catalogue sans décisions responsables n’est qu’une surface plus vaste d’incertitude.</p>
+
+                <h2>Construire la décision avant de construire la place de marché</h2>
+
+                <p>Commencez par une classe de composants et une frontière institutionnelle. Choisissez un skill capable de lire des fichiers, un serveur MCP qui peut appeler un service externe ou un agent qui peut déclencher un workflow important. Enregistrez l’éditeur, la révision source, les permissions, les dépendances, les preuves de test, le réviseur, la politique, le périmètre, l’expiration et le point d’application. Faites consulter ce dossier par le parcours d’installation avant d’autoriser le composant à fonctionner.</p>
+
+                <p>Changez ensuite un seul fait à la fois. Publiez une nouvelle version. Ajoutez une destination réseau. Supprimez une dépendance. Modifiez la description d’un outil. Changez la politique de l’institution. Demandez à un second réviseur de reconstituer la raison de la décision initiale et de vérifier si elle s’applique encore. Le système doit identifier l’affirmation modifiée, suspendre ou réduire l’exécution si nécessaire, conserver l’ancien dossier et montrer qui doit décider ensuite.</p>
+
+                <p>L’économie des agents contiendra de nombreux composants, de nombreux éditeurs et de nombreuses règles locales. Son infrastructure durable ne sera pas le catalogue qui croît le plus vite. Ce sera la mémoire qui permet à une institution de dire, preuves à l’appui : « Nous avons accepté ce composant pour cette raison, dans ces limites, et nous savons ce qui a changé. » Une décision de confiance devient souveraine lorsqu’elle peut voyager sans perdre son contexte.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-vendor-neutral-ai-registry-bring-transparency-and" target="_blank" rel="noopener">Fondation Eclipse, « Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem » (8 décembre 2026).</a> Annonce un registre bêta couvrant les serveurs MCP, les Agent Skills, les Agent Plugins, les agents A2A et les extensions de sandbox, avec des informations d’éditeur, de provenance, des approbations liées aux versions et des décisions de confiance organisationnelles réutilisables.</li>
+                    <li><a href="https://docs.cloud.google.com/agent-registry/release-notes" target="_blank" rel="noopener">Google Cloud, « Agent Registry release notes » (mises à jour jusqu’au 7 décembre 2026).</a> Documente l’enregistrement, le versionnage, les éditeurs vérifiés, l’analyse de sécurité, les contrôles de politique organisationnelle, la gouvernance entre projets et les clés de chiffrement gérées par le client pour les ressources d’agents et de skills.</li>
+                    <li><a href="https://www.nist.gov/artificial-intelligence/ai-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour le 9 novembre 2026).</a> Place les standards portés par l’industrie, les protocoles ouverts, l’authentification et l’infrastructure d’identité des agents ainsi que les évaluations de sécurité parmi les conditions d’une adoption agentique interopérable et digne de confiance.</li>
+                    <li><a href="https://www.unesco.org/en/articles/unesco-smart-africa-and-datawise-advance-dialogue-ai-ready-data-across-africa" target="_blank" rel="noopener">UNESCO, « UNESCO, Smart Africa and Datawise advance dialogue on AI-Ready Data across Africa » (4 décembre 2026).</a> Rend compte d’un dialogue continental consacré à la gouvernance des données, à la qualité, à l’interopérabilité, à la gestion, aux langues, à la souveraineté, à l’infrastructure, à l’investissement et à la préparation de l’IA pour le secteur public.</li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">Programme des Nations unies pour le développement, « Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use » (17 septembre 2026).</a> Constate que le calcul local devient une capacité durable lorsqu’il est associé à des données utilisables, des opérateurs qualifiés, des responsabilités claires, la gouvernance, la cybersécurité, le financement et des applications concrètes.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
