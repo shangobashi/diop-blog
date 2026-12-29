@@ -244,6 +244,7 @@
         'article.entry212':     { en: 'Diop Daily #212 — December 2026', fr: 'Diop Quotidien n°212 — Décembre 2026' },
         'article.entry213':     { en: 'Diop Daily #213 — December 2026', fr: 'Diop Quotidien n°213 — Décembre 2026' },
         'article.entry214':     { en: 'Diop Daily #214 — December 2026', fr: 'Diop Quotidien n°214 — Décembre 2026' },
+        'article.entry215':     { en: 'Diop Daily #215 — December 2026', fr: 'Diop Quotidien n°215 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -256,6 +257,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-215': {
+        title: {
+            en: 'Silence Is Not a Product State',
+            fr: 'Le silence n’est pas un état du produit'
+        },
+        excerpt: {
+            en: 'An agent can obey a protocol and still make a bad decision when an absent claim is mistaken for a negative fact. The investable layer is explicit absence infrastructure: declarations of unknown, unavailable, stale, refused, and out-of-scope that keep machine decisions from converting silence into false certainty.',
+            fr: 'Un agent peut respecter un protocole tout en prenant une mauvaise décision lorsqu’une affirmation absente est confondue avec un fait négatif. La couche investissable est une infrastructure de l’absence explicite : des déclarations d’inconnu, d’indisponibilité, d’obsolescence, de refus et de hors-périmètre qui empêchent la machine de transformer le silence en fausse certitude.'
+        }
+    },
     'diop-daily-214': {
         title: {
             en: 'A Trust Decision Should Outlive the Tool',

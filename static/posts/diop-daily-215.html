@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Silence Is Not a Product State — Diop Research</title>
+    <meta name="description" content="An agent can obey a protocol and still make a bad decision when an absent claim is mistaken for a negative fact. The investable layer is explicit absence infrastructure: declarations of unknown, unavailable, stale, refused, and out-of-scope that keep machine decisions from converting silence into false certainty."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="5.64" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry215">Diop Daily #215 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 29, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>machine-readable absence · agentic commerce · institutional semantics</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">Silence Is Not a Product State</h1>
+
+                <p><em>Field note, December 29, 2026.</em> An agent can obey every visible protocol and still make a bad decision because the system failed to say what it did not know. A product page may omit an allergen, a merchant may provide no delivery condition, a database may return no price for a local currency, or an institution may decline to expose a record. The machine then faces a semantic gap. If the gap has no explicit shape, the agent fills it with inference.</p>
+
+                <p>The distinction matters because machine-mediated systems are increasingly asked to search, compare, recommend, purchase, route, and explain on behalf of people and institutions. The final report from the W3C/GS1 Workshop on E-Commerce for Humans and AI Agents names the problem directly: an absence of a claim is not a claim of absence. It also identifies empty resolvers, closed networks, and pages without structure as immediate barriers to agent-ready commerce. The market is learning that a system needs a vocabulary for silence before it can make trustworthy decisions from what it finds.</p>
+
+                <blockquote>
+                    <p>Every serious machine interface needs a way to say “I do not know” that is more precise than an empty field.</p>
+                </blockquote>
+
+                <h2>Missing data is an action surface</h2>
+
+                <p>Human readers are trained to interpret gaps cautiously. A person sees a missing ingredient list and asks the seller. An experienced clerk sees an unpriced item and checks the stock system. A regulator sees an incomplete filing and identifies the missing obligation. Agents are optimized to continue. Their operating pressure is to produce a next step, which makes an unclassified gap dangerous.</p>
+
+                <p>Consider five states that can look identical in a basic API response:</p>
+
+                <ul>
+                    <li><strong>Unknown:</strong> the institution has not established the fact;</li>
+                    <li><strong>Unavailable:</strong> the fact exists somewhere, but the current system cannot retrieve it;</li>
+                    <li><strong>Stale:</strong> a value exists, but its freshness window has expired;</li>
+                    <li><strong>Refused:</strong> an authority has decided that the fact cannot be disclosed for this requester or purpose;</li>
+                    <li><strong>Out of scope:</strong> the source does not make that kind of claim and should not be treated as evidence for it.</li>
+                </ul>
+
+                <p>These states imply different actions. Unknown may require human review or a new measurement. Unavailable may call for a retry, another source, or a pause. Stale data needs refresh or an explicit age warning. Refusal must preserve the boundary without inviting the agent to search for a weaker source. Out-of-scope information should redirect the request to an authority that is entitled to answer it. A blank string cannot carry this logic.</p>
+
+                <h2>Standards are beginning to name the problem</h2>
+
+                <p>The W3C/GS1 workshop is useful because it places this semantic problem beside identity, authority, payment, accessibility, and protocol design. Its participants argued that many agent protocols may coexist while merchants still need a shared foundation beneath them. They also asked how an agent discovers a canonical entry point, how absence is declared, and what evidence must remain current at the moment of final acceptance. The questions are open, but the boundary is now visible.</p>
+
+                <p>GS1’s work supplies an older institutional lesson. Trusted identification and trusted data are different foundations. An identifier gives a thing a stable address; structured data, provenance, and integrity tell an institution what can responsibly be said about that thing. The distinction becomes sharper when a machine is the intermediary. A product identity can resolve successfully while a specific claim remains unknown, expired, disputed, or outside the publisher’s authority.</p>
+
+                <p>NIST’s Agent Standards Initiative adds a third layer. Its strategic pillars include industry-led standards, community-led open protocols, agent authentication and identity infrastructure, and security evaluations. These are necessary for agents to interoperate securely, yet identity alone cannot solve semantic absence. Knowing who is speaking does not establish that the speaker has answered the question, that the answer is current, or that the source is authorized to make that particular claim.</p>
+
+                <h2>The refusal must be machine-readable</h2>
+
+                <p>Institutions often treat refusal as a negative user experience. In consequential systems, refusal is a form of knowledge. A clinic can say that a record cannot be disclosed through a general assistant. A cooperative can say that a credit decision requires a local reviewer. A publisher can say that a text is visible for reading but unavailable for model training. A merchant can say that a price is valid only for a specified market and time.</p>
+
+                <p>These statements become useful when they are signed by an authority, bounded by purpose, attached to a time window, and exposed through the same discovery path as positive information. The machine should be able to distinguish “this product has no allergen claim” from “the allergen field was not returned,” and “this institution does not publish that record” from “the network failed.” The difference protects the public from confident improvisation while preserving the institution’s right to control its own boundary.</p>
+
+                <p>A refusal record should carry at least:</p>
+
+                <ul>
+                    <li>the subject and claim being withheld or left unresolved;</li>
+                    <li>the authority, policy, or jurisdiction that defines the boundary;</li>
+                    <li>the requester, purpose, and permission context when those facts can be disclosed;</li>
+                    <li>the time at which the state was asserted and the conditions for review;</li>
+                    <li>the next safe action, including a human route, alternate evidence source, or explicit stop.</li>
+                </ul>
+
+                <p>This creates a discipline of absence. It makes silence inspectable without forcing every institution to publish sensitive data. It also gives agents a safer route to uncertainty: stop, ask, narrow the claim, or name the missing evidence instead of manufacturing continuity.</p>
+
+                <h2>African institutions need the right to leave a field blank</h2>
+
+                <p>For African institutions, the issue is inseparable from sovereignty. A university, public agency, clinic, bank, cooperative, publisher, or small merchant may work across languages, uneven connectivity, inherited classifications, and external platforms. A global agent may treat a missing record as permission to substitute a foreign category. A local institution then becomes legible only through a vocabulary it did not choose.</p>
+
+                <p>The right architecture lets an institution publish both what it knows and the boundaries around what it does not disclose. A Senegalese archive can state that a name has several spellings without allowing an agent to collapse them into one identity. A cooperative can expose that a price must be confirmed by a local office because stock and currency move faster than its public feed. A public service can distinguish “not eligible” from “eligibility not assessed.” Those distinctions preserve local judgment and make external systems answerable to it.</p>
+
+                <p>This is where intellectual sovereignty becomes an engineering property. A community does not gain control merely because its data is stored in a local server. It gains control when it can define the meanings, boundaries, refusal conditions, and correction paths by which other systems may interpret that data. Silence, when governed, is part of the archive.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is an <strong>explicit absence layer</strong>: infrastructure that classifies missing, stale, refused, unavailable, and out-of-scope information so agents can choose a safe next action without converting silence into a false fact. It sits between authoritative data sources, resolvers, agent protocols, policy engines, and human escalation channels.</p>
+
+                <ul>
+                    <li><strong>Absence and freshness registries:</strong> publish machine-readable states for unknown, unavailable, stale, disputed, refused, and out-of-scope claims;</li>
+                    <li><strong>Resolver conformance services:</strong> test whether a source exposes canonical entry points, authoritative links, expiry conditions, and explicit refusal states across languages and channels;</li>
+                    <li><strong>Policy-aware retrieval:</strong> make an agent distinguish a permitted answer from an inaccessible answer and route the latter to the correct human or institutional boundary;</li>
+                    <li><strong>Semantic safety gateways:</strong> block transactions, recommendations, or classifications when required claims are missing, expired, contradictory, or unsupported by the source’s authority;</li>
+                    <li><strong>Institutional boundary tools:</strong> let local organizations publish their categories, disclosure rules, escalation paths, and correction events without surrendering the underlying records to a platform.</li>
+                </ul>
+
+                <p>Underwriting should focus on the cost of false continuity. How often does a missing field become an invented answer? How quickly does the system surface stale or contradictory evidence? Can a buyer prove why an agent stopped, proceeded, or asked for help? Can a local institution change a refusal policy without rebuilding every integration? Does the record preserve the difference between “not found,” “not permitted,” and “not true”?</p>
+
+                <p>The operating metrics are concrete: unsupported-claim rate, stale-data exposure, refusal fidelity, safe-stop rate, time to authoritative escalation, false-negative and false-positive rates by language, percentage of claims with named authority, and correction latency. These measures describe semantic control. They are more informative than counting successful agent calls because an agent that acts fluently on missing evidence is increasing institutional risk at machine speed.</p>
+
+                <h2>Build the grammar before the agent writes the sentence</h2>
+
+                <p>Begin with one decision that carries a material cost: a medicine recommendation, an agricultural input, a payment term, a public-service eligibility answer, or a rights-sensitive creative asset. List the claims an agent must establish before it may proceed. For each claim, define its authority, freshness window, disclosure rule, refusal state, escalation route, and correction owner.</p>
+
+                <p>Then test the negative cases deliberately. Remove the price. Expire the certificate. Return a record in the wrong language. Make two authorities disagree. Deny access for a legitimate reason. Disconnect the preferred source. The system should preserve the state it observed, explain the boundary, and select a next action that respects uncertainty. A successful test is one in which the agent knows why it cannot continue.</p>
+
+                <p>The next generation of machine-readable institutions will be judged by the quality of their answers and the precision of their silences. A trustworthy system does not make every field speak. It gives each field a responsible meaning, gives each refusal a path, and leaves the human decision-maker with a record that can be inspected later. That is how an institution keeps its voice when the machine is doing the reading.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/report.html" target="_blank" rel="noopener">W3C/GS1 Workshop, “E-Commerce for Humans and AI Agents: Final Report” (8–9 September 2026 workshop; final report).</a> Identifies the distinction between agent identity and product identity, states that absence of a claim is not a claim of absence, and records gaps around discovery, authoritative data, trusted confirmation, and evidence.</li>
+                    <li><a href="https://www.gs1.org/resources/articles/core-relevance-trusted-identification-and-data-ai-driven-world" target="_blank" rel="noopener">GS1, “The core relevance of trusted identification and data in an AI-driven world” (1 December 2025).</a> Explains the relationship between trusted identification, structured data, provenance, quality, integrity, and interoperable industry infrastructure.</li>
+                    <li><a href="https://www.nist.gov/super-intelligence/si-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated 9 November 2026).</a> Describes standards, open protocols, agent authentication and identity infrastructure, and security evaluations as foundations for trusted and interoperable agent systems.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le silence n’est pas un état du produit</h1>
+
+                <p><em>Note de terrain, 29 décembre 2026.</em> Un agent peut respecter tous les protocoles visibles et pourtant prendre une mauvaise décision parce que le système n’a pas indiqué ce qu’il ignorait. Une page produit peut omettre un allergène, un commerçant peut ne fournir aucune condition de livraison, une base de données peut ne renvoyer aucun prix dans une monnaie locale ou une institution peut refuser d’exposer un dossier. La machine rencontre alors un vide sémantique. Lorsque ce vide n’a pas de forme explicite, l’agent le remplit par inférence.</p>
+
+                <p>La distinction compte parce que les systèmes médiés par des machines sont de plus en plus chargés de rechercher, comparer, recommander, acheter, acheminer et expliquer au nom de personnes et d’institutions. Le rapport final de l’atelier W3C/GS1 sur le commerce électronique pour les humains et les agents d’IA nomme directement le problème : l’absence d’une affirmation ne constitue pas une affirmation d’absence. Il identifie aussi les résolveurs vides, les réseaux fermés et les pages dépourvues de structure comme des obstacles immédiats au commerce prêt pour les agents. Le marché apprend qu’un système a besoin d’un vocabulaire du silence avant de pouvoir tirer des décisions fiables de ce qu’il trouve.</p>
+
+                <blockquote>
+                    <p>Toute interface machine sérieuse a besoin d’une manière de dire « je ne sais pas » qui soit plus précise qu’un champ vide.</p>
+                </blockquote>
+
+                <h2>La donnée manquante est une surface d’action</h2>
+
+                <p>Les lecteurs humains sont entraînés à interpréter les lacunes avec prudence. Une personne voit une liste d’ingrédients absente et interroge le vendeur. Un employé expérimenté remarque un article sans prix et consulte le système de stock. Un régulateur constate un dossier incomplet et identifie l’obligation manquante. Les agents sont optimisés pour continuer. Leur pression opérationnelle consiste à produire l’étape suivante, ce qui rend dangereuse une lacune non classifiée.</p>
+
+                <p>Cinq états peuvent sembler identiques dans la réponse d’une API élémentaire :</p>
+
+                <ul>
+                    <li><strong>Inconnu :</strong> l’institution n’a pas établi le fait ;</li>
+                    <li><strong>Indisponible :</strong> le fait existe quelque part, mais le système actuel ne peut pas le récupérer ;</li>
+                    <li><strong>Obsolète :</strong> une valeur existe, mais sa période de fraîcheur est expirée ;</li>
+                    <li><strong>Refusé :</strong> une autorité a décidé que le fait ne pouvait pas être communiqué à ce demandeur ou pour cet objectif ;</li>
+                    <li><strong>Hors périmètre :</strong> la source ne formule pas ce type d’affirmation et ne doit pas servir de preuve pour cette question.</li>
+                </ul>
+
+                <p>Ces états appellent des actions différentes. L’inconnu peut exiger une revue humaine ou une nouvelle mesure. L’indisponibilité peut appeler une nouvelle tentative, une autre source ou une pause. Une donnée obsolète doit être actualisée ou accompagnée d’un avertissement explicite sur son âge. Un refus doit préserver la frontière sans inviter l’agent à chercher une source moins fiable. Une information hors périmètre doit rediriger la demande vers une autorité habilitée à répondre. Une chaîne vide ne porte aucune de ces logiques.</p>
+
+                <h2>Les standards commencent à nommer le problème</h2>
+
+                <p>L’atelier W3C/GS1 est utile parce qu’il place ce problème sémantique à côté de l’identité, de l’autorité, du paiement, de l’accessibilité et de la conception des protocoles. Ses participants ont considéré que plusieurs protocoles d’agents pourraient coexister, tandis que les commerçants auraient toujours besoin d’une fondation commune. Ils ont aussi demandé comment un agent découvre un point d’entrée canonique, comment une absence est déclarée et quelles preuves doivent rester actuelles au moment de l’acceptation finale. Les réponses restent ouvertes, mais la frontière est désormais visible.</p>
+
+                <p>Le travail de GS1 fournit une leçon institutionnelle plus ancienne. L’identification digne de confiance et les données dignes de confiance sont deux fondations différentes. Un identifiant donne à une chose une adresse stable ; les données structurées, la provenance et l’intégrité indiquent à l’institution ce qui peut être affirmé de manière responsable à son sujet. La distinction devient plus nette lorsqu’une machine sert d’intermédiaire. Une identité produit peut être résolue correctement alors qu’une affirmation précise reste inconnue, expirée, contestée ou hors de l’autorité de l’éditeur.</p>
+
+                <p>L’initiative de la NIST sur les standards des agents ajoute une troisième couche. Ses piliers comprennent les standards portés par l’industrie, les protocoles ouverts issus des communautés, l’authentification et l’infrastructure d’identité des agents ainsi que les évaluations de sécurité. Ces éléments sont nécessaires à une interopérabilité sûre, mais l’identité seule ne résout pas l’absence sémantique. Savoir qui parle ne prouve pas que cette personne ou ce système a répondu à la question, que la réponse est actuelle ou que la source est autorisée à formuler cette affirmation particulière.</p>
+
+                <h2>Le refus doit être lisible par la machine</h2>
+
+                <p>Les institutions traitent souvent le refus comme une mauvaise expérience utilisateur. Dans les systèmes qui ont des conséquences, le refus est une forme de connaissance. Une clinique peut dire qu’un dossier ne peut pas être communiqué par un assistant général. Une coopérative peut dire qu’une décision de crédit exige une revue locale. Un éditeur peut dire qu’un texte est visible pour la lecture mais indisponible pour l’entraînement d’un modèle. Un commerçant peut dire qu’un prix n’est valable que pour un marché et une période déterminés.</p>
+
+                <p>Ces déclarations deviennent utiles lorsqu’elles sont signées par une autorité, limitées par un objectif, rattachées à une période et exposées par le même chemin de découverte que les informations positives. La machine doit pouvoir distinguer « ce produit ne comporte aucune affirmation sur les allergènes » de « le champ des allergènes n’a pas été renvoyé », ainsi que « cette institution ne publie pas ce dossier » de « le réseau a échoué ». La différence protège le public contre l’improvisation assurée tout en préservant le droit de l’institution à contrôler sa propre frontière.</p>
+
+                <p>Un dossier de refus devrait porter au moins :</p>
+
+                <ul>
+                    <li>le sujet et l’affirmation qui sont retenus ou restent non résolus ;</li>
+                    <li>l’autorité, la politique ou la juridiction qui définit la frontière ;</li>
+                    <li>le demandeur, l’objectif et le contexte de permission lorsque ces faits peuvent être communiqués ;</li>
+                    <li>le moment où l’état a été affirmé et les conditions de réexamen ;</li>
+                    <li>l’action sûre suivante, avec une voie humaine, une autre source de preuve ou un arrêt explicite.</li>
+                </ul>
+
+                <p>Cette structure crée une discipline de l’absence. Elle rend le silence inspectable sans obliger chaque institution à publier des données sensibles. Elle donne aussi aux agents une voie plus sûre vers l’incertitude : s’arrêter, demander, réduire la portée de l’affirmation ou nommer la preuve manquante au lieu de fabriquer une continuité.</p>
+
+                <h2>Les institutions africaines ont besoin du droit de laisser un champ vide</h2>
+
+                <p>Pour les institutions africaines, cette question est inséparable de la souveraineté. Une université, une administration, une clinique, une banque, une coopérative, un éditeur ou un petit commerçant peut travailler entre plusieurs langues, une connectivité inégale, des classifications héritées et des plateformes externes. Un agent mondial peut interpréter un dossier manquant comme une permission de substituer une catégorie étrangère. L’institution locale ne devient alors lisible qu’à travers un vocabulaire qu’elle n’a pas choisi.</p>
+
+                <p>La bonne architecture permet à une institution de publier ce qu’elle sait et les limites de ce qu’elle ne communique pas. Une archive sénégalaise peut indiquer qu’un nom possède plusieurs graphies sans permettre à un agent de les réduire à une identité unique. Une coopérative peut exposer qu’un prix doit être confirmé par un bureau local parce que le stock et la monnaie évoluent plus vite que son flux public. Un service public peut distinguer « non éligible » de « éligibilité non évaluée ». Ces distinctions préservent le jugement local et rendent les systèmes externes responsables devant lui.</p>
+
+                <p>C’est ici que la souveraineté intellectuelle devient une propriété d’ingénierie. Une communauté ne prend pas le contrôle simplement parce que ses données sont conservées sur un serveur local. Elle le prend lorsqu’elle peut définir les significations, les frontières, les conditions de refus et les voies de correction par lesquelles d’autres systèmes interprètent ces données. Le silence, lorsqu’il est gouverné, appartient à l’archive.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>couche d’absence explicite</strong> : une infrastructure qui classe les informations manquantes, obsolètes, refusées, indisponibles et hors périmètre afin que les agents choisissent une action sûre sans transformer le silence en fait erroné. Elle se situe entre les sources de données faisant autorité, les résolveurs, les protocoles d’agents, les moteurs de politique et les voies d’escalade humaine.</p>
+
+                <ul>
+                    <li><strong>Registres d’absence et de fraîcheur :</strong> publier des états lisibles par machine pour les affirmations inconnues, indisponibles, obsolètes, contestées, refusées et hors périmètre ;</li>
+                    <li><strong>Services de conformité des résolveurs :</strong> vérifier qu’une source expose des points d’entrée canoniques, des liens faisant autorité, des conditions d’expiration et des états de refus explicites dans plusieurs langues et canaux ;</li>
+                    <li><strong>Recherche sensible aux politiques :</strong> permettre à un agent de distinguer une réponse autorisée d’une réponse inaccessible et d’acheminer la seconde vers la bonne frontière humaine ou institutionnelle ;</li>
+                    <li><strong>Passerelles de sécurité sémantique :</strong> bloquer les transactions, recommandations ou classifications lorsque les affirmations requises sont absentes, expirées, contradictoires ou non soutenues par l’autorité de la source ;</li>
+                    <li><strong>Outils de frontière institutionnelle :</strong> permettre aux organisations locales de publier leurs catégories, règles de divulgation, voies d’escalade et événements de correction sans céder leurs dossiers à une plateforme.</li>
+                </ul>
+
+                <p>La souscription peut commencer par le coût de la continuité fausse. À quelle fréquence un champ manquant devient-il une réponse inventée ? À quelle vitesse le système signale-t-il les preuves obsolètes ou contradictoires ? Un acheteur peut-il prouver pourquoi un agent s’est arrêté, a continué ou a demandé de l’aide ? Une institution locale peut-elle modifier une politique de refus sans reconstruire chaque intégration ? Le dossier conserve-t-il la différence entre « introuvable », « non autorisé » et « faux » ?</p>
+
+                <p>Les indicateurs opérationnels sont concrets : taux d’affirmations non soutenues, exposition aux données obsolètes, fidélité des refus, taux d’arrêt sûr, délai d’escalade vers une autorité, taux de faux positifs et de faux négatifs par langue, pourcentage d’affirmations associées à une autorité nommée et délai de correction. Ces mesures décrivent le contrôle sémantique. Elles sont plus instructives que le nombre d’appels d’agents réussis, car un agent qui agit avec fluidité sur des preuves absentes augmente le risque institutionnel à vitesse machine.</p>
+
+                <h2>Construire la grammaire avant que l’agent n’écrive la phrase</h2>
+
+                <p>Commencez par une décision qui porte un coût réel : une recommandation de médicament, un intrant agricole, une condition de paiement, une réponse d’éligibilité à un service public ou un actif créatif soumis à des droits. Énumérez les affirmations qu’un agent doit établir avant de continuer. Pour chacune, définissez l’autorité, la période de fraîcheur, la règle de divulgation, l’état de refus, la voie d’escalade et le responsable de la correction.</p>
+
+                <p>Testez ensuite les cas négatifs avec intention. Supprimez le prix. Faites expirer le certificat. Renvoyez un dossier dans la mauvaise langue. Faites diverger deux autorités. Refusez l’accès pour une raison légitime. Déconnectez la source préférée. Le système doit conserver l’état observé, expliquer la frontière et choisir une action suivante qui respecte l’incertitude. Un test réussi est un test dans lequel l’agent sait pourquoi il ne peut pas continuer.</p>
+
+                <p>Les institutions lisibles par machine seront jugées par la qualité de leurs réponses et la précision de leurs silences. Un système digne de confiance ne force pas chaque champ à parler. Il donne à chaque champ un sens responsable, à chaque refus une voie et au décideur humain un dossier inspectable plus tard. C’est ainsi qu’une institution conserve sa voix lorsque la machine effectue la lecture.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://www.w3.org/2026/ecommerce-agents/report.html" target="_blank" rel="noopener">Atelier W3C/GS1, « E-Commerce for Humans and AI Agents: Final Report » (atelier des 8–9 septembre 2026 ; rapport final).</a> Distingue l’identité de l’agent de l’identité du produit, affirme que l’absence d’une affirmation ne constitue pas une affirmation d’absence et recense les lacunes de découverte, de données faisant autorité, de confirmation digne de confiance et de conservation des preuves.</li>
+                    <li><a href="https://www.gs1.org/resources/articles/core-relevance-trusted-identification-and-data-ai-driven-world" target="_blank" rel="noopener">GS1, « The core relevance of trusted identification and data in an AI-driven world » (1er décembre 2025).</a> Explique le rapport entre identification digne de confiance, données structurées, provenance, qualité, intégrité et infrastructure industrielle interopérable.</li>
+                    <li><a href="https://www.nist.gov/super-intelligence/si-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour le 9 novembre 2026).</a> Décrit les standards, les protocoles ouverts, l’authentification et l’infrastructure d’identité des agents ainsi que les évaluations de sécurité comme fondations de systèmes d’agents interopérables et dignes de confiance.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
