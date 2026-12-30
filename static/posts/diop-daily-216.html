@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>A Website Should Introduce Itself — Diop Research</title>
+    <meta name="description" content="The next web layer is a capability front door: a machine-readable, verifiable way for an institution to publish what its services can do, under which conditions, and how an agent may invoke them. The investable surface is the infrastructure that makes local institutions discoverable without surrendering their authority to a platform catalog."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="5.64" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry216">Diop Daily #216 — December 2026</div>
+                <div class="article__meta-line">
+                    <time>December 30, 2026</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>agentic web · capability discovery · African institutions</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">A Website Should Introduce Itself</h1>
+
+                <p><em>Field note, December 30, 2026.</em> A website has always introduced itself to a human through a page: a name, a promise, a route, a form, a contact, a boundary. Agents are changing the meaning of that introduction. A machine needs to know which capabilities an institution exposes, what each capability accepts, what it returns, who may invoke it, and when a person must take over. If the institution does not publish that account, an intermediary will construct one from fragments.</p>
+
+                <p>This question has moved from speculation into public infrastructure work. Google’s Agentic Resource Discovery specification defines a way to publish, discover, and verify tools, skills, and agents across organizational boundaries. Its December 14 update pairs AI Catalog manifests at <code>/.well-known/ai-catalog.json</code> with search-ready ARD manifests at <code>/.well-known/ard.json</code>. The proposed W3C Agentic Web Working Group describes a parallel need: sites should expose capabilities to agents, browsers should mediate invocation and confirmation, and operators should measure agent interactions without taking control away from users.</p>
+
+                <blockquote>
+                    <p>The first question for an agent-ready institution is not “How do we add a chatbot?” It is “What can the outside world responsibly ask us to do?”</p>
+                </blockquote>
+
+                <h2>The page is becoming a capability boundary</h2>
+
+                <p>Human-facing websites are organized around reading and navigation. Agent-facing websites must also be organized around action. A university may expose course enrollment, transcript requests, library search, and research contacts. A cooperative may expose inventory, prices, delivery zones, and credit terms. A public office may expose eligibility questions, application status, appointment slots, and the documents required for appeal. These are institutional capabilities with different authorities and different consequences.</p>
+
+                <p>Putting them in a menu is insufficient. An agent needs a declaration that can be inspected before invocation. The declaration should identify the operation, input schema, output schema, identity requirements, data boundaries, cost, rate limits, freshness conditions, language coverage, and human-confirmation point. It should distinguish a read-only lookup from an action that commits money, changes a record, or creates a legal obligation.</p>
+
+                <p>That structure changes how an institution thinks about its public surface. The homepage remains valuable for people, but a well-known capability manifest becomes a second entrance. It lets an agent find the institution from its own domain rather than from a platform’s private index. It gives the institution a place to state its terms before a search ranking or model summary has compressed them.</p>
+
+                <h2>Discovery is a sovereignty question</h2>
+
+                <p>Google’s ARD materials frame the technical problem as fragmentation. Capabilities are distributed across registries, local configuration files, cloud platforms, and community lists. A domain-hosted catalog and federated registry can reduce hardcoded connections while leaving the capability owner in control of its publication. The architecture matters because discovery is not neutral. Whoever controls the index controls which institutions are visible, how they are described, and which route an agent takes to reach them.</p>
+
+                <p>This is familiar from the history of the web. DNS and HTTP allowed an institution to have an address without asking one company for permission to exist. Search engines still shaped attention, but the underlying site could state its own identity and links. The agentic web will need a comparable balance: registries that make capabilities searchable, and first-party manifests that remain authoritative for what the institution actually offers.</p>
+
+                <p>For African institutions, the stakes are material. A local university, clinic, publisher, cooperative, or public service may already have the knowledge and authority needed for a useful interaction while lacking a machine-readable front door. A foreign platform can then become the interpreter of the institution by default. It may translate a service into the wrong category, omit local languages, misstate availability, or treat a human approval step as an inconvenient delay. The institution becomes discoverable only through someone else’s description.</p>
+
+                <p>Publishing a capability manifest does not solve every infrastructure problem. UNDP’s September report on six country-hosted AI compute deployments in Kenya, Malawi, Rwanda, South Africa, Togo, and Zambia emphasizes that hardware becomes sustained capability only when joined to skilled operators, usable data, clear responsibility, governance, financing, and concrete applications. The same principle applies at the web boundary: a manifest is useful when an institution can operate the service, maintain the data, answer in relevant languages, and correct the record when reality changes.</p>
+
+                <h2>Capability is not permission</h2>
+
+                <p>An agent-ready declaration must preserve several distinctions that software interfaces often blur. A service can advertise an operation without granting every requester the right to use it. A capability can be visible while its data remains protected. An agent can prepare a transaction while a person retains the final confirmation. A site can support an agent without allowing the agent to imitate a person’s credentials or bypass a local review.</p>
+
+                <p>The proposed W3C charter places these issues together: site capabilities, discovery, invocation measurement, security and privacy, user control, and limited revocable delegation. That grouping is important. A capability schema without a permission model becomes an attractive attack surface. A permission model without a discoverable capability becomes unusable administration. A measurement API without user choice can turn agent activity into a new form of surveillance.</p>
+
+                <p>A responsible capability front door should therefore carry a bounded contract:</p>
+
+                <ul>
+                    <li><strong>Identity:</strong> the institution, domain, service owner, and version that stand behind the declaration;</li>
+                    <li><strong>Capability:</strong> the operation, inputs, outputs, languages, data sources, and expected freshness;</li>
+                    <li><strong>Authority:</strong> the requester class, permission scope, jurisdiction, rate limit, and human approval condition;</li>
+                    <li><strong>Evidence:</strong> the tests, conformance result, last review, uptime boundary, and known limitations;</li>
+                    <li><strong>Correction:</strong> the owner, contact path, deprecation notice, and mechanism for reporting an inaccurate capability.</li>
+                </ul>
+
+                <p>This contract is more useful than a generic badge saying “agent compatible.” It tells a model what it may ask, a browser what it must mediate, an institution what it must maintain, and a user where authority remains. NIST’s Agent Standards Initiative places open protocols, agent authentication and identity infrastructure, and security evaluations among the foundations for trusted interoperability. A capability front door gives those foundations a concrete place to meet the institution’s actual service.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>first-party capability front door</strong>: infrastructure that lets an institution publish, verify, govern, measure, and revise the actions it makes available to agents. Its purpose is to hold the boundary between an institution’s authority and the external systems that want to act through it.</p>
+
+                <ul>
+                    <li><strong>Manifest and schema services:</strong> generate and validate machine-readable catalogs for sites, applications, APIs, agents, and local-language service descriptions;</li>
+                    <li><strong>Capability conformance:</strong> test that published inputs, outputs, permissions, language claims, freshness windows, and confirmation points match runtime behavior;</li>
+                    <li><strong>Federated discovery:</strong> index first-party catalogs while preserving domain ownership, provenance, ranking transparency, and the ability to withdraw or correct an entry;</li>
+                    <li><strong>Agent interaction gateways:</strong> enforce revocable delegation, consent, rate limits, regional policies, and gather-then-commit flows at the effect boundary;</li>
+                    <li><strong>Local capability operations:</strong> help African institutions publish services across French, English, Wolof, Hausa, isiZulu, Kiswahili, and other relevant languages without outsourcing their institutional vocabulary.</li>
+                </ul>
+
+                <p>Capital should examine the distance between publication and reality. Does the manifest update when a service changes? Can a user see what an agent is about to invoke? Does the institution own the canonical record, or is it trapped inside a platform catalog? Can the service expose a safe read-only path before it exposes a consequential action? Are language and accessibility treated as capabilities rather than decorative metadata? These questions determine whether the layer becomes durable infrastructure or another integration wrapper.</p>
+
+                <p>The metrics are measurable: time from service change to manifest update, discovery success by language and region, conformance failures caught before invocation, percentage of actions covered by explicit confirmation rules, unauthorized attempts blocked, correction latency, first-party traffic retained, and the share of capability records exportable without a platform intermediary. A serious operator can also measure whether agents reach the right service, ask for the right fields, respect refusal states, and hand control back to a person at the correct moment.</p>
+
+                <h2>Build the front door before the marketplace</h2>
+
+                <p>An institution can begin with one service whose authority is clear. Choose a library search, a cooperative inventory lookup, a clinic appointment request, a public application-status query, or a publisher’s rights inquiry. Write the capability contract in plain language first. Then encode the operation, inputs, outputs, identity requirements, data boundaries, language variants, expiry conditions, and human handoff. Test the manifest with an independent client and record every mismatch between the published promise and the live service.</p>
+
+                <p>Next, test the difficult paths. Ask in a supported language and an unsupported one. Provide stale credentials. Request a read operation and then a consequential operation. Change the service’s opening hours. Withdraw one data field. Require a human decision. The system should make each boundary visible to the agent and the user. A capability that cannot explain its limits is not ready for delegation.</p>
+
+                <p>The web’s next institutional advantage will belong to organizations that can be found without being misrepresented. African technological sovereignty will depend partly on owning the machine-readable descriptions through which schools, archives, businesses, public offices, and cultural institutions enter agent-mediated life. The front door is small infrastructure. It is also the place where an institution decides whether a machine encounters its authority directly or through somebody else’s vocabulary.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/announcing-the-agentic-resource-discovery-specification" target="_blank" rel="noopener">Google Developers Blog, “Announcing the Agentic Resource Discovery specification” (17 June 2026).</a> Describes ARD as an open specification for publishing, discovering, and verifying tools, skills, and agents across the web, using organization-hosted catalogs, federated registries, cryptographic verification, and direct runtime connection.</li>
+                    <li><a href="https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog" target="_blank" rel="noopener">Google Developers Blog, “Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog” (14 December 2026).</a> Documents current AI Catalog and ARD publication paths, resource types, federated discovery, enterprise integrations, and the relationship between first-party manifests and trust metadata.</li>
+                    <li><a href="https://www.w3.org/2026/12/proposed-agenticweb-wg.html" target="_blank" rel="noopener">W3C, “Proposed Agentic Web Working Group Charter” (December 2026).</a> Defines proposed work on site capabilities, discovery, invocation measurement, security and privacy, user confirmation, and limited revocable delegation for agents acting through web user agents.</li>
+                    <li><a href="https://www.nist.gov/super-intelligence/si-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, “SI Agent Standards Initiative” (updated 9 November 2026).</a> Identifies industry-led standards, community protocols, agent authentication and identity infrastructure, and security evaluations as foundations for trusted and interoperable agent systems.</li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">United Nations Development Programme, “Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use” (17 September 2026).</a> Shows that local infrastructure becomes sustained national capability when joined to usable data, skilled operators, clear responsibility, governance, financing, and concrete applications.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Un site web devrait savoir se présenter</h1>
+
+                <p><em>Note de terrain, 30 décembre 2026.</em> Un site web s’est toujours présenté à l’être humain par une page : un nom, une promesse, un chemin, un formulaire, un contact, une frontière. Les agents changent le sens de cette présentation. Une machine doit savoir quelles capacités une institution expose, ce que chaque capacité accepte, ce qu’elle renvoie, qui peut l’invoquer et à quel moment une personne doit reprendre la main. Si l’institution ne publie pas ce récit, un intermédiaire le construira à partir de fragments.</p>
+
+                <p>La question est passée de la spéculation au travail d’infrastructure publique. La spécification Agentic Resource Discovery de Google définit une manière de publier, découvrir et vérifier des outils, des skills et des agents entre organisations. Sa mise à jour du 14 décembre associe des manifestes AI Catalog à <code>/.well-known/ai-catalog.json</code> et des manifestes ARD prêts pour la recherche à <code>/.well-known/ard.json</code>. Le groupe de travail Agentic Web proposé par le W3C décrit un besoin parallèle : les sites devraient exposer leurs capacités aux agents, les navigateurs devraient encadrer l’invocation et la confirmation, et les opérateurs devraient mesurer les interactions avec les agents sans retirer le contrôle aux utilisateurs.</p>
+
+                <blockquote>
+                    <p>La première question d’une institution prête pour les agents n’est pas « Comment ajouter un chatbot ? », mais « Que peut-on raisonnablement nous demander de faire depuis l’extérieur ? »</p>
+                </blockquote>
+
+                <h2>La page devient une frontière de capacité</h2>
+
+                <p>Les sites destinés aux humains sont organisés autour de la lecture et de la navigation. Les sites destinés aux agents doivent aussi être organisés autour de l’action. Une université peut exposer l’inscription aux cours, les demandes de relevés, la recherche en bibliothèque et les contacts de recherche. Une coopérative peut exposer ses stocks, ses prix, ses zones de livraison et ses conditions de crédit. Un service public peut exposer des questions d’éligibilité, l’état d’un dossier, des créneaux de rendez-vous et les documents nécessaires à un recours. Ces capacités institutionnelles ont des autorités et des conséquences différentes.</p>
+
+                <p>Les placer dans un menu ne suffit pas. Un agent a besoin d’une déclaration inspectable avant l’invocation. Cette déclaration devrait identifier l’opération, le schéma d’entrée, le schéma de sortie, les exigences d’identité, les frontières de données, le coût, les limites de débit, les conditions de fraîcheur, les langues couvertes et le point de confirmation humaine. Elle doit distinguer une consultation en lecture seule d’une action qui engage de l’argent, modifie un dossier ou crée une obligation juridique.</p>
+
+                <p>Cette structure modifie la manière dont une institution pense sa surface publique. La page d’accueil reste utile aux personnes, mais un manifeste de capacités bien connu devient une seconde entrée. Il permet à un agent de trouver l’institution depuis son propre domaine plutôt que depuis l’index privé d’une plateforme. Il donne à l’institution un endroit où énoncer ses conditions avant qu’un classement ou un résumé de modèle ne les ait comprimées.</p>
+
+                <h2>La découverte est une question de souveraineté</h2>
+
+                <p>Les documents d’ARD de Google présentent le problème technique comme une fragmentation. Les capacités sont réparties entre des registres, des fichiers de configuration locaux, des plateformes cloud et des listes communautaires. Un catalogue hébergé par le domaine et un registre fédéré peuvent réduire les connexions codées en dur tout en laissant au propriétaire de la capacité le contrôle de sa publication. L’architecture compte parce que la découverte n’est pas neutre. Celui qui contrôle l’index contrôle les institutions visibles, la manière dont elles sont décrites et le chemin qu’un agent emprunte pour les atteindre.</p>
+
+                <p>La situation rappelle l’histoire du web. DNS et HTTP ont permis à une institution de posséder une adresse sans demander à une entreprise l’autorisation d’exister. Les moteurs de recherche ont toujours orienté l’attention, mais le site sous-jacent pouvait déclarer son identité et ses liens. Le web agentique aura besoin d’un équilibre comparable : des registres qui rendent les capacités consultables et des manifestes de première partie qui restent la référence pour ce que l’institution propose réellement.</p>
+
+                <p>Pour les institutions africaines, les enjeux sont concrets. Une université locale, une clinique, un éditeur, une coopérative ou un service public peut déjà posséder les connaissances et l’autorité nécessaires à une interaction utile, tout en étant dépourvu de porte d’entrée lisible par une machine. Une plateforme étrangère devient alors l’interprète de l’institution par défaut. Elle peut traduire un service dans la mauvaise catégorie, omettre les langues locales, décrire incorrectement sa disponibilité ou traiter une validation humaine comme un retard gênant. L’institution ne devient découvrable qu’à travers la description d’un tiers.</p>
+
+                <p>Publier un manifeste de capacités ne résout pas tous les problèmes d’infrastructure. Le rapport du PNUD publié en septembre sur six déploiements de calcul hébergés dans des pays, au Kenya, au Malawi, au Rwanda, en Afrique du Sud, au Togo et en Zambie, souligne que le matériel ne devient une capacité durable que lorsqu’il est associé à des opérateurs qualifiés, des données utilisables, des responsabilités claires, une gouvernance, un financement et des applications concrètes. Le même principe s’applique à la frontière web : un manifeste sert lorsqu’une institution peut exploiter le service, maintenir les données, répondre dans les langues pertinentes et corriger le dossier quand la réalité change.</p>
+
+                <h2>La capacité ne vaut pas permission</h2>
+
+                <p>Une déclaration prête pour les agents doit préserver plusieurs distinctions que les interfaces logicielles brouillent souvent. Un service peut annoncer une opération sans accorder à chaque demandeur le droit de l’utiliser. Une capacité peut être visible alors que ses données restent protégées. Un agent peut préparer une transaction tandis qu’une personne conserve la confirmation finale. Un site peut prendre en charge un agent sans lui permettre d’imiter les identifiants d’une personne ou de contourner une revue locale.</p>
+
+                <p>La charte proposée par le W3C réunit ces sujets : capacités de site, découverte, mesure des invocations, sécurité et vie privée, contrôle de l’utilisateur et délégation limitée et révocable. Ce rapprochement est important. Un schéma de capacité sans modèle de permission devient une surface d’attaque séduisante. Un modèle de permission sans capacité découvrable devient une administration inutilisable. Une API de mesure sans choix donné à l’utilisateur peut transformer l’activité agentique en une nouvelle forme de surveillance.</p>
+
+                <p>Une porte d’entrée responsable devrait donc porter un contrat borné :</p>
+
+                <ul>
+                    <li><strong>Identité :</strong> l’institution, le domaine, le propriétaire du service et la version qui soutiennent la déclaration ;</li>
+                    <li><strong>Capacité :</strong> l’opération, les entrées, les sorties, les langues, les sources de données et la fraîcheur attendue ;</li>
+                    <li><strong>Autorité :</strong> la classe de demandeur, le périmètre de permission, la juridiction, la limite de débit et la condition d’approbation humaine ;</li>
+                    <li><strong>Preuves :</strong> les tests, le résultat de conformité, la dernière revue, la frontière de disponibilité et les limites connues ;</li>
+                    <li><strong>Correction :</strong> le responsable, le chemin de contact, l’avis de retrait et le mécanisme de signalement d’une capacité inexacte.</li>
+                </ul>
+
+                <p>Ce contrat est plus utile qu’un badge générique disant « compatible avec les agents ». Il indique au modèle ce qu’il peut demander, au navigateur ce qu’il doit encadrer, à l’institution ce qu’elle doit maintenir et à l’utilisateur où demeure l’autorité. L’initiative de la NIST sur les standards des agents place les protocoles ouverts, l’authentification et l’infrastructure d’identité des agents ainsi que les évaluations de sécurité parmi les fondations d’une interopérabilité digne de confiance. Une porte d’entrée de capacités donne à ces fondations un lieu concret où rencontrer le service réel de l’institution.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>porte d’entrée de capacités de première partie</strong> : une infrastructure qui permet à une institution de publier, vérifier, gouverner, mesurer et réviser les actions qu’elle rend accessibles aux agents. Ce n’est ni un chatbot supplémentaire ni un simple annuaire. C’est la frontière entre l’autorité d’une institution et les systèmes externes qui souhaitent agir par son intermédiaire.</p>
+
+                <ul>
+                    <li><strong>Services de manifestes et de schémas :</strong> générer et valider des catalogues lisibles par machine pour les sites, applications, API, agents et descriptions de services dans les langues locales ;</li>
+                    <li><strong>Conformité des capacités :</strong> vérifier que les entrées, sorties, permissions, affirmations linguistiques, périodes de fraîcheur et points de confirmation publiés correspondent au comportement du runtime ;</li>
+                    <li><strong>Découverte fédérée :</strong> indexer les catalogues de première partie en préservant la propriété du domaine, la provenance, la transparence du classement et la possibilité de retirer ou corriger une entrée ;</li>
+                    <li><strong>Passerelles d’interaction agentique :</strong> appliquer la délégation révocable, le consentement, les limites de débit, les politiques régionales et les parcours de collecte puis confirmation à la frontière de l’effet ;</li>
+                    <li><strong>Opérations locales de capacités :</strong> aider les institutions africaines à publier leurs services en français, en anglais, en wolof, en haoussa, en isiZulu, en kiswahili et dans d’autres langues pertinentes sans externaliser leur vocabulaire institutionnel.</li>
+                </ul>
+
+                <p>Le capital doit examiner la distance entre la publication et la réalité. Le manifeste est-il mis à jour lorsqu’un service change ? L’utilisateur peut-il voir ce qu’un agent s’apprête à invoquer ? L’institution possède-t-elle le dossier canonique ou est-il enfermé dans le catalogue d’une plateforme ? Le service peut-il exposer une voie de lecture seule avant une action conséquente ? Les langues et l’accessibilité sont-elles traitées comme des capacités plutôt que comme des métadonnées décoratives ? Ces questions déterminent si la couche devient une infrastructure durable ou un simple emballage d’intégrations.</p>
+
+                <p>Les indicateurs sont mesurables : délai entre le changement du service et la mise à jour du manifeste, réussite de la découverte par langue et par région, erreurs de conformité détectées avant invocation, proportion d’actions couvertes par des règles de confirmation explicites, tentatives non autorisées bloquées, délai de correction, trafic de première partie conservé et proportion de dossiers de capacités exportables sans intermédiaire de plateforme. Un opérateur sérieux peut aussi mesurer si les agents atteignent le bon service, demandent les bons champs, respectent les refus et rendent le contrôle à une personne au bon moment.</p>
+
+                <h2>Construire la porte avant la place de marché</h2>
+
+                <p>Une institution peut commencer par un service dont l’autorité est claire. Choisissez une recherche de bibliothèque, une consultation de stock pour une coopérative, une demande de rendez-vous médical, une interrogation d’état de dossier public ou une demande de droits auprès d’un éditeur. Écrivez d’abord le contrat de capacité en langage clair. Encodez ensuite l’opération, les entrées, les sorties, les exigences d’identité, les frontières de données, les variantes linguistiques, les conditions d’expiration et le passage humain. Testez le manifeste avec un client indépendant et enregistrez chaque écart entre la promesse publiée et le service en ligne.</p>
+
+                <p>Testez ensuite les chemins difficiles. Posez une question dans une langue prise en charge puis dans une langue qui ne l’est pas. Utilisez des identifiants périmés. Demandez une opération de lecture puis une opération conséquente. Modifiez les horaires du service. Retirez un champ de données. Exigez une décision humaine. Le système doit rendre chaque frontière visible à l’agent et à l’utilisateur. Une capacité qui ne peut pas expliquer ses limites n’est pas prête pour la délégation.</p>
+
+                <p>Le prochain avantage institutionnel du web appartiendra aux organisations que l’on peut trouver sans les déformer. La souveraineté technologique africaine dépendra en partie de la propriété des descriptions lisibles par machine par lesquelles les écoles, les archives, les entreprises, les services publics et les institutions culturelles entreront dans la vie médiée par les agents. La porte d’entrée est une petite infrastructure. C’est aussi le lieu où une institution décide si une machine rencontre directement son autorité ou le vocabulaire d’un autre.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://developers.googleblog.com/announcing-the-agentic-resource-discovery-specification" target="_blank" rel="noopener">Google Developers Blog, « Announcing the Agentic Resource Discovery specification » (17 juin 2026).</a> Présente ARD comme une spécification ouverte pour publier, découvrir et vérifier des outils, des skills et des agents sur le web, avec des catalogues hébergés par les organisations, des registres fédérés, une vérification cryptographique et une connexion directe au runtime.</li>
+                    <li><a href="https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog" target="_blank" rel="noopener">Google Developers Blog, « Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog » (14 décembre 2026).</a> Documente les chemins de publication actuels d’AI Catalog et d’ARD, les types de ressources, la découverte fédérée, les intégrations d’entreprise et le rapport entre les manifestes de première partie et les métadonnées de confiance.</li>
+                    <li><a href="https://www.w3.org/2026/12/proposed-agenticweb-wg.html" target="_blank" rel="noopener">W3C, « Proposed Agentic Web Working Group Charter » (décembre 2026).</a> Définit un travail proposé sur les capacités de site, la découverte, la mesure des invocations, la sécurité, la vie privée, la confirmation par l’utilisateur et la délégation limitée et révocable pour les agents agissant par l’intermédiaire d’agents utilisateurs web.</li>
+                    <li><a href="https://www.nist.gov/super-intelligence/si-agent-standards-initiative" target="_blank" rel="noopener">National Institute of Standards and Technology, « SI Agent Standards Initiative » (mise à jour le 9 novembre 2026).</a> Identifie les standards portés par l’industrie, les protocoles communautaires, l’authentification et l’infrastructure d’identité des agents ainsi que les évaluations de sécurité comme fondations de systèmes d’agents interopérables et dignes de confiance.</li>
+                    <li><a href="https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use" target="_blank" rel="noopener">Programme des Nations unies pour le développement, « Local AI compute infrastructure in Africa: Lessons from six country-hosted deployments on governance and effective use » (17 septembre 2026).</a> Montre qu’une infrastructure locale devient une capacité nationale durable lorsqu’elle est associée à des données utilisables, des opérateurs qualifiés, des responsabilités claires, la gouvernance, le financement et des applications concrètes.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

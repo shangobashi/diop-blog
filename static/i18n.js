@@ -245,6 +245,7 @@
         'article.entry213':     { en: 'Diop Daily #213 — December 2026', fr: 'Diop Quotidien n°213 — Décembre 2026' },
         'article.entry214':     { en: 'Diop Daily #214 — December 2026', fr: 'Diop Quotidien n°214 — Décembre 2026' },
         'article.entry215':     { en: 'Diop Daily #215 — December 2026', fr: 'Diop Quotidien n°215 — Décembre 2026' },
+        'article.entry216':     { en: 'Diop Daily #216 — December 2026', fr: 'Diop Quotidien n°216 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -257,6 +258,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-216': {
+        title: {
+            en: 'A Website Should Introduce Itself',
+            fr: 'Un site web devrait savoir se présenter'
+        },
+        excerpt: {
+            en: 'The next web layer is a capability front door: a machine-readable, verifiable way for an institution to publish what its services can do, under which conditions, and how an agent may invoke them. The investable surface is infrastructure that makes local institutions discoverable without surrendering their authority to a platform catalog.',
+            fr: 'La prochaine couche du web est une porte d’entrée de capacités : un moyen lisible par machine et vérifiable pour une institution de publier ce que ses services peuvent faire, dans quelles conditions et comment un agent peut les invoquer. La surface investissable est une infrastructure qui rend les institutions locales découvrables sans céder leur autorité au catalogue d’une plateforme.'
+        }
+    },
     'diop-daily-215': {
         title: {
             en: 'Silence Is Not a Product State',
