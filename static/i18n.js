@@ -246,6 +246,7 @@
         'article.entry214':     { en: 'Diop Daily #214 — December 2026', fr: 'Diop Quotidien n°214 — Décembre 2026' },
         'article.entry215':     { en: 'Diop Daily #215 — December 2026', fr: 'Diop Quotidien n°215 — Décembre 2026' },
         'article.entry216':     { en: 'Diop Daily #216 — December 2026', fr: 'Diop Quotidien n°216 — Décembre 2026' },
+        'article.entry217':     { en: 'Diop Daily #217 — December 2026', fr: 'Diop Quotidien n°217 — Décembre 2026' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -258,6 +259,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-217': {
+        title: {
+            en: 'The Capacity to Build It Again',
+            fr: 'La capacité de reconstruire'
+        },
+        excerpt: {
+            en: 'The scarce African AI asset is the institutional skill to design, cool, operate, share, and rebuild compute so a second installation is cheaper and more local than the first. The investable layer is operator reproduction: runbooks, facility engineering, regional machine-time, and knowledge that remains when an engineer leaves.',
+            fr: 'L’actif rare de l’IA africaine est la compétence institutionnelle pour concevoir, refroidir, exploiter, partager et reconstruire le calcul, afin qu’une seconde installation soit moins chère et plus locale que la première. La couche investissable est la reproduction des opérateurs : manuels, ingénierie des salles, temps-machine régional et savoir qui demeure quand un ingénieur part.'
+        }
+    },
     'diop-daily-216': {
         title: {
             en: 'A Website Should Introduce Itself',
