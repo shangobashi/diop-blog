@@ -247,6 +247,7 @@
         'article.entry215':     { en: 'Diop Daily #215 — December 2026', fr: 'Diop Quotidien n°215 — Décembre 2026' },
         'article.entry216':     { en: 'Diop Daily #216 — December 2026', fr: 'Diop Quotidien n°216 — Décembre 2026' },
         'article.entry217':     { en: 'Diop Daily #217 — December 2026', fr: 'Diop Quotidien n°217 — Décembre 2026' },
+        'article.entry218':     { en: 'Diop Daily #218 — January 2027', fr: 'Diop Quotidien n°218 — Janvier 2027' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -259,6 +260,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-218': {
+        title: {
+            en: 'The Dataset Needs a Trustee',
+            fr: 'Le jeu de données a besoin d’un dépositaire'
+        },
+        excerpt: {
+            en: 'African language data becomes sovereign when an institution can negotiate rights, govern access, return value to contributors, and keep local authority inside the corpus. The investable layer is data-trust infrastructure.',
+            fr: 'Les données linguistiques africaines deviennent souveraines lorsqu’une institution peut négocier les droits, gouverner l’accès, rendre la valeur aux contributeurs et maintenir l’autorité locale dans le corpus. La couche investissable est l’infrastructure de data trust.'
+        }
+    },
     'diop-daily-217': {
         title: {
             en: 'The Capacity to Build It Again',

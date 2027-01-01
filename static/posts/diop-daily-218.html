@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>The Dataset Needs a Trustee — Diop Research</title>
+    <meta name="description" content="African language data becomes sovereign when an institution can negotiate rights, govern access, return value to contributors, and keep local authority inside the corpus. The investable layer is data-trust infrastructure."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="5.64" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry218">Diop Daily #218 — January 2027</div>
+                <div class="article__meta-line">
+                    <time>January 1, 2027</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>data trusts · African languages · rights infrastructure</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">The Dataset Needs a Trustee</h1>
+
+                <p><em>Field note, 1 January 2027.</em> A language dataset is often described as a collection of files. That description hides the institution required to make the collection usable. Someone must determine who may contribute, which permissions are valid, how access is approved, what a model may be released under, how contributors benefit, and who can stop a use that violates the agreement. The dataset needs an accountable trustee.</p>
+
+                <p>A December 17 World Bank report from Malawi makes the point concrete. Through the Development Data Partnership, a pilot Language Data Trust grew the licensed Chichewa audio available for AI research from tens of hours to more than 13,000. The project used a standard master data licence, signed agreements with 17 content providers, opened early access to two developers, and required models trained on the corpus to be released openly under stated terms. The next phase is designed to move toward a locally run trust with commercial terms that keep data revenue in Malawi and reward content owners.</p>
+
+                <p>The important achievement is institutional, not merely numerical. The pilot reduced dozens of separate negotiations to a common legal, technical, and governance framework. It created a controlled route from local archives and media content to model development while keeping the conditions of access visible. A language corpus became a governed public-interest asset.</p>
+
+                <blockquote>
+                    <p>Data becomes capability when the people who make it available can still govern what it becomes.</p>
+                </blockquote>
+
+                <h2>Open is not the same as governed</h2>
+
+                <p>AI policy often compresses several different arrangements into the word “open.” A dataset can be publicly downloadable, available to approved researchers, licensed for non-commercial work, released under a reciprocal model condition, or offered commercially to specific users. These arrangements have different consequences for contributors, institutions, developers, and the public.</p>
+
+                <p>Availability answers one question: can a person obtain the material? Governance answers a larger set:</p>
+
+                <ul>
+                    <li>Who has the authority to grant access?</li>
+                    <li>What did each contributor agree to, and for which purpose?</li>
+                    <li>Can a researcher train a model, redistribute the source, publish weights, or commercialize a service?</li>
+                    <li>What obligations travel into the trained model and its derivatives?</li>
+                    <li>How can a contributor correct, withdraw, or challenge a record?</li>
+                    <li>Who receives payment, credit, capacity, or another form of return when the corpus creates value?</li>
+                </ul>
+
+                <p>A download link cannot carry this whole structure. A data trust can. The trustee turns permission into an operating system while keeping research moving: a stable agreement, a catalog, an access process, a record of use, a route for correction, and an accountable answer when the terms are disputed.</p>
+
+                <h2>The Malawi model is a market design problem</h2>
+
+                <p>The World Bank’s Chichewa pilot is useful because it names the transaction costs that usually remain invisible. A low-resource language corpus may be spread across broadcasters, public bodies, universities, archives, community organizations, and individual rights holders. Each party may have a different contract, different metadata, different understanding of model training, and different ability to negotiate with an international developer. The data exists, but the market cannot clear.</p>
+
+                <p>A standardized master licence does not erase those differences. It gives them a shared legal and technical frame. The trust can record which provider contributed what, which uses are permitted, which users are approved, what model-release conditions apply, and where the revenue should go. It also makes the corpus legible to developers who would otherwise spend their scarce time negotiating access instead of building a useful system.</p>
+
+                <p>The arrangement creates a more serious kind of openness. Researchers can receive access under non-commercial terms and release models, training code, and evaluation materials under a permissive licence. The source recordings remain controlled. This separates public benefit from unrestricted redistribution. It also lets a community decide that a language resource should support a health hotline or basic-phone education before it becomes a raw input for any commercial system.</p>
+
+                <p>The model still has an unresolved next step. The commercial terms are being developed, and the trust must prove that local rights holders will receive more than recognition after the value has moved elsewhere. That uncertainty should be stated plainly. The pilot demonstrates a mechanism for creating a corpus and governing research access; it does not yet prove the economics of a mature local data market.</p>
+
+                <h2>Provenance is the trustee’s evidence</h2>
+
+                <p>The technical layer must make the agreement inspectable. GSMA’s Telco Common Corpus describes more than ten billion tokens of open, licence-verified telecom data and argues that a foundation whose right to use each document can be proved is a different category of asset. The relevant lesson for African language data is direct: provenance is part of the product that a developer, regulator, or buyer is acquiring.</p>
+
+                <p>The C2PA guidance on synthetic and non-synthetic content extends the same logic to training and generation. Its model can attach ingredient relationships, prompts, reference assets, inference parameters, and training-data references to a machine-readable manifest. A corpus trust needs an equivalent discipline at the collection boundary. Each item should carry enough information to answer where it came from, who authorized its use, what purpose the authorization covers, when the record was reviewed, and which restrictions apply to a derived model.</p>
+
+                <p>This does not require every contributor to understand a cryptographic manifest. The trust can provide a human-readable explanation in the relevant language and a machine-readable record for approved systems. It can expose the public fields while protecting sensitive information. The important point is that the legal and technical record must agree. A model developer should not be able to claim “licensed data” from a corpus whose catalogue cannot identify the licence, the scope, or the responsible institution.</p>
+
+                <p>The U.S. Copyright Office’s economic research volume describes the pressure behind this architecture. As access to training materials becomes more constrained, developers have incentives to negotiate with large, easy-to-license collections. Those collections may be simpler to acquire while representing a narrow part of society. A data trust changes the bargaining unit. It can aggregate dispersed rights holders without requiring each one to negotiate alone, and it can keep the provenance of the collection visible enough for a buyer to assess what the corpus represents.</p>
+
+                <h2>African language data is an institutional asset</h2>
+
+                <p>For African languages, the question concerns both the acquisition of recordings and text and the authority to define the corpus. A language is carried by speakers, families, broadcasters, schools, religious communities, artists, public agencies, and researchers. A dataset can contain valuable speech while still misrepresenting the social world from which that speech came. Metadata, consent, dialect coverage, speaker compensation, and community review are part of the resource’s quality.</p>
+
+                <p>The trustee model gives those elements a place in the institution. A Chichewa trust can distinguish radio recordings from consent-based interviews, public announcements from private speech, and national coverage from a small regional sample. A Wolof or Kiswahili trust can define which categories matter to its contributors before a global model taxonomy flattens them. A corpus can remain available for research while a community retains a say over commercial use, sensitive domains, and the public claims made about its language.</p>
+
+                <p>This is intellectual sovereignty expressed through contract and infrastructure. Control does not require isolation from global models. It requires the ability to set the terms of participation, to inspect the uses made possible by the corpus, and to receive a fair return when local knowledge creates external value.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is <strong>data-trust infrastructure</strong>: a legal, technical, and governance layer that turns dispersed language and cultural data into a controlled, auditable, beneficially shared resource. It sits between rights holders, archives, researchers, model developers, public services, and commercial buyers.</p>
+
+                <ul>
+                    <li><strong>Trust formation:</strong> standard master licences, contributor onboarding, consent records, representation rules, and governance bodies that can make decisions on behalf of a defined collection;</li>
+                    <li><strong>Rights and provenance catalogs:</strong> item-level metadata showing source, permission, purpose, jurisdiction, language, review status, and the conditions that attach to derived models;</li>
+                    <li><strong>Controlled access infrastructure:</strong> application review, credentialing, environment controls, usage logs, data minimization, and technical paths that keep restricted material from becoming an uncontrolled download;</li>
+                    <li><strong>Benefit-sharing rails:</strong> payment, attribution, capacity-building, local procurement, and reporting systems that return value to the people and institutions that make the corpus possible;</li>
+                    <li><strong>Model-release compliance:</strong> checks that verify whether a developer respected open-release, non-commercial, deletion, evaluation, and derivative-use terms before a model or service is approved;</li>
+                    <li><strong>Local trust operations:</strong> institutions that can operate the system in the language, legal environment, and public-service context of the community represented in the data.</li>
+                </ul>
+
+                <p>Underwriting should focus on the cost of unmanaged access. How long does it take to assemble a legally defensible corpus? What share of records have named rights holders and machine-readable permissions? How many approved users can be audited? How quickly can a trust pause an unsafe use? What proportion of revenue or capacity returns locally? Can a developer explain which language communities and source categories shaped the model?</p>
+
+                <p>The operating metrics are concrete: provider agreements completed per month, time from contribution to approved access, percentage of items with complete provenance, permission-decision latency, model-release compliance, local revenue share, contributor retention, dispute-resolution time, dialect and demographic coverage, and the number of public-interest services supported without exposing the underlying recordings. These measures tell an investor whether the trust is building a market institution or merely assembling another dataset.</p>
+
+                <h2>Build the trustee before the model</h2>
+
+                <p>A language institution can start with one defined collection and one public-interest use. Name the rights holders. Write the permitted purposes in plain language. Separate research access from commercial access. Record the dialect, speaker, source, consent, and retention conditions that can be disclosed. Establish who can approve an application and who can suspend it. Then test the full path with a developer who did not participate in the collection.</p>
+
+                <p>Apply pressure after the first approved use. Ask for a new purpose. Request a sensitive subset. Attempt to redistribute the source. Publish a model without the required release materials. Correct a speaker record. Withdraw one provider’s contribution. The trust should preserve the legitimate work, stop the invalid use, show which decisions were made, and explain what changes for every affected model or service.</p>
+
+                <p>The future of African AI will be shaped by who controls the institutions that convert local knowledge into machine capability. A language dataset can become another extracted resource, or it can become a governed commons whose terms, benefits, and corrections remain visible. The difference is the trustee.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-" target="_blank" rel="noopener">World Bank, “Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi” (17 December 2026).</a> Describes the Language Data Trust, 17 content-provider agreements, more than 13,000 hours of licensed Chichewa audio, early access for two developers, open-release conditions, and the plan for a locally run trust with commercial terms.</li>
+                    <li><a href="https://gsma.com/newsroom/article/telco-common-corpus-the-largest-open-verified-data-commons-for-telecom-ai" target="_blank" rel="noopener">GSMA, “Telco Common Corpus: The largest open, verified data commons for telecom AI” (25 June 2026).</a> Presents more than ten billion tokens of open, licence-verified telecom data and links provable right-to-use records to procurement and legal confidence.</li>
+                    <li><a href="https://c2pa.org/wp-content/uploads/sites/33/2026/07/Use-of-Content-Credentials-to-Identify-Synthetic-and-Non-Synthetic-Content.pdf" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, “Use of Content Credentials to Identify Synthetic and Non-Synthetic Content” (version 1.0, 30 July 2026).</a> Describes machine-readable provenance, ingredient relationships, prompts, reference assets, inference parameters, and training-data references.</li>
+                    <li><a href="https://copyright.gov/economic-research/economic-implications-of-ai/Identifying-the-Economic-Implications-of-Artificial-Intelligence-for-Copyright-Policy-FINAL.pdf" target="_blank" rel="noopener">U.S. Copyright Office, “Identifying the Economic Implications of Artificial Intelligence for Copyright Policy” (February 2025).</a> Examines access to training data, licensing transaction costs, incentives to use large easy-to-license collections, and the economic effects of controlling copyrighted materials in training.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le jeu de données a besoin d’un dépositaire</h1>
+
+                <p><em>Note de terrain, 1er janvier 2027.</em> On décrit souvent un jeu de données linguistiques comme une collection de fichiers. Cette description dissimule l’institution nécessaire pour rendre la collection utilisable. Quelqu’un doit déterminer qui peut contribuer, quelles permissions sont valides, comment l’accès est approuvé, sous quelles conditions un modèle peut être diffusé, comment les contributeurs bénéficient de la valeur créée et qui peut interrompre un usage contraire à l’accord. Le jeu de données a besoin d’un dépositaire responsable.</p>
+
+                <p>Un rapport de la Banque mondiale publié le 17 décembre au sujet du Malawi rend cette idée concrète. Par l’intermédiaire du Development Data Partnership, un projet pilote de Language Data Trust a fait passer l’audio chichewa sous licence disponible pour la recherche en IA de quelques dizaines d’heures à plus de 13 000. Le projet a utilisé une licence principale standardisée, signé des accords avec 17 fournisseurs de contenu, ouvert un accès précoce à deux développeurs et exigé que les modèles entraînés sur le corpus soient diffusés ouvertement selon des conditions définies. La prochaine phase doit conduire vers un trust géré localement, avec des conditions commerciales qui maintiennent les revenus des données au Malawi et rémunèrent les titulaires de droits.</p>
+
+                <p>La réalisation importante est institutionnelle, et pas seulement numérique. Le projet pilote a réduit des dizaines de négociations séparées à un cadre juridique, technique et de gouvernance commun. Il a créé un chemin contrôlé entre les archives locales, les contenus médiatiques et le développement de modèles tout en gardant visibles les conditions d’accès. Un corpus linguistique est devenu un actif gouverné d’intérêt public.</p>
+
+                <blockquote>
+                    <p>La donnée devient une capacité lorsque ceux qui la rendent disponible peuvent encore gouverner ce qu’elle devient.</p>
+                </blockquote>
+
+                <h2>Ouvert ne signifie pas gouverné</h2>
+
+                <p>La politique de l’IA rassemble souvent plusieurs arrangements sous le mot « ouvert ». Un jeu de données peut être téléchargeable publiquement, accessible à des chercheurs approuvés, sous licence pour un usage non commercial, diffusé avec une condition de réciprocité sur le modèle ou proposé commercialement à certains utilisateurs. Ces arrangements ont des conséquences différentes pour les contributeurs, les institutions, les développeurs et le public.</p>
+
+                <p>La disponibilité répond à une question : une personne peut-elle obtenir le matériau ? La gouvernance en pose plusieurs autres :</p>
+
+                <ul>
+                    <li>Qui a l’autorité pour accorder l’accès ?</li>
+                    <li>À quoi chaque contributeur a-t-il consenti, et pour quelle finalité ?</li>
+                    <li>Un chercheur peut-il entraîner un modèle, redistribuer la source, publier les poids ou commercialiser un service ?</li>
+                    <li>Quelles obligations suivent le modèle entraîné et ses dérivés ?</li>
+                    <li>Comment un contributeur peut-il corriger, retirer ou contester un dossier ?</li>
+                    <li>Qui reçoit un paiement, un crédit, une capacité ou une autre forme de retour lorsque le corpus crée de la valeur ?</li>
+                </ul>
+
+                <p>Un lien de téléchargement ne peut pas porter toute cette structure. Un data trust le peut. Le dépositaire transforme la permission en système d’exploitation tout en laissant la recherche avancer : un accord stable, un catalogue, une procédure d’accès, un relevé des usages, un chemin de correction et une réponse responsable lorsque les conditions sont contestées.</p>
+
+                <h2>Le modèle malawite est un problème de conception de marché</h2>
+
+                <p>Le projet pilote chichewa de la Banque mondiale est utile parce qu’il nomme les coûts de transaction qui restent habituellement invisibles. Un corpus de langue peu dotée peut être réparti entre des diffuseurs, des organismes publics, des universités, des archives, des organisations communautaires et des titulaires de droits individuels. Chaque partie peut avoir un contrat différent, des métadonnées différentes, une compréhension différente de l’entraînement des modèles et une capacité différente à négocier avec un développeur international. La donnée existe, mais le marché ne peut pas se conclure.</p>
+
+                <p>Une licence principale standardisée n’efface pas ces différences. Elle leur donne un cadre juridique et technique commun. Le trust peut enregistrer le fournisseur de chaque contribution, les usages autorisés, les utilisateurs approuvés, les conditions de diffusion du modèle et la destination des revenus. Il rend aussi le corpus lisible par des développeurs qui consacreraient autrement leur temps rare à négocier l’accès au lieu de construire un système utile.</p>
+
+                <p>L’arrangement crée une forme d’ouverture plus sérieuse. Les chercheurs peuvent obtenir un accès non commercial et publier les modèles, le code d’entraînement et les matériaux d’évaluation sous une licence permissive. Les enregistrements sources restent contrôlés. Cette séparation lie le bénéfice public à la redistribution maîtrisée. Elle permet aussi à une communauté de décider qu’une ressource linguistique doit d’abord soutenir une ligne téléphonique de santé ou un enseignement accessible par téléphone basique avant de devenir une entrée brute pour n’importe quel système commercial.</p>
+
+                <p>Le modèle conserve une étape non résolue. Les conditions commerciales sont en cours d’élaboration, et le trust devra prouver que les titulaires de droits locaux recevront davantage qu’une reconnaissance lorsque la valeur sera partie ailleurs. Cette incertitude doit être dite clairement. Le projet pilote démontre un mécanisme de création de corpus et de gouvernance de la recherche ; il ne prouve pas encore l’économie d’un marché local de données arrivé à maturité.</p>
+
+                <h2>La provenance est la preuve du dépositaire</h2>
+
+                <p>La couche technique doit rendre l’accord inspectable. Le Telco Common Corpus de la GSMA décrit plus de dix milliards de tokens de données télécoms ouvertes et vérifiées par licence, et soutient qu’une fondation dont le droit d’utiliser chaque document peut être démontré constitue une catégorie d’actif différente. La leçon pour les données linguistiques africaines est directe : la provenance fait partie du produit qu’un développeur, un régulateur ou un acheteur acquiert.</p>
+
+                <p>Le guide de la C2PA sur les contenus synthétiques et non synthétiques étend cette logique à l’entraînement et à la génération. Son modèle peut rattacher à un manifeste lisible par machine les relations entre ingrédients, les prompts, les actifs de référence, les paramètres d’inférence et les références aux données d’entraînement. Un trust de corpus a besoin d’une discipline équivalente à la frontière de la collecte. Chaque élément devrait porter assez d’information pour répondre à la question de son origine, de l’autorisation donnée, de la finalité couverte, de la date de révision et des restrictions qui s’appliquent à un modèle dérivé.</p>
+
+                <p>Cela n’exige pas que chaque contributeur comprenne un manifeste cryptographique. Le trust peut fournir une explication lisible par humain dans la langue pertinente et un dossier lisible par machine pour les systèmes approuvés. Il peut exposer les champs publics tout en protégeant les informations sensibles. Le point essentiel est l’accord entre le dossier juridique et le dossier technique. Un développeur ne devrait pas pouvoir revendiquer des « données sous licence » dans un corpus dont le catalogue ne peut identifier ni la licence, ni son périmètre, ni l’institution responsable.</p>
+
+                <p>Le volume de recherche économique du Copyright Office des États-Unis décrit la pression qui rend cette architecture nécessaire. Lorsque l’accès aux matériaux d’entraînement devient plus contraint, les développeurs ont intérêt à négocier avec de grandes collections faciles à licencier. Ces collections peuvent être simples à acquérir tout en représentant une partie étroite de la société. Un data trust change l’unité de négociation. Il peut agréger des titulaires de droits dispersés sans obliger chacun à négocier seul et garder la provenance de la collection suffisamment visible pour qu’un acheteur évalue ce que le corpus représente.</p>
+
+                <h2>Les données linguistiques africaines sont un actif institutionnel</h2>
+
+                <p>Pour les langues africaines, la question porte à la fois sur l’obtention de textes et d’enregistrements et sur l’autorité qui définit le corpus. Une langue est portée par des locuteurs, des familles, des diffuseurs, des écoles, des communautés religieuses, des artistes, des administrations et des chercheurs. Un jeu de données peut contenir une parole précieuse tout en représentant mal le monde social dont cette parole est issue. Les métadonnées, le consentement, la couverture dialectale, la rémunération des locuteurs et la revue communautaire font partie de la qualité de la ressource.</p>
+
+                <p>Le modèle du dépositaire donne une place à ces éléments dans l’institution. Un trust chichewa peut distinguer des enregistrements radio d’entretiens consentis, des annonces publiques de paroles privées et une couverture nationale d’un petit échantillon régional. Un trust wolof ou kiswahili peut définir les catégories qui comptent pour ses contributeurs avant qu’une taxonomie de modèle mondiale ne les aplatisse. Un corpus peut rester disponible pour la recherche tandis qu’une communauté conserve un droit de regard sur l’usage commercial, les domaines sensibles et les affirmations publiques faites sur sa langue.</p>
+
+                <p>C’est la souveraineté intellectuelle exprimée par le contrat et l’infrastructure. Le contrôle n’exige pas l’isolement vis-à-vis des modèles mondiaux. Il exige la capacité de fixer les conditions de participation, d’inspecter les usages rendus possibles par le corpus et de recevoir un retour équitable lorsque le savoir local crée une valeur extérieure.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est une <strong>infrastructure de data trust</strong> : une couche juridique, technique et de gouvernance qui transforme des données linguistiques et culturelles dispersées en ressource contrôlée, auditable et partagée avec bénéfice. Elle se situe entre les titulaires de droits, les archives, les chercheurs, les développeurs de modèles, les services publics et les acheteurs commerciaux.</p>
+
+                <ul>
+                    <li><strong>Formation du trust :</strong> licences principales standardisées, intégration des contributeurs, dossiers de consentement, règles de représentation et organes de gouvernance capables de décider pour une collection définie ;</li>
+                    <li><strong>Catalogues de droits et de provenance :</strong> métadonnées par élément indiquant la source, la permission, la finalité, la juridiction, la langue, l’état de revue et les conditions attachées aux modèles dérivés ;</li>
+                    <li><strong>Infrastructure d’accès contrôlé :</strong> examen des demandes, authentification, contrôles d’environnement, journaux d’usage, minimisation des données et chemins techniques qui empêchent le matériau restreint de devenir un téléchargement sans contrôle ;</li>
+                    <li><strong>Rails de partage des bénéfices :</strong> systèmes de paiement, d’attribution, de renforcement de capacité, d’achat local et de reporting qui rendent la valeur aux personnes et institutions qui rendent le corpus possible ;</li>
+                    <li><strong>Conformité de diffusion des modèles :</strong> contrôles vérifiant qu’un développeur respecte les conditions de diffusion ouverte, d’usage non commercial, de suppression, d’évaluation et d’usage dérivé avant l’approbation d’un modèle ou d’un service ;</li>
+                    <li><strong>Opérations locales du trust :</strong> institutions capables de faire fonctionner le système dans la langue, l’environnement juridique et le contexte de service public de la communauté représentée.</li>
+                </ul>
+
+                <p>La souscription doit se concentrer sur le coût d’un accès non gouverné. Combien de temps faut-il pour assembler un corpus juridiquement défendable ? Quelle part des dossiers possède des titulaires de droits nommés et des permissions lisibles par machine ? Combien d’utilisateurs approuvés peuvent être audités ? À quelle vitesse un trust peut-il suspendre un usage dangereux ? Quelle part des revenus ou de la capacité revient localement ? Un développeur peut-il expliquer quelles communautés linguistiques et quelles catégories de sources ont façonné le modèle ?</p>
+
+                <p>Les indicateurs opérationnels sont concrets : accords de fournisseurs conclus par mois, délai entre la contribution et l’accès approuvé, pourcentage d’éléments dont la provenance est complète, latence des décisions de permission, conformité de diffusion des modèles, part des revenus revenant localement, rétention des contributeurs, délai de résolution des litiges, couverture des dialectes et des profils démographiques, et nombre de services d’intérêt public soutenus sans exposer les enregistrements sous-jacents. Ces chiffres disent à un investisseur si le trust construit une institution de marché ou assemble simplement un autre jeu de données.</p>
+
+                <h2>Construire le dépositaire avant le modèle</h2>
+
+                <p>Une institution linguistique peut commencer par une collection définie et un usage d’intérêt public. Nommez les titulaires de droits. Rédigez les finalités autorisées en langage clair. Séparez l’accès à la recherche de l’accès commercial. Enregistrez la langue, le dialecte, le locuteur, la source, le consentement et les conditions de conservation qui peuvent être divulgués. Établissez qui peut approuver une demande et qui peut la suspendre. Testez ensuite le parcours complet avec un développeur qui n’a pas participé à la collecte.</p>
+
+                <p>Faites pression après le premier usage approuvé. Demandez une nouvelle finalité. Sollicitez un sous-ensemble sensible. Tentez de redistribuer la source. Publiez un modèle sans les éléments de diffusion requis. Corrigez le dossier d’un locuteur. Retirez la contribution d’un fournisseur. Le trust doit préserver le travail légitime, arrêter l’usage invalide, montrer quelles décisions ont été prises et expliquer ce qui change pour chaque modèle ou service concerné.</p>
+
+                <p>L’avenir de l’IA africaine dépendra de ceux qui contrôlent les institutions transformant le savoir local en capacité machine. Un jeu de données linguistiques peut devenir une ressource extraite de plus, ou un commun gouverné dont les conditions, les bénéfices et les corrections restent visibles. La différence est le dépositaire.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-" target="_blank" rel="noopener">Banque mondiale, « Teaching AI Chichewa: how a language data trust unlocked 13,000 hours of audio data in Malawi » (17 décembre 2026).</a> Décrit le Language Data Trust, 17 accords avec des fournisseurs de contenu, plus de 13 000 heures d’audio chichewa sous licence, l’accès précoce de deux développeurs, les conditions de diffusion ouverte et le projet d’un trust local à conditions commerciales.</li>
+                    <li><a href="https://gsma.com/newsroom/article/telco-common-corpus-the-largest-open-verified-data-commons-for-telecom-ai" target="_blank" rel="noopener">GSMA, « Telco Common Corpus: The largest open, verified data commons for telecom AI » (25 juin 2026).</a> Présente plus de dix milliards de tokens de données télécoms ouvertes et vérifiées par licence, et relie le droit d’usage démontrable à la confiance dans les achats et les procédures juridiques.</li>
+                    <li><a href="https://c2pa.org/wp-content/uploads/sites/33/2026/07/Use-of-Content-Credentials-to-Identify-Synthetic-and-Non-Synthetic-Content.pdf" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity, « Use of Content Credentials to Identify Synthetic and Non-Synthetic Content » (version 1.0, 30 juillet 2026).</a> Décrit la provenance lisible par machine, les relations entre ingrédients, les prompts, les actifs de référence, les paramètres d’inférence et les références aux données d’entraînement.</li>
+                    <li><a href="https://copyright.gov/economic-research/economic-implications-of-ai/Identifying-the-Economic-Implications-of-Artificial-Intelligence-for-Copyright-Policy-FINAL.pdf" target="_blank" rel="noopener">U.S. Copyright Office, « Identifying the Economic Implications of Artificial Intelligence for Copyright Policy » (février 2025).</a> Examine l’accès aux données d’entraînement, les coûts de transaction liés aux licences, les incitations à utiliser de grandes collections faciles à licencier et les effets économiques du contrôle des matériaux protégés dans l’entraînement.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>
