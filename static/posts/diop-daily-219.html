@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Mandate Before Money — Diop Research</title>
+    <meta name="description" content="Agentic commerce will need a portable proof of who authorized an action, which agent acted, what it could spend, and why the payment was accepted. The investable layer is the mandate and evidence rail beneath machine-mediated commerce."/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7a285'/><text x='16' y='22' text-anchor='middle' fill='%23141210' font-family='sans-serif' font-size='18' font-weight='bold'>D</text></svg>"/>
+    <link rel="stylesheet" href="../site.css"/>
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-orb" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav__brand">
+            <img src="https://issalabs.xyz/assets/logo-nav.png" alt="ISSA LABS" class="nav__logo" loading="eager"/>
+        </a>
+        <div class="nav__links">
+            <a href="../index.html" class="nav__link" data-i18n="nav.journal">Journal</a>
+            <a href="https://issalabs.xyz" class="nav__link" target="_blank" rel="noopener"><span data-i18n="nav.labs">Labs</span><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left:4px;vertical-align:1px;flex-shrink:0"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="nav__link nav__link--coming" title="Coming soon"><span data-i18n="nav.brain">Brain</span></a>
+            <span id="lang-toggle-container"></span>
+            <button id="theme-toggle" class="nav__theme-btn" data-i18n-attr="aria-label|theme.toggle" aria-label="Toggle theme">
+                <span class="theme-icon theme--sun" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="5.64" x2="19.79" y2="4.22"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></span>
+                <span class="theme-icon theme--moon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            </button>
+        </div>
+    </nav>
+
+    <article class="article">
+        <div class="article__inner">
+            <header class="article__header">
+                <div class="article__eyebrow" data-i18n="article.entry219">Diop Daily #219 — January 2027</div>
+                <div class="article__meta-line">
+                    <time>January 2, 2027</time>
+                    <span>·</span>
+                    <span data-rt="9">9 min read</span>
+                    <span>·</span>
+                    <span>agentic commerce · delegated authority · payment evidence</span>
+                </div>
+            </header>
+
+            <div class="article__body" data-lang-body="en">
+                <h1 class="article__title">Mandate Before Money</h1>
+
+                <p><em>Field note, 2 January 2027.</em> A payment has always carried more than value. It carries a claim about permission: someone had the right to move this amount, to this counterparty, for this purpose, at this time. Human commerce hid much of that claim inside a gesture, a signature, a bank relationship, or a dispute process. Agents make the hidden structure visible because a machine can initiate the action without the principal standing at the screen.</p>
+
+                <p>The emerging agentic-payment stack is therefore a question of authority before it is a question of convenience. A person or business may ask an agent to compare suppliers, renew a service, buy inventory, move treasury funds, or pay a small merchant. Each action needs a bounded answer to five questions: who is the principal, which agent acted, what was the agent allowed to do, which payment was actually made, and what evidence will remain when somebody challenges the transaction?</p>
+
+                <p>On 31 December, a speech by Brian Langrin, Governor of the Bank of Jamaica, placed this issue in the language of a regulator. He described agentic banking as a delegation problem and urged the industry to make authority machine-readable, bounded, revocable, and auditable. His phrase is a useful design rule: mandate before money.</p>
+
+                <blockquote>
+                    <p>A credential proves access. A mandate proves the boundary of the action.</p>
+                </blockquote>
+
+                <h2>Authentication leaves a gap</h2>
+
+                <p>Existing payment systems are good at answering “Who presented this credential?” Agent-mediated commerce adds a different question: “What was this software allowed to decide?” The difference is operational. An authenticated wallet may still be used for a purchase outside the user’s approved category. A valid session may carry stale instructions. A merchant may receive a payment that passed a network check while lacking the evidence needed to determine whether the agent exceeded its authority.</p>
+
+                <p>The W3C and GS1 workshop on e-commerce for humans and AI agents recorded the same pressure from merchants, payment providers, identity specialists, and standards practitioners. Its final report describes a shared pattern: a human or organizational principal, a bounded and revocable grant, and evidence of what was authorized. The workshop also notes that one purchase can bundle several legal acts, including product selection, acceptance of terms, payment, and post-purchase data use. A single green authorization response cannot carry all of those facts.</p>
+
+                <p>This changes the proper place for control. The agent may search, negotiate, and prepare a transaction. The payment executor must inspect a signed, current grant at the effect boundary. That grant should bind the agent identity, principal, counterparty, amount or budget, currency, product or category, timing, jurisdiction, and required human confirmation. The executor should reject an expired, replayed, altered, or mismatched grant before funds move.</p>
+
+                <h2>The receipt must join the scattered facts</h2>
+
+                <p>Protocols are appearing at different parts of the transaction. AP2 and related mandate systems describe delegated authority. Card networks and wallet providers handle credentials. Merchant protocols describe carts and checkout. x402 and other rails return settlement evidence. Agent identity systems identify the software or its operator. Each component can be useful while the whole transaction remains difficult to reconstruct.</p>
+
+                <p>An Internet-Draft published through the IETF on 17 December proposes an Agentic Commerce Receipt as a profile of SCITT. The draft is explicitly work in progress, so it should be read as a standards signal rather than a settled market requirement. Its design is valuable because it names the missing object: a portable record that links authorization, action, model identity, payment, and outcome; orders actions so replay and reordering can be detected; and can be verified offline with pinned issuer keys.</p>
+
+                <p>The receipt does not prove that the agent made a wise decision or that the underlying data was true. It proves what the issuer signed and preserves the relationship among the relevant artifacts. That boundary is intellectually important. Evidence of execution is different from evidence of correctness. A serious system needs both, and it should never sell one as the other.</p>
+
+                <p>For a merchant, a receipt can make a dispute legible. For a bank, it can support risk controls and redress. For an auditor, it can bind the decision to the version of the policy, model, and mandate that existed at the time. For a small business using a voice assistant to reorder stock, it can provide a record that is understandable to a human and inspectable by a payment system. The object travels across the transaction without asking every participant to trust the same platform.</p>
+
+                <h2>Open rails matter more when machines choose</h2>
+
+                <p>Agentic commerce will run through institutions with different balances of power. A closed platform could control discovery, agent identity, wallet access, payment routing, evidence, and the post-purchase relationship. That arrangement may reduce friction for one workflow while making the platform the practical judge of which agents, merchants, and payment paths are acceptable.</p>
+
+                <p>The W3C workshop report calls for many protocols to coexist on one Web, with shared foundations and publication that does not force each merchant to integrate separately with every agent ecosystem. The merchant perspective presented at that workshop adds two safeguards: token portability across processors and an evidence package preserved through the dispute window. These are governance choices expressed as technical architecture. They determine whether a merchant can change providers, retain routing choice, and defend itself when an upstream agent makes a bad selection.</p>
+
+                <p>For African commerce, the starting point is different from a blank wallet. Mobile money already functions as critical commerce infrastructure across the continent. GSMA reported that Sub-Saharan Africa accounted for $1.4 trillion in mobile-money transaction value in 2025, while merchant payments grew 42% to $155 billion. Those figures describe an existing distribution and settlement layer. They do not prove agentic adoption. They do show why the next agent-payment architecture must fit mobile-money economics, agent networks, low-value transactions, intermittent connectivity, language diversity, and meaningful redress.</p>
+
+                <p>A voice-based purchasing assistant for a market trader should be able to state the spend limit, name the supplier, pause when a price changes, and produce a receipt that a customer-support worker can read. The workflow may use a phone, a mobile-money account, a local-language interface, or a human confirmation call. The authority model must survive all of those surfaces. A platform that requires every small merchant to surrender its customer relationship or accept an imported vocabulary is building dependence into the payment rail.</p>
+
+                <h2>Where the investable surface is widening</h2>
+
+                <p>The commercial object is a <strong>mandate and evidence rail</strong>: portable infrastructure that represents delegated authority, checks it before a consequential action, records the result, and keeps the evidence usable across providers and disputes. It sits between identity, wallets, merchant systems, payment networks, regulators, and the human principal.</p>
+
+                <ul>
+                    <li><strong>Mandate issuance:</strong> tools that turn plain-language intent into bounded, signed permissions with budgets, counterparties, categories, time limits, and revocation;</li>
+                    <li><strong>Execution-time policy:</strong> independent decision points that compare the current payment with the mandate and return allow, review, or deny before settlement;</li>
+                    <li><strong>Portable receipts:</strong> standards and services that join agent identity, principal, authorization, cart, payment, model, and outcome into an evidence bundle;</li>
+                    <li><strong>Dispute and redress infrastructure:</strong> human-readable records, liability routing, rapid revocation, freeze and clawback procedures, and support for small merchants;</li>
+                    <li><strong>Regional payment adapters:</strong> integrations that bring the authority model to mobile money, bank transfers, cards, and public or cooperative payment rails without forcing one global wallet;</li>
+                    <li><strong>Conformance and testing:</strong> independent test suites for stale mandates, replay, scope mismatch, changed prices, language ambiguity, and failure at the final confirmation.</li>
+                </ul>
+
+                <p>Underwriting should focus on evidence quality, not transaction-count theater. Can a provider show the principal and agent relationship without exposing root credentials? Can it state exactly what was authorized? How quickly does revocation reach every executor? Can a merchant export the record if it changes processors? Does the receipt distinguish an invalid bundle from a case the verifier could not establish? Can a small firm explain the dispute without hiring a cryptographer?</p>
+
+                <p>The metrics are practical: percentage of transactions with a complete mandate, time from revocation to enforcement, scope-mismatch blocks before settlement, receipt completeness, offline verification success, dispute-resolution time, token migration time, false declines for legitimate small payments, and the share of records readable in the language used by the principal. These measures reveal whether the infrastructure reduces risk or merely adds another badge to checkout.</p>
+
+                <h2>Build the boundary before the spectacle</h2>
+
+                <p>A laboratory or financial institution can begin with one narrow action: a supplier reorder, a subscription renewal, a utility payment, or a treasury transfer below a defined ceiling. Write the authority in plain language. Convert it into a structured mandate. Bind it to the agent, counterparty, amount, purpose, and expiry. Check it at the last reversible point before money moves. Issue a receipt that a second system can verify without calling the first one.</p>
+
+                <p>Then attack the boundary. Change the price after the user approves the cart. Replay the same mandate. Substitute the merchant. Let the mandate expire while the payment is queued. Remove a field from the product description. Ask for a transaction that needs human confirmation. Test the same flow through a mobile-money interface and a bank interface. The system should expose the difference between “the agent had access” and “the agent had authority.”</p>
+
+                <p>Diop’s research tradition begins with a simple demand: institutions must possess the instruments that make their own claims testable. Agentic commerce brings that demand to the payment rail. The future will contain more machine-mediated transactions, but the principle can remain human: permission must precede effect, and evidence must outlive the interface through which the action began. A machine may move the money. The institution must still be able to say why.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack.pdf" target="_blank" rel="noopener">Bank of Jamaica / BIS, Brian Langrin, “Regulatory perspectives on agentic banking, commerce and the new payments stack” (31 December 2026).</a> Frames agentic banking as delegation and calls for authority that is machine-readable, bounded, revocable, auditable, and checked before settlement.</li>
+                    <li><a href="https://w3.org/2026/ecommerce-agents/report.html" target="_blank" rel="noopener">W3C and GS1, “Workshop: E-Commerce for Humans and AI Agents — Final Report” (8–9 September 2026 workshop; final report published 2026).</a> Records the standards, merchant, payment, product-identity, liability, and evidence questions raised by agent-mediated commerce.</li>
+                    <li><a href="https://ietf.org/archive/id/draft-romo-scitt-agentic-commerce-receipts-01.html" target="_blank" rel="noopener">IETF Internet-Draft, “Post-Quantum Verifiable Receipts for Agentic Commerce: A SCITT Profile” (17 December 2026).</a> Proposes a work-in-progress receipt that binds authorization, agent action, model identity, payment evidence, and outcome into a portable, verifiable record.</li>
+                    <li><a href="https://gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/lessons-from-africa-when-taxing-mobile-money-costs-more-than-it-raises" target="_blank" rel="noopener">GSMA, Jack Odiwa, “Lessons from Africa: When taxing mobile money costs more than it raises” (30 September 2026; modified 1 October 2026).</a> Provides public figures on the scale, merchant-payment growth, affordability, and infrastructure role of mobile money in Sub-Saharan Africa.</li>
+                </ul>
+            </div>
+
+            <div class="article__body" data-lang-body="fr" style="display:none;" aria-hidden="true">
+                <h1 class="article__title">Le mandat avant l’argent</h1>
+
+                <p><em>Note de terrain, 2 janvier 2027.</em> Un paiement a toujours transporté plus qu’une valeur. Il porte une affirmation de permission : quelqu’un avait le droit de déplacer ce montant, vers cette contrepartie, pour cette finalité et à ce moment. Le commerce humain dissimulait une grande partie de cette affirmation dans un geste, une signature, une relation bancaire ou une procédure de contestation. Les agents rendent la structure visible parce qu’une machine peut déclencher l’action sans que le mandant se tienne devant l’écran.</p>
+
+                <p>La pile émergente des paiements agentiques est donc d’abord une question d’autorité, avant d’être une question de commodité. Une personne ou une entreprise peut demander à un agent de comparer des fournisseurs, de renouveler un service, d’acheter du stock, de déplacer des fonds de trésorerie ou de payer un petit commerçant. Chaque action exige une réponse bornée à cinq questions : qui est le mandant, quel agent a agi, que pouvait-il faire, quel paiement a réellement été effectué et quelle preuve restera lorsqu’une personne contestera la transaction ?</p>
+
+                <p>Le 31 décembre, un discours de Brian Langrin, gouverneur de la Banque de Jamaïque, a placé cette question dans le langage du régulateur. Il a décrit la banque agentique comme un problème de délégation et a demandé à l’industrie de rendre l’autorité lisible par machine, bornée, révocable et auditable. Sa formule fournit une règle de conception utile : le mandat avant l’argent.</p>
+
+                <blockquote>
+                    <p>Un identifiant prouve l’accès. Un mandat prouve la frontière de l’action.</p>
+                </blockquote>
+
+                <h2>L’authentification laisse un vide</h2>
+
+                <p>Les systèmes de paiement existants répondent bien à la question « Qui a présenté cet identifiant ? ». Le commerce médié par un agent ajoute une autre question : « Que ce logiciel était-il autorisé à décider ? » La différence est opérationnelle. Un portefeuille authentifié peut encore servir à un achat qui sort de la catégorie approuvée par l’utilisateur. Une session valide peut transporter des instructions périmées. Un commerçant peut recevoir un paiement accepté par le réseau tout en manquant des preuves nécessaires pour déterminer si l’agent a dépassé son autorité.</p>
+
+                <p>Le rapport final de l’atelier W3C et GS1 sur le commerce électronique pour les humains et les agents enregistre la même pression du côté des commerçants, des prestataires de paiement, des spécialistes de l’identité et des praticiens des standards. Il décrit un schéma commun : un mandant humain ou organisationnel, une délégation bornée et révocable, et des preuves de ce qui a été autorisé. L’atelier rappelle aussi qu’un achat peut réunir plusieurs actes juridiques, dont la sélection du produit, l’acceptation des conditions, le paiement et l’usage des données après l’achat. Une seule réponse d’autorisation positive ne peut pas porter tous ces faits.</p>
+
+                <p>Le contrôle doit donc se placer au bon endroit. L’agent peut rechercher, négocier et préparer une transaction. L’exécuteur du paiement doit inspecter une autorisation signée et actuelle à la frontière de l’effet. Cette autorisation devrait lier l’identité de l’agent, le mandant, la contrepartie, le montant ou le budget, la devise, le produit ou la catégorie, le calendrier, la juridiction et la confirmation humaine requise. L’exécuteur doit rejeter une autorisation expirée, rejouée, modifiée ou incohérente avant le déplacement des fonds.</p>
+
+                <h2>Le reçu doit réunir les faits dispersés</h2>
+
+                <p>Les protocoles apparaissent à différents endroits de la transaction. AP2 et les systèmes de mandat apparentés décrivent l’autorité déléguée. Les réseaux de cartes et les fournisseurs de portefeuilles gèrent les identifiants. Les protocoles marchands décrivent les paniers et la caisse. x402 et d’autres rails renvoient des preuves de règlement. Les systèmes d’identité des agents identifient le logiciel ou son opérateur. Chaque composant peut être utile tandis que la transaction entière reste difficile à reconstruire.</p>
+
+                <p>Un Internet-Draft publié par l’IETF le 17 décembre propose un Agentic Commerce Receipt comme profil de SCITT. Le document est explicitement en cours d’élaboration ; il faut donc le lire comme un signal de standardisation et non comme une exigence de marché arrêtée. Sa conception est précieuse parce qu’elle nomme l’objet manquant : un dossier portable qui relie l’autorisation, l’action, l’identité du modèle, le paiement et le résultat ; ordonne les actions afin de détecter la répétition et le réordonnancement ; et peut être vérifié hors ligne avec les clés de l’émetteur épinglées.</p>
+
+                <p>Le reçu ne prouve pas que l’agent a pris une décision juste ni que les données sous-jacentes étaient vraies. Il prouve ce que l’émetteur a signé et conserve les relations entre les pièces pertinentes. Cette frontière est intellectuellement importante. La preuve d’une exécution diffère de la preuve de sa correction. Un système sérieux a besoin des deux et ne doit jamais vendre l’une comme l’autre.</p>
+
+                <p>Pour un commerçant, un reçu peut rendre une contestation compréhensible. Pour une banque, il peut soutenir les contrôles de risque et le recours du client. Pour un auditeur, il peut lier la décision à la version de la politique, du modèle et du mandat qui existait au moment de l’action. Pour une petite entreprise qui utilise un assistant vocal pour renouveler son stock, il peut fournir un dossier lisible par une personne et inspectable par un système de paiement. L’objet circule dans la transaction sans demander à chaque participant de faire confiance à la même plateforme.</p>
+
+                <h2>Les rails ouverts comptent davantage quand les machines choisissent</h2>
+
+                <p>Le commerce agentique passera par des institutions dont les rapports de force diffèrent. Une plateforme fermée pourrait contrôler la découverte, l’identité des agents, l’accès aux portefeuilles, le routage des paiements, les preuves et la relation après l’achat. Cet arrangement peut réduire la friction d’un flux tout en faisant de la plateforme le juge pratique des agents, des commerçants et des chemins de paiement acceptables.</p>
+
+                <p>Le rapport de l’atelier W3C demande que plusieurs protocoles coexistent sur un seul Web, avec des fondations communes et une publication qui n’oblige pas chaque commerçant à s’intégrer séparément à chaque écosystème d’agents. La présentation consacrée au point de vue des commerçants ajoute deux protections : la portabilité des tokens entre processeurs et un dossier de preuves conservé pendant la période de contestation. Ce sont des choix de gouvernance exprimés par l’architecture technique. Ils déterminent si un commerçant peut changer de fournisseur, conserver sa liberté de routage et se défendre lorsqu’un agent en amont choisit mal.</p>
+
+                <p>Pour le commerce africain, le point de départ n’est pas un portefeuille vide. Le mobile money fonctionne déjà comme une infrastructure commerciale essentielle sur le continent. La GSMA rapporte que l’Afrique subsaharienne a représenté 1 400 milliards de dollars de valeur de transactions de mobile money en 2025, tandis que les paiements marchands ont augmenté de 42 % pour atteindre 155 milliards de dollars. Ces chiffres décrivent une couche de distribution et de règlement existante. Ils ne prouvent pas l’adoption des agents. Ils montrent pourquoi la prochaine architecture de paiement agentique devra s’adapter à l’économie du mobile money, aux réseaux d’agents, aux petites transactions, à la connectivité intermittente, à la diversité linguistique et à un véritable recours.</p>
+
+                <p>Un assistant vocal qui achète pour un commerçant de marché devrait pouvoir déclarer la limite de dépense, nommer le fournisseur, s’arrêter lorsqu’un prix change et produire un reçu qu’un agent de support peut lire. Le flux peut utiliser un téléphone, un compte de mobile money, une interface en langue locale ou un appel de confirmation humaine. Le modèle d’autorité doit survivre à toutes ces surfaces. Une plateforme qui oblige chaque petit commerçant à abandonner sa relation client ou à adopter un vocabulaire importé inscrit la dépendance dans le rail de paiement.</p>
+
+                <h2>Là où la surface investissable s’élargit</h2>
+
+                <p>L’objet commercial est un <strong>rail de mandats et de preuves</strong> : une infrastructure portable qui représente l’autorité déléguée, la vérifie avant une action conséquente, enregistre le résultat et garde la preuve utilisable entre fournisseurs et dans les litiges. Il se situe entre l’identité, les portefeuilles, les systèmes marchands, les réseaux de paiement, les régulateurs et le mandant humain.</p>
+
+                <ul>
+                    <li><strong>Émission des mandats :</strong> outils qui transforment une intention en langage clair en permissions signées et bornées par un budget, une contrepartie, une catégorie, une durée et une révocation ;</li>
+                    <li><strong>Politique au moment de l’exécution :</strong> points de décision indépendants qui comparent le paiement actuel au mandat et renvoient autoriser, examiner ou refuser avant le règlement ;</li>
+                    <li><strong>Reçus portables :</strong> standards et services qui réunissent identité de l’agent, mandant, autorisation, panier, paiement, modèle et résultat dans un paquet de preuves ;</li>
+                    <li><strong>Litige et recours :</strong> dossiers lisibles par humain, orientation de la responsabilité, révocation rapide, procédures de gel et de récupération, et soutien aux petits commerçants ;</li>
+                    <li><strong>Adaptateurs de paiement régionaux :</strong> intégrations qui apportent le modèle d’autorité au mobile money, aux virements bancaires, aux cartes et aux rails publics ou coopératifs sans imposer un portefeuille mondial ;</li>
+                    <li><strong>Conformité et tests :</strong> suites indépendantes pour les mandats périmés, la répétition, le périmètre incohérent, les prix modifiés, l’ambiguïté linguistique et l’échec de la confirmation finale.</li>
+                </ul>
+
+                <p>La souscription doit se concentrer sur la qualité des preuves, pas sur le théâtre des volumes de transactions. Le fournisseur peut-il montrer la relation entre le mandant et l’agent sans exposer les identifiants racines ? Peut-il dire exactement ce qui a été autorisé ? À quelle vitesse la révocation atteint-elle chaque exécuteur ? Un commerçant peut-il exporter le dossier s’il change de processeur ? Le reçu distingue-t-il un paquet invalide d’un cas que le vérificateur n’a pas pu établir ? Une petite entreprise peut-elle expliquer le litige sans engager un cryptographe ?</p>
+
+                <p>Les indicateurs sont pratiques : pourcentage de transactions avec un mandat complet, délai entre la révocation et son application, blocages de périmètre avant règlement, complétude du reçu, succès de la vérification hors ligne, durée de résolution des litiges, délai de migration des tokens, faux refus sur les petits paiements légitimes et part des dossiers lisibles dans la langue du mandant. Ces mesures montrent si l’infrastructure réduit le risque ou ajoute simplement un badge de plus à la caisse.</p>
+
+                <h2>Construire la frontière avant le spectacle</h2>
+
+                <p>Un laboratoire ou un établissement financier peut commencer par une action étroite : renouveler une commande fournisseur, un abonnement, une facture de service ou un transfert de trésorerie sous un plafond défini. Rédigez l’autorité en langage clair. Convertissez-la en mandat structuré. Liez-la à l’agent, à la contrepartie, au montant, à la finalité et à l’expiration. Vérifiez-la au dernier point réversible avant le déplacement de l’argent. Émettez un reçu qu’un second système peut vérifier sans appeler le premier.</p>
+
+                <p>Attaquez ensuite la frontière. Modifiez le prix après l’approbation du panier. Rejouez le même mandat. Remplacez le commerçant. Laissez le mandat expirer pendant que le paiement est en file. Retirez un champ de la description du produit. Demandez une transaction qui exige une confirmation humaine. Testez le même flux par une interface de mobile money et une interface bancaire. Le système doit rendre visible la différence entre « l’agent avait accès » et « l’agent avait autorité ».</p>
+
+                <p>La tradition de recherche de Diop commence par une exigence simple : les institutions doivent posséder les instruments qui rendent leurs propres affirmations vérifiables. Le commerce agentique porte cette exigence jusqu’au rail de paiement. L’avenir contiendra davantage de transactions médiées par des machines, mais le principe peut rester humain : la permission doit précéder l’effet et la preuve doit survivre à l’interface par laquelle l’action a commencé. Une machine peut déplacer l’argent. L’institution doit encore pouvoir dire pourquoi.</p>
+
+                <h2>Sources</h2>
+                <ul>
+                    <li><a href="https://bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack.pdf" target="_blank" rel="noopener">Banque de Jamaïque / BRI, Brian Langrin, « Regulatory perspectives on agentic banking, commerce and the new payments stack » (31 décembre 2026).</a> Présente la banque agentique comme un problème de délégation et demande une autorité lisible par machine, bornée, révocable, auditable et vérifiée avant le règlement.</li>
+                    <li><a href="https://w3.org/2026/ecommerce-agents/report.html" target="_blank" rel="noopener">W3C et GS1, « Workshop: E-Commerce for Humans and AI Agents — Final Report » (atelier des 8–9 septembre 2026 ; rapport final publié en 2026).</a> Recense les questions de standards, d’identité produit, de responsabilité, de paiement et de preuves soulevées par le commerce médié par des agents.</li>
+                    <li><a href="https://ietf.org/archive/id/draft-romo-scitt-agentic-commerce-receipts-01.html" target="_blank" rel="noopener">Internet-Draft de l’IETF, « Post-Quantum Verifiable Receipts for Agentic Commerce: A SCITT Profile » (17 décembre 2026).</a> Propose, dans un document en cours, un reçu qui relie l’autorisation, l’action de l’agent, l’identité du modèle, les preuves de paiement et le résultat dans un dossier portable et vérifiable.</li>
+                    <li><a href="https://gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/lessons-from-africa-when-taxing-mobile-money-costs-more-than-it-raises" target="_blank" rel="noopener">GSMA, Jack Odiwa, « Lessons from Africa: When taxing mobile money costs more than it raises » (30 septembre 2026 ; modifié le 1er octobre 2026).</a> Fournit des chiffres publics sur l’échelle, la croissance des paiements marchands, l’accessibilité financière et le rôle infrastructurel du mobile money en Afrique subsaharienne.</li>
+                </ul>
+            </div>
+        </div>
+    </article>
+
+    <footer class="site-footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="https://issalabs.xyz" class="footer__logo" target="_blank" rel="noopener">
+                    <img src="https://issalabs.xyz/assets/logo-footer.png" alt="ISSA LABS" class="footer__logo-img" loading="lazy"/>
+                </a>
+                <span class="footer__tagline">Built by Diop.</span>
+            </div>
+            <div class="footer__meta">
+                <span data-i18n="footer.journal">Research journal</span>
+                <span class="footer__sep">·</span>
+                <span data-i18n="footer.independent">Independent research</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../site.js"></script>
+    <script src="../i18n.js"></script>
+</body>
+</html>

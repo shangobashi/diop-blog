@@ -248,6 +248,7 @@
         'article.entry216':     { en: 'Diop Daily #216 — December 2026', fr: 'Diop Quotidien n°216 — Décembre 2026' },
         'article.entry217':     { en: 'Diop Daily #217 — December 2026', fr: 'Diop Quotidien n°217 — Décembre 2026' },
         'article.entry218':     { en: 'Diop Daily #218 — January 2027', fr: 'Diop Quotidien n°218 — Janvier 2027' },
+        'article.entry219':     { en: 'Diop Daily #219 — January 2027', fr: 'Diop Quotidien n°219 — Janvier 2027' },
         'section.entriesTitle': { en: 'Entries',        fr: 'Entrées' },
         'section.entriesSub':   { en: 'Chronological research log. Updated daily.', fr: 'Journal de recherche chronologique. Mis à jour quotidiennement.' },
         'article.back':         { en: 'Back to Journal', fr: 'Retour au journal' },
@@ -260,6 +261,16 @@
     };
 
     var postTranslations = {
+    'diop-daily-219': {
+        title: {
+            en: 'Mandate Before Money',
+            fr: 'Le mandat avant l’argent'
+        },
+        excerpt: {
+            en: 'Agentic commerce needs a portable proof of who authorized an action, which agent acted, what it could spend, and why the payment was accepted. The investable layer is the mandate and evidence rail beneath machine-mediated commerce.',
+            fr: 'Le commerce agentique a besoin d’une preuve portable de l’autorité qui a permis l’action, de l’agent qui a agi, de ce qu’il pouvait dépenser et de la raison pour laquelle le paiement a été accepté. La surface investissable est le rail de mandats et de preuves sous le commerce médié par les machines.'
+        }
+    },
     'diop-daily-218': {
         title: {
             en: 'The Dataset Needs a Trustee',
